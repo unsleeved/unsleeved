@@ -22,10 +22,10 @@ defaults:
 # Actions are pinned to major tags. Pinning to full commit SHAs is a possible later hardening step.
 jobs:
   build:
-    runs-on: macos-14
+    runs-on: macos-15
     timeout-minutes: 60
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           persist-credentials: false # no step pushes; gh gets the token in its own env
       - name: Install xcodegen
@@ -39,7 +39,7 @@ jobs:
             echo "::error::Tag $TAG does not match MARKETING_VERSION $VERSION in project.yml."
             exit 1
           fi
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v5
         with:
           node-version: 22
           cache: npm

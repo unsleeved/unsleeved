@@ -24,13 +24,13 @@ defaults:
 # Actions are pinned to major tags. Pinning to full commit SHAs is a possible later hardening step.
 jobs:
   build-index:
-    runs-on: macos-14
+    runs-on: macos-15
     timeout-minutes: 300
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           persist-credentials: false # no step pushes; gh gets the token in its own env
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
       - name: Find the newest dump

@@ -1,0 +1,12 @@
+build/
+out/
+*.xcodeproj/
+Resources/codes.sqlite
+*.dmg
+.DS_Store
+DerivedData/
+node_modules/
+.wrangler/
+.dev.vars
+.env*
+*.xcuserstate

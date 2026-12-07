@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "types": [],
+    "strict": true,
+    "noEmit": true,
+    "skipLibCheck": true,
+    "resolveJsonModule": true
+  },
+  "include": ["./*.ts", "../src/shared", "../test/crate.test.ts", "../test/crate-fixture.ts", "../test/a11y.test.ts", "../test/boot.test.ts", "../test/liverun.test.ts"]
+}

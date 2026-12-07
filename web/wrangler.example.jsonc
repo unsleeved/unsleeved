@@ -1,0 +1,25 @@
+// Settings for your own deployment. Copy to wrangler.production.jsonc (or any name), fill in the
+// placeholders, and pass it with --config, e.g. `npx wrangler deploy --config wrangler.production.jsonc`.
+// wrangler.jsonc stays as it is for local development.
+{
+  // Your Worker's name; it is served at <name>.<your-subdomain>.workers.dev until you add a domain.
+  "name": "my-unsleeved",
+  "main": "src/worker/index.ts",
+  // The date you first deploy. See developers.cloudflare.com/workers/configuration/compatibility-dates
+  "compatibility_date": "2026-12-01",
+  // The page, built into ./public by `npm run build:page`.
+  "assets": { "directory": "./public", "binding": "ASSETS" },
+  "d1_databases": [
+    // database_id is printed by `npx wrangler d1 create unsleeved`.
+    { "binding": "DB", "database_name": "unsleeved", "database_id": "00000000-0000-0000-0000-000000000000" }
+  ],
+  "vars": {
+    // Where people open the site, without a trailing path. Discogs sends them back to
+    // <PUBLIC_ORIGIN>/auth/callback, so use the same address in your Discogs app settings.
+    "PUBLIC_ORIGIN": "https://unsleeved.example.com"
+  }
+  // Secrets never go in this file. Set them once with:
+  //   npx wrangler secret put DISCOGS_KEY --config wrangler.production.jsonc
+  //   npx wrangler secret put DISCOGS_SECRET --config wrangler.production.jsonc
+  //   npx wrangler secret put SESSION_KEY --config wrangler.production.jsonc   (openssl rand -base64 32)
+}

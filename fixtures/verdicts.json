@@ -1,0 +1,2727 @@
+{
+  "cases" : [
+    {
+      "expected" : {
+        "labelCoded" : 3,
+        "redeemHosts" : [
+
+        ],
+        "verdict" : {
+          "detection" : {
+            "bandcamp" : false,
+            "expiry" : null,
+            "kind" : "format",
+            "redeemURL" : null,
+            "snippet" : "Format note on Discogs: “200g, GZ Digital Media Pressing, Gatefold”",
+            "spots" : [
+
+            ]
+          },
+          "type" : "confirmed"
+        }
+      },
+      "record" : {
+        "artist" : "Goblin & Giorgio Gaslini",
+        "coverURL" : null,
+        "dateAdded" : null,
+        "formats" : [
+          {
+            "descriptions" : [
+              "LP",
+              "Album",
+              "Reissue",
+              "Stereo"
+            ],
+            "name" : "Vinyl",
+            "qty" : "1",
+            "text" : "200g, GZ Digital Media Pressing, Gatefold"
+          }
+        ],
+        "formatSummary" : "Vinyl, LP, Album, Reissue, Stereo",
+        "id" : 319375,
+        "labels" : [
+          {
+            "catno" : "red137-1",
+            "id" : 12971,
+            "name" : "Dagored"
+          },
+          {
+            "catno" : "Red137-1",
+            "id" : 12971,
+            "name" : "Dagored"
+          }
+        ],
+        "masterID" : 14156,
+        "title" : "Profondo Rosso (Original Motion Picture Soundtrack)",
+        "year" : 0
+      }
+    },
+    {
+      "expected" : {
+        "labelCoded" : 2,
+        "redeemHosts" : [
+
+        ],
+        "verdict" : {
+          "detection" : {
+            "bandcamp" : false,
+            "expiry" : null,
+            "kind" : "notes",
+            "redeemURL" : null,
+            "snippet" : "Comes in special cardboard box with download code, 5 lytographies and cloth bag",
+            "spots" : [
+
+            ]
+          },
+          "type" : "confirmed"
+        }
+      },
+      "record" : {
+        "artist" : "Russian Red",
+        "coverURL" : null,
+        "dateAdded" : null,
+        "formats" : [
+          {
+            "descriptions" : [
+              "LP",
+              "Album"
+            ],
+            "name" : "Vinyl",
+            "qty" : "1",
+            "text" : ""
+          },
+          {
+            "descriptions" : [
+              "Album",
+              "Deluxe Edition"
+            ],
+            "name" : "Box Set",
+            "qty" : "1",
+            "text" : ""
+          }
+        ],
+        "formatSummary" : "Vinyl, LP, Album + Box Set, Album, Deluxe Edition",
+        "id" : 3406620,
+        "labels" : [
+          {
+            "catno" : "88697906751",
+            "id" : 206372,
+            "name" : "Octubre"
+          }
+        ],
+        "masterID" : 397054,
+        "title" : "Fuerteventura",
+        "year" : 2011
+      }
+    },
+    {
+      "expected" : {
+        "labelCoded" : 7,
+        "redeemHosts" : [
+
+        ],
+        "verdict" : {
+          "detection" : {
+            "bandcamp" : false,
+            "expiry" : null,
+            "kind" : "notes",
+            "redeemURL" : null,
+            "snippet" : "Includes Download Voucher with album tracks and three additional bonus downloads.",
+            "spots" : [
+              "card"
+            ]
+          },
+          "type" : "confirmed"
+        }
+      },
+      "record" : {
+        "artist" : "The Toasters",
+        "coverURL" : null,
+        "dateAdded" : null,
+        "formats" : [
+          {
+            "descriptions" : [
+              "LP",
+              "Album",
+              "Reissue"
+            ],
+            "name" : "Vinyl",
+            "qty" : "1",
+            "text" : "Gray Marble"
+          }
+        ],
+        "formatSummary" : "Vinyl, LP, Album, Reissue",
+        "id" : 4582915,
+        "labels" : [
+          {
+            "catno" : "MEV008",
+            "id" : 97119,
+            "name" : "Megalith Records"
+          },
+          {
+            "catno" : "JUMP099LP",
+            "id" : 87395,
+            "name" : "Jump Up! Records"
+          }
+        ],
+        "masterID" : 399288,
+        "title" : "2 Tone Army",
+        "year" : 2011
+      }
+    },
+    {
+      "expected" : {
+        "labelCoded" : 6,
+        "redeemHosts" : [
+
+        ],
+        "verdict" : {
+          "detection" : {
+            "bandcamp" : false,
+            "expiry" : null,
+            "kind" : "notes",
+            "redeemURL" : null,
+            "snippet" : "Includes digital download card of album + 8 live bonus tracks.",
+            "spots" : [
+              "card"
+            ]
+          },
+          "type" : "confirmed"
+        }
+      },
+      "record" : {
+        "artist" : "The Revivalists",
+        "coverURL" : null,
+        "dateAdded" : null,
+        "formats" : [
+          {
+            "descriptions" : [
+              "LP",
+              "Album",
+              "Limited Edition"
+            ],
+            "name" : "Vinyl",
+            "qty" : "1",
+            "text" : "Swamp Green Translucent"
+          }
+        ],
+        "formatSummary" : "Vinyl, LP, Album, Limited Edition",
+        "id" : 5625160,
+        "labels" : [
+          {
+            "catno" : "60150-13409-1",
+            "id" : 33548,
+            "name" : "Wind-Up"
+          }
+        ],
+        "masterID" : 699243,
+        "title" : "City Of Sound",
+        "year" : 2014
+      }
+    },
+    {
+      "expected" : {
+        "labelCoded" : 19,
+        "redeemHosts" : [
+
+        ],
+        "verdict" : {
+          "detection" : {
+            "bandcamp" : false,
+            "expiry" : null,
+            "kind" : "notes",
+            "redeemURL" : null,
+            "snippet" : "Download card enclosed for a zip file containing both MP3 and FLAC files.",
+            "spots" : [
+              "card"
+            ]
+          },
+          "type" : "confirmed"
+        }
+      },
+      "record" : {
+        "artist" : "The Fireworks",
+        "coverURL" : null,
+        "dateAdded" : null,
+        "formats" : [
+          {
+            "descriptions" : [
+              "LP",
+              "Album",
+              "Limited Edition"
+            ],
+            "name" : "Vinyl",
+            "qty" : "1",
+            "text" : "White"
+          }
+        ],
+        "formatSummary" : "Vinyl, LP, Album, Limited Edition",
+        "id" : 6653190,
+        "labels" : [
+          {
+            "catno" : "LIFE117",
+            "id" : 39910,
+            "name" : "Shelflife Records"
+          }
+        ],
+        "masterID" : 797367,
+        "title" : "Switch Me On",
+        "year" : 2015
+      }
+    },
+    {
+      "expected" : {
+        "labelCoded" : 20,
+        "redeemHosts" : [
+
+        ],
+        "verdict" : {
+          "detection" : {
+            "bandcamp" : false,
+            "expiry" : null,
+            "kind" : "notes",
+            "redeemURL" : null,
+            "snippet" : "Includes lyrics insert and download code",
+            "spots" : [
+
+            ]
+          },
+          "type" : "confirmed"
+        }
+      },
+      "record" : {
+        "artist" : "Selvática",
+        "coverURL" : null,
+        "dateAdded" : null,
+        "formats" : [
+          {
+            "descriptions" : [
+              "LP",
+              "Album"
+            ],
+            "name" : "Vinyl",
+            "qty" : "1",
+            "text" : ""
+          }
+        ],
+        "formatSummary" : "Vinyl, LP, Album",
+        "id" : 7760835,
+        "labels" : [
+          {
+            "catno" : "DK32",
+            "id" : 294978,
+            "name" : "Discos de Kirlian"
+          },
+          {
+            "catno" : "MMV-018",
+            "id" : 705190,
+            "name" : "Mama Vynila Records"
+          }
+        ],
+        "masterID" : 1832799,
+        "title" : "Un Mundo Extraño",
+        "year" : 2015
+      }
+    },
+    {
+      "expected" : {
+        "labelCoded" : 14,
+        "redeemHosts" : [
+
+        ],
+        "verdict" : {
+          "detection" : {
+            "bandcamp" : false,
+            "expiry" : null,
+            "kind" : "notes",
+            "redeemURL" : null,
+            "snippet" : "Includes download.",
+            "spots" : [
+
+            ]
+          },
+          "type" : "confirmed"
+        }
+      },
+      "record" : {
+        "artist" : "Wilco",
+        "coverURL" : null,
+        "dateAdded" : null,
+        "formats" : [
+          {
+            "descriptions" : [
+              "LP",
+              "Album",
+              "Limited Edition"
+            ],
+            "name" : "Vinyl",
+            "qty" : "1",
+            "text" : "Green"
+          }
+        ],
+        "formatSummary" : "Vinyl, LP, Album, Limited Edition",
+        "id" : 8995675,
+        "labels" : [
+          {
+            "catno" : "7259-1",
+            "id" : 283650,
+            "name" : "dBpm Records"
+          },
+          {
+            "catno" : "7259-1",
+            "id" : 1873,
+            "name" : "Anti-"
+          }
+        ],
+        "masterID" : 1052354,
+        "title" : "Schmilco",
+        "year" : 2016
+      }
+    },
+    {
+      "expected" : {
+        "labelCoded" : 15,
+        "redeemHosts" : [
+
+        ],
+        "verdict" : {
+          "detection" : {
+            "bandcamp" : false,
+            "expiry" : null,
+            "kind" : "notes",
+            "redeemURL" : null,
+            "snippet" : "MP3 Download code included.",
+            "spots" : [
+
+            ]
+          },
+          "type" : "confirmed"
+        }
+      },
+      "record" : {
+        "artist" : "Thelonious Monk",
+        "coverURL" : null,
+        "dateAdded" : null,
+        "formats" : [
+          {
+            "descriptions" : [
+              "LP",
+              "Album",
+              "Reissue",
+              "Remastered"
+            ],
+            "name" : "Vinyl",
+            "qty" : "1",
+            "text" : "180 gr."
+          }
+        ],
+        "formatSummary" : "Vinyl, LP, Album, Reissue, Remastered",
+        "id" : 10242995,
+        "labels" : [
+          {
+            "catno" : "CRNBR16031",
+            "id" : 1101747,
+            "name" : "Cornbread Records (2)"
+          }
+        ],
+        "masterID" : 120746,
+        "title" : "The Unique",
+        "year" : 2017
+      }
+    },
+    {
+      "expected" : {
+        "labelCoded" : 2,
+        "redeemHosts" : [
+
+        ],
+        "verdict" : {
+          "detection" : {
+            "bandcamp" : false,
+            "expiry" : null,
+            "kind" : "notes",
+            "redeemURL" : null,
+            "snippet" : "Download card incl. naming two bonustracks \"Drowning\" and \"I Can't Stand The Rain\" (both on the CD-Version)",
+            "spots" : [
+              "card"
+            ]
+          },
+          "type" : "confirmed"
+        }
+      },
+      "record" : {
+        "artist" : "Miss Velvet & The Blue Wolf",
+        "coverURL" : null,
+        "dateAdded" : null,
+        "formats" : [
+          {
+            "descriptions" : [
+              "LP",
+              "Album"
+            ],
+            "name" : "Vinyl",
+            "qty" : "1",
+            "text" : "White Vinyl"
+          }
+        ],
+        "formatSummary" : "Vinyl, LP, Album",
+        "id" : 11588665,
+        "labels" : [
+          {
+            "catno" : "Isotopia 006",
+            "id" : 1011810,
+            "name" : "Isotopia Records"
+          }
+        ],
+        "masterID" : 1385995,
+        "title" : "Bad Get Some",
+        "year" : 2017
+      }
+    },
+    {
+      "expected" : {
+        "labelCoded" : 8,
+        "redeemHosts" : [
+          {
+            "host" : "urpressing.com",
+            "releases" : 1,
+            "url" : "https://www.urpressing.com/downloads"
+          }
+        ],
+        "verdict" : {
+          "detection" : {
+            "bandcamp" : false,
+            "expiry" : null,
+            "kind" : "notes",
+            "redeemURL" : null,
+            "snippet" : "Includes Digital Download card.",
+            "spots" : [
+              "card"
+            ]
+          },
+          "type" : "confirmed"
+        }
+      },
+      "record" : {
+        "artist" : "Crack The Sky",
+        "coverURL" : null,
+        "dateAdded" : null,
+        "formats" : [
+          {
+            "descriptions" : [
+              "LP",
+              "Album",
+              "Record Store Day",
+              "Stereo"
+            ],
+            "name" : "Vinyl",
+            "qty" : "1",
+            "text" : "180 Gram"
+          }
+        ],
+        "formatSummary" : "Vinyl, LP, Album, Record Store Day, Stereo",
+        "id" : 12834200,
+        "labels" : [
+          {
+            "catno" : "LNPD66",
+            "id" : 163058,
+            "name" : "Loud & Proud Records"
+          }
+        ],
+        "masterID" : 1525282,
+        "title" : "Living In Reverse",
+        "year" : 2018
+      }
+    },
+    {
+      "expected" : {
+        "labelCoded" : 11,
+        "redeemHosts" : [
+
+        ],
+        "verdict" : {
+          "detection" : {
+            "bandcamp" : false,
+            "expiry" : null,
+            "kind" : "notes",
+            "redeemURL" : null,
+            "snippet" : "Pre-orders made through Profane Existence included a download card for the full length animated video crafted by Andy Lefton and director Fin McAteer.",
+            "spots" : [
+              "card"
+            ]
+          },
+          "type" : "confirmed"
+        }
+      },
+      "record" : {
+        "artist" : "Amebix",
+        "coverURL" : null,
+        "dateAdded" : null,
+        "formats" : [
+          {
+            "descriptions" : [
+              "12\"",
+              "45 RPM",
+              "Single Sided",
+              "Single"
+            ],
+            "name" : "Vinyl",
+            "qty" : "1",
+            "text" : "180 Gram"
+          }
+        ],
+        "formatSummary" : "Vinyl, 12\", 45 RPM, Single Sided, Single",
+        "id" : 14163175,
+        "labels" : [
+          {
+            "catno" : "EXIST 122",
+            "id" : 36436,
+            "name" : "Profane Existence"
+          }
+        ],
+        "masterID" : 1609644,
+        "title" : "Knights Of The Black Sun",
+        "year" : 2011
+      }
+    },
+    {
+      "expected" : {
+        "labelCoded" : 2,
+        "redeemHosts" : [
+
+        ],
+        "verdict" : {
+          "detection" : {
+            "bandcamp" : false,
+            "expiry" : null,
+            "kind" : "notes",
+            "redeemURL" : null,
+            "snippet" : "Digital Download Card inside with 160kbs MP3 versions of all songs including the bonus tracks.",
+            "spots" : [
+              "card"
+            ]
+          },
+          "type" : "confirmed"
+        }
+      },
+      "record" : {
+        "artist" : "Mary Chapin Carpenter",
+        "coverURL" : null,
+        "dateAdded" : null,
+        "formats" : [
+          {
+            "descriptions" : [
+              "LP",
+              "Stereo"
+            ],
+            "name" : "Vinyl",
+            "qty" : "2",
+            "text" : "Clear"
+          }
+        ],
+        "formatSummary" : "Vinyl, LP, Stereo",
+        "id" : 15767605,
+        "labels" : [
+          {
+            "catno" : "LLR0031",
+            "id" : 1007237,
+            "name" : "Lambent Light Records"
+          }
+        ],
+        "masterID" : 1788327,
+        "title" : "The Dirt And The Stars",
+        "year" : 2020
+      }
+    },
+    {
+      "expected" : {
+        "labelCoded" : 13,
+        "redeemHosts" : [
+          {
+            "host" : "bandcamp.com",
+            "releases" : 1,
+            "url" : "https://bandcamp.com/yum"
+          }
+        ],
+        "verdict" : {
+          "detection" : {
+            "bandcamp" : false,
+            "expiry" : null,
+            "kind" : "notes",
+            "redeemURL" : null,
+            "snippet" : "Issued with a plain white die-cut inner sleeve, and a download voucher.",
+            "spots" : [
+              "card"
+            ]
+          },
+          "type" : "confirmed"
+        }
+      },
+      "record" : {
+        "artist" : "Jeffrey Pinkus",
+        "coverURL" : null,
+        "dateAdded" : null,
+        "formats" : [
+          {
+            "descriptions" : [
+              "LP",
+              "Album",
+              "Limited Edition",
+              "Stereo"
+            ],
+            "name" : "Vinyl",
+            "qty" : "1",
+            "text" : ""
+          }
+        ],
+        "formatSummary" : "Vinyl, LP, Album, Limited Edition, Stereo",
+        "id" : 20291530,
+        "labels" : [
+          {
+            "catno" : "SHIMMY-2008",
+            "id" : 23561,
+            "name" : "Shimmy Disc"
+          },
+          {
+            "catno" : "Shimmy-2008",
+            "id" : 23561,
+            "name" : "Shimmy Disc"
+          }
+        ],
+        "masterID" : 2474578,
+        "title" : "Fungus Shui",
+        "year" : 2021
+      }
+    },
+    {
+      "expected" : {
+        "labelCoded" : 2,
+        "redeemHosts" : [
+
+        ],
+        "verdict" : {
+          "detection" : {
+            "bandcamp" : false,
+            "expiry" : null,
+            "kind" : "format",
+            "redeemURL" : null,
+            "snippet" : "Format note on Discogs: “Digital”",
+            "spots" : [
+
+            ]
+          },
+          "type" : "confirmed"
+        }
+      },
+      "record" : {
+        "artist" : "AVI",
+        "coverURL" : null,
+        "dateAdded" : null,
+        "formats" : [
+          {
+            "descriptions" : [
+              "LP",
+              "Single"
+            ],
+            "name" : "Vinyl",
+            "qty" : "1",
+            "text" : "Digital"
+          }
+        ],
+        "formatSummary" : "Vinyl, LP, Single",
+        "id" : 26049445,
+        "labels" : [
+          {
+            "catno" : "1001921",
+            "id" : 2352211,
+            "name" : "Roundtable Ent /Avi Music"
+          }
+        ],
+        "masterID" : 0,
+        "title" : "Something Strange",
+        "year" : 2020
+      }
+    },
+    {
+      "expected" : {
+        "labelCoded" : 9,
+        "redeemHosts" : [
+          {
+            "host" : "1000mods.bandcamp.com",
+            "releases" : 1,
+            "url" : "https://1000mods.bandcamp.com/yum"
+          }
+        ],
+        "verdict" : {
+          "detection" : {
+            "bandcamp" : false,
+            "expiry" : null,
+            "kind" : "notes",
+            "redeemURL" : null,
+            "snippet" : "Comes with insert, including download code.",
+            "spots" : [
+
+            ]
+          },
+          "type" : "confirmed"
+        }
+      },
+      "record" : {
+        "artist" : "1000mods",
+        "coverURL" : null,
+        "dateAdded" : null,
+        "formats" : [
+          {
+            "descriptions" : [
+              "LP",
+              "Album"
+            ],
+            "name" : "Vinyl",
+            "qty" : "2",
+            "text" : ""
+          }
+        ],
+        "formatSummary" : "Vinyl, LP, Album",
+        "id" : 32186640,
+        "labels" : [
+          {
+            "catno" : "OUG017",
+            "id" : 700721,
+            "name" : "Ouga Booga And The Mighty Oug Recordings"
+          }
+        ],
+        "masterID" : 3645714,
+        "title" : "Cheat Death",
+        "year" : 2024
+      }
+    },
+    {
+      "expected" : {
+        "labelCoded" : 3,
+        "redeemHosts" : [
+
+        ],
+        "verdict" : {
+          "reason" : "3 other vinyl pressings of this album shipped with a code.",
+          "type" : "likely"
+        }
+      },
+      "record" : {
+        "artist" : "Arcade Fire",
+        "coverURL" : null,
+        "dateAdded" : null,
+        "formats" : [
+          {
+            "descriptions" : [
+              "LP"
+            ],
+            "name" : "Vinyl",
+            "qty" : "1",
+            "text" : ""
+          },
+          {
+            "descriptions" : [
+              "LP",
+              "Single Sided",
+              "Etched",
+              "Special Cut"
+            ],
+            "name" : "Vinyl",
+            "qty" : "1",
+            "text" : ""
+          },
+          {
+            "descriptions" : [
+              "Album"
+            ],
+            "name" : "All Media",
+            "qty" : "1",
+            "text" : "Gatefold"
+          }
+        ],
+        "formatSummary" : "Vinyl, LP + Vinyl, LP, Single Sided, Etched, Special Cut + All Media, Album",
+        "id" : 1022035,
+        "labels" : [
+          {
+            "catno" : "1724447",
+            "id" : 90939,
+            "name" : "Sonovox Records"
+          }
+        ],
+        "masterID" : 5410,
+        "title" : "Neon Bible",
+        "year" : 2007
+      }
+    },
+    {
+      "expected" : {
+        "labelCoded" : 1,
+        "redeemHosts" : [
+
+        ],
+        "verdict" : {
+          "reason" : "Another vinyl pressing of this album shipped with a code.",
+          "type" : "likely"
+        }
+      },
+      "record" : {
+        "artist" : "Cosmic Psychos",
+        "coverURL" : null,
+        "dateAdded" : null,
+        "formats" : [
+          {
+            "descriptions" : [
+              "LP",
+              "Album",
+              "Limited Edition",
+              "Numbered"
+            ],
+            "name" : "Vinyl",
+            "qty" : "1",
+            "text" : "Green"
+          },
+          {
+            "descriptions" : [
+              "Album"
+            ],
+            "name" : "CD",
+            "qty" : "1",
+            "text" : ""
+          }
+        ],
+        "formatSummary" : "Vinyl, LP, Album, Limited Edition, Numbered + CD, Album",
+        "id" : 4376015,
+        "labels" : [
+          {
+            "catno" : "RIK 026",
+            "id" : 94788,
+            "name" : "Pitshark Records"
+          },
+          {
+            "catno" : "RIK 027",
+            "id" : 94788,
+            "name" : "Pitshark Records"
+          }
+        ],
+        "masterID" : 381559,
+        "title" : "Glorius Barsteds",
+        "year" : 2011
+      }
+    },
+    {
+      "expected" : {
+        "labelCoded" : 4,
+        "redeemHosts" : [
+
+        ],
+        "verdict" : {
+          "reason" : "Another vinyl pressing of this album shipped with a code.",
+          "type" : "likely"
+        }
+      },
+      "record" : {
+        "artist" : "Blink-182",
+        "coverURL" : null,
+        "dateAdded" : null,
+        "formats" : [
+          {
+            "descriptions" : [
+              "LP",
+              "Album",
+              "Reissue"
+            ],
+            "name" : "Vinyl",
+            "qty" : "1",
+            "text" : "Green, 180 Gram"
+          },
+          {
+            "descriptions" : [
+              "7\""
+            ],
+            "name" : "Vinyl",
+            "qty" : "3",
+            "text" : ""
+          },
+          {
+            "descriptions" : [
+              "Limited Edition",
+              "Repress"
+            ],
+            "name" : "All Media",
+            "qty" : "1",
+            "text" : ""
+          }
+        ],
+        "formatSummary" : "Vinyl, LP, Album, Reissue + Vinyl, 7\" + All Media, Limited Edition, Repress",
+        "id" : 7020160,
+        "labels" : [
+          {
+            "catno" : "SRC025",
+            "id" : 681833,
+            "name" : "SRC Vinyl"
+          },
+          {
+            "catno" : "SRC026",
+            "id" : 681833,
+            "name" : "SRC Vinyl"
+          },
+          {
+            "catno" : "SRC027",
+            "id" : 681833,
+            "name" : "SRC Vinyl"
+          },
+          {
+            "catno" : "SRC028",
+            "id" : 681833,
+            "name" : "SRC Vinyl"
+          }
+        ],
+        "masterID" : 38108,
+        "title" : "Take Off Your Pants And Jacket",
+        "year" : 2015
+      }
+    },
+    {
+      "expected" : {
+        "labelCoded" : 2,
+        "redeemHosts" : [
+
+        ],
+        "verdict" : {
+          "reason" : "2 other vinyl pressings of this album shipped with a code.",
+          "type" : "likely"
+        }
+      },
+      "record" : {
+        "artist" : "The Dillinger Escape Plan",
+        "coverURL" : null,
+        "dateAdded" : null,
+        "formats" : [
+          {
+            "descriptions" : [
+              "LP"
+            ],
+            "name" : "Vinyl",
+            "qty" : "1",
+            "text" : "Clear"
+          },
+          {
+            "descriptions" : [
+              "LP",
+              "Single Sided",
+              "Etched"
+            ],
+            "name" : "Vinyl",
+            "qty" : "1",
+            "text" : "Clear"
+          },
+          {
+            "descriptions" : [
+              "Album"
+            ],
+            "name" : "All Media",
+            "qty" : "1",
+            "text" : ""
+          }
+        ],
+        "formatSummary" : "Vinyl, LP + Vinyl, LP, Single Sided, Etched + All Media, Album",
+        "id" : 9197785,
+        "labels" : [
+          {
+            "catno" : "PSI005LP",
+            "id" : 188878,
+            "name" : "Party Smasher Inc."
+          }
+        ],
+        "masterID" : 1073844,
+        "title" : "Dissociation",
+        "year" : 2016
+      }
+    },
+    {
+      "expected" : {
+        "labelCoded" : 16,
+        "redeemHosts" : [
+
+        ],
+        "verdict" : {
+          "reason" : "4 other vinyl pressings of this album shipped with a code.",
+          "type" : "likely"
+        }
+      },
+      "record" : {
+        "artist" : "Mothers",
+        "coverURL" : null,
+        "dateAdded" : null,
+        "formats" : [
+          {
+            "descriptions" : [
+              "LP",
+              "Album"
+            ],
+            "name" : "Vinyl",
+            "qty" : "1",
+            "text" : ""
+          }
+        ],
+        "formatSummary" : "Vinyl, LP, Album",
+        "id" : 12042160,
+        "labels" : [
+          {
+            "catno" : "GJ0021-1",
+            "id" : 722994,
+            "name" : "Grand Jury"
+          }
+        ],
+        "masterID" : 967341,
+        "title" : "When You Walk A Long Distance You Are Tired",
+        "year" : 2016
+      }
+    },
+    {
+      "expected" : {
+        "labelCoded" : 4,
+        "redeemHosts" : [
+
+        ],
+        "verdict" : {
+          "reason" : "Another vinyl pressing of this album shipped with a code.",
+          "type" : "likely"
+        }
+      },
+      "record" : {
+        "artist" : "Blur",
+        "coverURL" : null,
+        "dateAdded" : null,
+        "formats" : [
+          {
+            "descriptions" : [
+              "LP",
+              "Album",
+              "Reissue",
+              "Remastered",
+              "Repress"
+            ],
+            "name" : "Vinyl",
+            "qty" : "2",
+            "text" : ""
+          }
+        ],
+        "formatSummary" : "Vinyl, LP, Album, Reissue, Remastered, Repress",
+        "id" : 14138765,
+        "labels" : [
+          {
+            "catno" : "FOODLPX14",
+            "id" : 6124,
+            "name" : "Food"
+          },
+          {
+            "catno" : "5099962484510",
+            "id" : 2294,
+            "name" : "Parlophone"
+          }
+        ],
+        "masterID" : 94767,
+        "title" : "The Great Escape",
+        "year" : 2015
+      }
+    },
+    {
+      "expected" : {
+        "labelCoded" : 4,
+        "redeemHosts" : [
+          {
+            "host" : "bandcamp.com",
+            "releases" : 2,
+            "url" : "https://bandcamp.com/yum"
+          },
+          {
+            "host" : "snowydunesofficial.bandcamp.com",
+            "releases" : 1,
+            "url" : "https://snowydunesofficial.bandcamp.com"
+          }
+        ],
+        "verdict" : {
+          "reason" : "Another vinyl pressing of this album shipped with a code.",
+          "type" : "likely"
+        }
+      },
+      "record" : {
+        "artist" : "King Buffalo",
+        "coverURL" : null,
+        "dateAdded" : null,
+        "formats" : [
+          {
+            "descriptions" : [
+              "LP",
+              "Album",
+              "Limited Edition",
+              "Numbered",
+              "Stereo"
+            ],
+            "name" : "Vinyl",
+            "qty" : "2",
+            "text" : "Blue [Sea Blue Cloudy]"
+          }
+        ],
+        "formatSummary" : "Vinyl, LP, Album, Limited Edition, Numbered, Stereo",
+        "id" : 16514025,
+        "labels" : [
+          {
+            "catno" : "RFR 025",
+            "id" : 908082,
+            "name" : "Rock Freaks Records"
+          }
+        ],
+        "masterID" : 1854093,
+        "title" : "Live At Freak Valley",
+        "year" : 2020
+      }
+    },
+    {
+      "expected" : {
+        "labelCoded" : 0,
+        "redeemHosts" : [
+
+        ],
+        "verdict" : {
+          "reason" : "26 other vinyl pressings of this album shipped with a code.",
+          "type" : "likely"
+        }
+      },
+      "record" : {
+        "artist" : "King Gizzard And The Lizard Wizard",
+        "coverURL" : null,
+        "dateAdded" : null,
+        "formats" : [
+          {
+            "descriptions" : [
+              "LP",
+              "Limited Edition",
+              "Reissue"
+            ],
+            "name" : "Vinyl",
+            "qty" : "1",
+            "text" : "Desert Sun"
+          }
+        ],
+        "formatSummary" : "Vinyl, LP, Limited Edition, Reissue",
+        "id" : 22083655,
+        "labels" : [
+          {
+            "catno" : "CUFEAST002LP",
+            "id" : 1473719,
+            "name" : "Copper Feast Records"
+          }
+        ],
+        "masterID" : 1268453,
+        "title" : "Polygondwanaland",
+        "year" : 2021
+      }
+    },
+    {
+      "expected" : {
+        "labelCoded" : 5,
+        "redeemHosts" : [
+          {
+            "host" : "bandcamp.com",
+            "releases" : 1,
+            "url" : "https://bandcamp.com/yum"
+          }
+        ],
+        "verdict" : {
+          "reason" : "Another vinyl pressing of this album shipped with a code.",
+          "type" : "likely"
+        }
+      },
+      "record" : {
+        "artist" : "The Gaslamp Killer & The Heliocentrics",
+        "coverURL" : null,
+        "dateAdded" : null,
+        "formats" : [
+          {
+            "descriptions" : [
+              "LP",
+              "Test Pressing"
+            ],
+            "name" : "Vinyl",
+            "qty" : "1",
+            "text" : ""
+          }
+        ],
+        "formatSummary" : "Vinyl, LP, Test Pressing",
+        "id" : 27412500,
+        "labels" : [
+          {
+            "catno" : "CUSS-005",
+            "id" : 1068180,
+            "name" : "Cuss Records (2)"
+          }
+        ],
+        "masterID" : 3137091,
+        "title" : "LEGNA",
+        "year" : 2023
+      }
+    },
+    {
+      "expected" : {
+        "labelCoded" : 5,
+        "redeemHosts" : [
+
+        ],
+        "verdict" : {
+          "reason" : "Another vinyl pressing of this album shipped with a code.",
+          "type" : "likely"
+        }
+      },
+      "record" : {
+        "artist" : "Drunk Mums",
+        "coverURL" : null,
+        "dateAdded" : null,
+        "formats" : [
+          {
+            "descriptions" : [
+              "LP",
+              "Album",
+              "Limited Edition"
+            ],
+            "name" : "Vinyl",
+            "qty" : "1",
+            "text" : "Various recycled colours"
+          }
+        ],
+        "formatSummary" : "Vinyl, LP, Album, Limited Edition",
+        "id" : 33506780,
+        "labels" : [
+          {
+            "catno" : "PIS007",
+            "id" : 814039,
+            "name" : "Pissfart Records"
+          }
+        ],
+        "masterID" : 961230,
+        "title" : "Gone Troppo",
+        "year" : 2024
+      }
+    },
+    {
+      "expected" : {
+        "labelCoded" : 5,
+        "redeemHosts" : [
+
+        ],
+        "verdict" : {
+          "reason" : "Cutthroat Records put a code in 4 of its 7 vinyl releases in 2010.",
+          "type" : "likely"
+        }
+      },
+      "record" : {
+        "artist" : "Hell City Kings",
+        "coverURL" : null,
+        "dateAdded" : null,
+        "formats" : [
+          {
+            "descriptions" : [
+              "7\"",
+              "33 ⅓ RPM",
+              "EP"
+            ],
+            "name" : "Vinyl",
+            "qty" : "1",
+            "text" : ""
+          }
+        ],
+        "formatSummary" : "Vinyl, 7\", 33 ⅓ RPM, EP",
+        "id" : 2298265,
+        "labels" : [
+          {
+            "catno" : "CUT-021",
+            "id" : 131636,
+            "name" : "Cutthroat Records"
+          }
+        ],
+        "masterID" : 0,
+        "title" : "The Wolf E.P.",
+        "year" : 2010
+      }
+    },
+    {
+      "expected" : {
+        "labelCoded" : 13,
+        "redeemHosts" : [
+
+        ],
+        "verdict" : {
+          "reason" : "I Hate Punk Rock put a code in 6 of its 12 vinyl releases in 2009.",
+          "type" : "likely"
+        }
+      },
+      "record" : {
+        "artist" : "((Thorlock))",
+        "coverURL" : null,
+        "dateAdded" : null,
+        "formats" : [
+          {
+            "descriptions" : [
+              "7\"",
+              "45 RPM",
+              "Single"
+            ],
+            "name" : "Vinyl",
+            "qty" : "1",
+            "text" : "Green"
+          }
+        ],
+        "formatSummary" : "Vinyl, 7\", 45 RPM, Single",
+        "id" : 3562105,
+        "labels" : [
+          {
+            "catno" : "IHPR-011",
+            "id" : 131148,
+            "name" : "I Hate Punk Rock"
+          },
+          {
+            "catno" : "none",
+            "id" : 398831,
+            "name" : "Pissfork Anticulture"
+          }
+        ],
+        "masterID" : 1340633,
+        "title" : "Mission Supplement 1A: ((Crumbling Fortress))",
+        "year" : 2009
+      }
+    },
+    {
+      "expected" : {
+        "labelCoded" : 15,
+        "redeemHosts" : [
+
+        ],
+        "verdict" : {
+          "reason" : "Cricket Cemetery put a code in 7 of its 10 vinyl releases in 2015.",
+          "type" : "likely"
+        }
+      },
+      "record" : {
+        "artist" : "Sean Born & Dunc",
+        "coverURL" : null,
+        "dateAdded" : null,
+        "formats" : [
+          {
+            "descriptions" : [
+              "LP",
+              "Album"
+            ],
+            "name" : "Vinyl",
+            "qty" : "1",
+            "text" : ""
+          },
+          {
+            "descriptions" : [
+              "7\"",
+              "45 RPM",
+              "Shape",
+              "EP"
+            ],
+            "name" : "Vinyl",
+            "qty" : "1",
+            "text" : ""
+          },
+          {
+            "descriptions" : [
+              "Limited Edition"
+            ],
+            "name" : "All Media",
+            "qty" : "1",
+            "text" : ""
+          }
+        ],
+        "formatSummary" : "Vinyl, LP, Album + Vinyl, 7\", 45 RPM, Shape, EP + All Media, Limited Edition",
+        "id" : 6483730,
+        "labels" : [
+          {
+            "catno" : "cc#040",
+            "id" : 357497,
+            "name" : "Cricket Cemetery"
+          },
+          {
+            "catno" : "ile#003",
+            "id" : 727810,
+            "name" : "Indie Love Enterprises"
+          }
+        ],
+        "masterID" : 2794967,
+        "title" : "Organic",
+        "year" : 2015
+      }
+    },
+    {
+      "expected" : {
+        "labelCoded" : 7,
+        "redeemHosts" : [
+
+        ],
+        "verdict" : {
+          "reason" : "Howling Owl Records put a code in 3 of its 5 vinyl releases in 2014.",
+          "type" : "likely"
+        }
+      },
+      "record" : {
+        "artist" : "Something Anorak",
+        "coverURL" : null,
+        "dateAdded" : null,
+        "formats" : [
+          {
+            "descriptions" : [
+              "12\"",
+              "Album",
+              "Limited Edition",
+              "Special Edition"
+            ],
+            "name" : "Vinyl",
+            "qty" : "1",
+            "text" : ""
+          }
+        ],
+        "formatSummary" : "Vinyl, 12\", Album, Limited Edition, Special Edition",
+        "id" : 6931775,
+        "labels" : [
+          {
+            "catno" : "HOWL034",
+            "id" : 528462,
+            "name" : "Howling Owl Records"
+          }
+        ],
+        "masterID" : 0,
+        "title" : "Tiny Island",
+        "year" : 2014
+      }
+    },
+    {
+      "expected" : {
+        "labelCoded" : 7,
+        "redeemHosts" : [
+
+        ],
+        "verdict" : {
+          "reason" : "Streetrock Records put a code in 4 of its 7 vinyl releases in 2015.",
+          "type" : "likely"
+        }
+      },
+      "record" : {
+        "artist" : "Working Poor USA",
+        "coverURL" : null,
+        "dateAdded" : null,
+        "formats" : [
+          {
+            "descriptions" : [
+              "7\"",
+              "33 ⅓ RPM",
+              "EP",
+              "Limited Edition"
+            ],
+            "name" : "Vinyl",
+            "qty" : "1",
+            "text" : ""
+          }
+        ],
+        "formatSummary" : "Vinyl, 7\", 33 ⅓ RPM, EP, Limited Edition",
+        "id" : 7126150,
+        "labels" : [
+          {
+            "catno" : "SR-004",
+            "id" : 709358,
+            "name" : "Streetrock Records (2)"
+          }
+        ],
+        "masterID" : 885788,
+        "title" : "Working Poor",
+        "year" : 2015
+      }
+    },
+    {
+      "expected" : {
+        "labelCoded" : 5,
+        "redeemHosts" : [
+
+        ],
+        "verdict" : {
+          "reason" : "Escape From Today put a code in 3 of its 5 vinyl releases in 2015.",
+          "type" : "likely"
+        }
+      },
+      "record" : {
+        "artist" : "Cayman The Animal",
+        "coverURL" : null,
+        "dateAdded" : null,
+        "formats" : [
+          {
+            "descriptions" : [
+              "LP"
+            ],
+            "name" : "Vinyl",
+            "qty" : "1",
+            "text" : ""
+          }
+        ],
+        "formatSummary" : "Vinyl, LP",
+        "id" : 8391195,
+        "labels" : [
+          {
+            "catno" : "EFT072",
+            "id" : 165569,
+            "name" : "Escape From Today"
+          },
+          {
+            "catno" : "SP22",
+            "id" : 241763,
+            "name" : "Sonatine Produzioni"
+          },
+          {
+            "catno" : "DIY",
+            "id" : 883721,
+            "name" : "DIYSCO"
+          }
+        ],
+        "masterID" : 1020432,
+        "title" : "Apple-Linder",
+        "year" : 2015
+      }
+    },
+    {
+      "expected" : {
+        "labelCoded" : 17,
+        "redeemHosts" : [
+          {
+            "host" : "zement.bandcamp.com",
+            "releases" : 2,
+            "url" : "https://zement.bandcamp.com/album/zement-werk"
+          },
+          {
+            "host" : "bandcamp.com",
+            "releases" : 1,
+            "url" : "https://bandcamp.com/yum"
+          }
+        ],
+        "verdict" : {
+          "reason" : "Sunhair Music put a code in 5 of its 10 vinyl releases in 2016.",
+          "type" : "likely"
+        }
+      },
+      "record" : {
+        "artist" : "Da Captain Trips",
+        "coverURL" : null,
+        "dateAdded" : null,
+        "formats" : [
+          {
+            "descriptions" : [
+              "LP",
+              "Album",
+              "Stereo"
+            ],
+            "name" : "Vinyl",
+            "qty" : "1",
+            "text" : "Black/Red Splatter"
+          }
+        ],
+        "formatSummary" : "Vinyl, LP, Album, Stereo",
+        "id" : 8739695,
+        "labels" : [
+          {
+            "catno" : "SH 0016",
+            "id" : 579282,
+            "name" : "Sunhair Music"
+          }
+        ],
+        "masterID" : 1064171,
+        "title" : "Live At Immerhin - Würzburg",
+        "year" : 2016
+      }
+    },
+    {
+      "expected" : {
+        "labelCoded" : 15,
+        "redeemHosts" : [
+
+        ],
+        "verdict" : {
+          "reason" : "Big Brother put a code in 6 of its 9 vinyl releases in 2016.",
+          "type" : "likely"
+        }
+      },
+      "record" : {
+        "artist" : "Oasis",
+        "coverURL" : null,
+        "dateAdded" : null,
+        "formats" : [
+          {
+            "descriptions" : [
+              "12\"",
+              "45 RPM",
+              "Promo"
+            ],
+            "name" : "Vinyl",
+            "qty" : "1",
+            "text" : ""
+          }
+        ],
+        "formatSummary" : "Vinyl, 12\", 45 RPM, Promo",
+        "id" : 9194435,
+        "labels" : [
+          {
+            "catno" : "RKID88T",
+            "id" : 34032,
+            "name" : "Big Brother"
+          }
+        ],
+        "masterID" : 52311,
+        "title" : "Stand By Me",
+        "year" : 2016
+      }
+    },
+    {
+      "expected" : {
+        "labelCoded" : 14,
+        "redeemHosts" : [
+
+        ],
+        "verdict" : {
+          "reason" : "Akuphone put a code in 3 of its 6 vinyl releases in 2017.",
+          "type" : "likely"
+        }
+      },
+      "record" : {
+        "artist" : "Banteay Ampil Band",
+        "coverURL" : null,
+        "dateAdded" : null,
+        "formats" : [
+          {
+            "descriptions" : [
+              "LP",
+              "Album",
+              "Reissue"
+            ],
+            "name" : "Vinyl",
+            "qty" : "1",
+            "text" : ""
+          }
+        ],
+        "formatSummary" : "Vinyl, LP, Album, Reissue",
+        "id" : 9393610,
+        "labels" : [
+          {
+            "catno" : "AKULP1004",
+            "id" : 870699,
+            "name" : "Akuphone"
+          },
+          {
+            "catno" : "AKU-LP-1004",
+            "id" : 870699,
+            "name" : "Akuphone"
+          },
+          {
+            "catno" : "KHMER 001",
+            "id" : 870699,
+            "name" : "Akuphone"
+          }
+        ],
+        "masterID" : 1121133,
+        "title" : "សេរីភាព - Cambodian Liberation Songs",
+        "year" : 2017
+      }
+    },
+    {
+      "expected" : {
+        "labelCoded" : 5,
+        "redeemHosts" : [
+
+        ],
+        "verdict" : {
+          "reason" : "My Animal Home put a code in 4 of its 5 vinyl releases in 2017.",
+          "type" : "likely"
+        }
+      },
+      "record" : {
+        "artist" : "Panda Bear",
+        "coverURL" : null,
+        "dateAdded" : null,
+        "formats" : [
+          {
+            "descriptions" : [
+              "12\"",
+              "45 RPM"
+            ],
+            "name" : "Vinyl",
+            "qty" : "1",
+            "text" : "White"
+          },
+          {
+            "descriptions" : [
+              "12\"",
+              "45 RPM"
+            ],
+            "name" : "Vinyl",
+            "qty" : "1",
+            "text" : "Blue"
+          },
+          {
+            "descriptions" : [
+              "Album",
+              "Club Edition",
+              "Reissue",
+              "Remastered"
+            ],
+            "name" : "All Media",
+            "qty" : "1",
+            "text" : "Gatefold"
+          }
+        ],
+        "formatSummary" : "Vinyl, 12\", 45 RPM + Vinyl, 12\", 45 RPM + All Media, Album, Club Edition, Reissue, Remastered",
+        "id" : 9649225,
+        "labels" : [
+          {
+            "catno" : "MAH08",
+            "id" : 993551,
+            "name" : "My Animal Home"
+          }
+        ],
+        "masterID" : 69822,
+        "title" : "Person Pitch",
+        "year" : 2017
+      }
+    },
+    {
+      "expected" : {
+        "labelCoded" : 0,
+        "redeemHosts" : [
+
+        ],
+        "verdict" : {
+          "type" : "noSign"
+        }
+      },
+      "record" : {
+        "artist" : "Toecutter",
+        "coverURL" : null,
+        "dateAdded" : null,
+        "formats" : [
+          {
+            "descriptions" : [
+              "LP"
+            ],
+            "name" : "Vinyl",
+            "qty" : "2",
+            "text" : ""
+          },
+          {
+            "descriptions" : [
+              "7\"",
+              "45 RPM"
+            ],
+            "name" : "Vinyl",
+            "qty" : "1",
+            "text" : ""
+          },
+          {
+            "descriptions" : [
+              "Album"
+            ],
+            "name" : "All Media",
+            "qty" : "1",
+            "text" : ""
+          }
+        ],
+        "formatSummary" : "Vinyl, LP + Vinyl, 7\", 45 RPM + All Media, Album",
+        "id" : 575780,
+        "labels" : [
+          {
+            "catno" : "TOE CUTTER LP",
+            "id" : 6938,
+            "name" : "System Corrupt"
+          }
+        ],
+        "masterID" : 0,
+        "title" : "We Topia",
+        "year" : 2006
+      }
+    },
+    {
+      "expected" : {
+        "labelCoded" : 4,
+        "redeemHosts" : [
+
+        ],
+        "verdict" : {
+          "type" : "noSign"
+        }
+      },
+      "record" : {
+        "artist" : "Billy Talent",
+        "coverURL" : null,
+        "dateAdded" : null,
+        "formats" : [
+          {
+            "descriptions" : [
+              "LP"
+            ],
+            "name" : "Vinyl",
+            "qty" : "2",
+            "text" : ""
+          },
+          {
+            "descriptions" : [
+
+            ],
+            "name" : "CD",
+            "qty" : "1",
+            "text" : ""
+          },
+          {
+            "descriptions" : [
+              "Album"
+            ],
+            "name" : "All Media",
+            "qty" : "1",
+            "text" : ""
+          }
+        ],
+        "formatSummary" : "Vinyl, LP + CD + All Media, Album",
+        "id" : 3888625,
+        "labels" : [
+          {
+            "catno" : "2564-65598-2",
+            "id" : 52142,
+            "name" : "Warner Music Canada"
+          },
+          {
+            "catno" : "1-559824",
+            "id" : 52142,
+            "name" : "Warner Music Canada"
+          }
+        ],
+        "masterID" : 470463,
+        "title" : "Dead Silence",
+        "year" : 2012
+      }
+    },
+    {
+      "expected" : {
+        "labelCoded" : 7,
+        "redeemHosts" : [
+
+        ],
+        "verdict" : {
+          "type" : "noSign"
+        }
+      },
+      "record" : {
+        "artist" : "Beardfish",
+        "coverURL" : null,
+        "dateAdded" : null,
+        "formats" : [
+          {
+            "descriptions" : [
+              "LP",
+              "Album"
+            ],
+            "name" : "Vinyl",
+            "qty" : "2",
+            "text" : "Blue"
+          },
+          {
+            "descriptions" : [
+              "Album"
+            ],
+            "name" : "CD",
+            "qty" : "1",
+            "text" : ""
+          },
+          {
+            "descriptions" : [
+              "Limited Edition"
+            ],
+            "name" : "All Media",
+            "qty" : "1",
+            "text" : ""
+          }
+        ],
+        "formatSummary" : "Vinyl, LP, Album + CD, Album + All Media, Limited Edition",
+        "id" : 6521425,
+        "labels" : [
+          {
+            "catno" : "IOMLP 413",
+            "id" : 31693,
+            "name" : "Inside Out Music"
+          },
+          {
+            "catno" : "0507011",
+            "id" : 31693,
+            "name" : "Inside Out Music"
+          }
+        ],
+        "masterID" : 781598,
+        "title" : "+4626 - Comfortzone",
+        "year" : 2015
+      }
+    },
+    {
+      "expected" : {
+        "labelCoded" : 7,
+        "redeemHosts" : [
+
+        ],
+        "verdict" : {
+          "type" : "noSign"
+        }
+      },
+      "record" : {
+        "artist" : "Superjoint",
+        "coverURL" : null,
+        "dateAdded" : null,
+        "formats" : [
+          {
+            "descriptions" : [
+              "LP",
+              "Album",
+              "Limited Edition"
+            ],
+            "name" : "Vinyl",
+            "qty" : "1",
+            "text" : "Sea Blue"
+          }
+        ],
+        "formatSummary" : "Vinyl, LP, Album, Limited Edition",
+        "id" : 9559460,
+        "labels" : [
+          {
+            "catno" : "HC0025LP",
+            "id" : 132737,
+            "name" : "Housecore Records"
+          }
+        ],
+        "masterID" : 1087429,
+        "title" : "Caught Up In The Gears Of Application",
+        "year" : 2016
+      }
+    },
+    {
+      "expected" : {
+        "labelCoded" : 0,
+        "redeemHosts" : [
+
+        ],
+        "verdict" : {
+          "type" : "noSign"
+        }
+      },
+      "record" : {
+        "artist" : "Lay-Far",
+        "coverURL" : null,
+        "dateAdded" : null,
+        "formats" : [
+          {
+            "descriptions" : [
+              "LP",
+              "Limited Edition",
+              "Sampler"
+            ],
+            "name" : "Vinyl",
+            "qty" : "1",
+            "text" : "White"
+          }
+        ],
+        "formatSummary" : "Vinyl, LP, Limited Edition, Sampler",
+        "id" : 12446150,
+        "labels" : [
+          {
+            "catno" : "NBTWN011S",
+            "id" : 793103,
+            "name" : "In-Beat-Ween Music"
+          }
+        ],
+        "masterID" : 1774031,
+        "title" : "War Is Over (Album Sampler)",
+        "year" : 2018
+      }
+    },
+    {
+      "expected" : {
+        "labelCoded" : 6,
+        "redeemHosts" : [
+          {
+            "host" : "bandcamp.com",
+            "releases" : 4,
+            "url" : "https://bandcamp.com/yum"
+          }
+        ],
+        "verdict" : {
+          "type" : "noSign"
+        }
+      },
+      "record" : {
+        "artist" : "Bob Destiny",
+        "coverURL" : null,
+        "dateAdded" : null,
+        "formats" : [
+          {
+            "descriptions" : [
+              "7\"",
+              "45 RPM",
+              "Single",
+              "Remastered"
+            ],
+            "name" : "Vinyl",
+            "qty" : "1",
+            "text" : ""
+          }
+        ],
+        "formatSummary" : "Vinyl, 7\", 45 RPM, Single, Remastered",
+        "id" : 14715550,
+        "labels" : [
+          {
+            "catno" : "PHS45002",
+            "id" : 424574,
+            "name" : "Pharaway Sounds"
+          }
+        ],
+        "masterID" : 0,
+        "title" : "Wang Dang / Manha (Troubles)",
+        "year" : 2020
+      }
+    },
+    {
+      "expected" : {
+        "labelCoded" : 1,
+        "redeemHosts" : [
+
+        ],
+        "verdict" : {
+          "type" : "noSign"
+        }
+      },
+      "record" : {
+        "artist" : "Cult Of Luna",
+        "coverURL" : null,
+        "dateAdded" : null,
+        "formats" : [
+          {
+            "descriptions" : [
+              "LP",
+              "EP",
+              "Limited Edition",
+              "Stereo"
+            ],
+            "name" : "Vinyl",
+            "qty" : "1",
+            "text" : "Clear / Silver [Galaxy]"
+          }
+        ],
+        "formatSummary" : "Vinyl, LP, EP, Limited Edition, Stereo",
+        "id" : 17267980,
+        "labels" : [
+          {
+            "catno" : "RC001LP4",
+            "id" : 1696064,
+            "name" : "Red Creek"
+          },
+          {
+            "catno" : "RC001LP4BC",
+            "id" : 1696064,
+            "name" : "Red Creek"
+          }
+        ],
+        "masterID" : 1946767,
+        "title" : "The Raging River",
+        "year" : 2021
+      }
+    },
+    {
+      "expected" : {
+        "labelCoded" : 16,
+        "redeemHosts" : [
+          {
+            "host" : "bandcamp.com",
+            "releases" : 2,
+            "url" : "https://bandcamp.com/yum"
+          }
+        ],
+        "verdict" : {
+          "type" : "noSign"
+        }
+      },
+      "record" : {
+        "artist" : "Dream Unending",
+        "coverURL" : null,
+        "dateAdded" : null,
+        "formats" : [
+          {
+            "descriptions" : [
+              "LP",
+              "Album"
+            ],
+            "name" : "Vinyl",
+            "qty" : "1",
+            "text" : "Halloween Orange Inside Electric Blue With Aqua Blue & Neon Magenta Splatter"
+          }
+        ],
+        "formatSummary" : "Vinyl, LP, Album",
+        "id" : 21925780,
+        "labels" : [
+          {
+            "catno" : "SPIN150",
+            "id" : 42593,
+            "name" : "20 Buck Spin"
+          }
+        ],
+        "masterID" : 2400637,
+        "title" : "Tide Turns Eternal",
+        "year" : 2021
+      }
+    },
+    {
+      "expected" : {
+        "labelCoded" : 16,
+        "redeemHosts" : [
+
+        ],
+        "verdict" : {
+          "type" : "noSign"
+        }
+      },
+      "record" : {
+        "artist" : "TV Girl & Jordana",
+        "coverURL" : null,
+        "dateAdded" : null,
+        "formats" : [
+          {
+            "descriptions" : [
+              "12\"",
+              "Single Sided",
+              "EP",
+              "Limited Edition",
+              "Repress"
+            ],
+            "name" : "Vinyl",
+            "qty" : "1",
+            "text" : "Orange Swirl"
+          }
+        ],
+        "formatSummary" : "Vinyl, 12\", Single Sided, EP, Limited Edition, Repress",
+        "id" : 25797790,
+        "labels" : [
+          {
+            "catno" : "GJ0071-1",
+            "id" : 722994,
+            "name" : "Grand Jury"
+          }
+        ],
+        "masterID" : 2944960,
+        "title" : "Summer's Over",
+        "year" : 2023
+      }
+    },
+    {
+      "expected" : {
+        "labelCoded" : 0,
+        "redeemHosts" : [
+
+        ],
+        "verdict" : {
+          "type" : "noSign"
+        }
+      },
+      "record" : {
+        "artist" : "Jon Hassell",
+        "coverURL" : null,
+        "dateAdded" : null,
+        "formats" : [
+          {
+            "descriptions" : [
+              "LP",
+              "Album",
+              "Reissue",
+              "Remastered"
+            ],
+            "name" : "Vinyl",
+            "qty" : "1",
+            "text" : "180 Gram"
+          }
+        ],
+        "formatSummary" : "Vinyl, LP, Album, Reissue, Remastered",
+        "id" : 29336815,
+        "labels" : [
+          {
+            "catno" : "INT 3004 1",
+            "id" : 37811,
+            "name" : "Intuition Records"
+          }
+        ],
+        "masterID" : 33953,
+        "title" : "The Surgeon Of The Nightsky Restores Dead Things By The Power Of Sound",
+        "year" : 2023
+      }
+    },
+    {
+      "expected" : {
+        "labelCoded" : 4,
+        "redeemHosts" : [
+
+        ],
+        "verdict" : {
+          "type" : "noSign"
+        }
+      },
+      "record" : {
+        "artist" : "Portishead",
+        "coverURL" : null,
+        "dateAdded" : null,
+        "formats" : [
+          {
+            "descriptions" : [
+              "LP",
+              "Album"
+            ],
+            "name" : "Vinyl",
+            "qty" : "1",
+            "text" : ""
+          }
+        ],
+        "formatSummary" : "Vinyl, LP, Album",
+        "id" : 22840,
+        "labels" : [
+          {
+            "catno" : "828 522-1",
+            "id" : 864,
+            "name" : "Go! Beat"
+          }
+        ],
+        "masterID" : 5542,
+        "title" : "Dummy",
+        "year" : 1994
+      }
+    },
+    {
+      "expected" : {
+        "labelCoded" : 6,
+        "redeemHosts" : [
+
+        ],
+        "verdict" : {
+          "type" : "noSign"
+        }
+      },
+      "record" : {
+        "artist" : "New Order",
+        "coverURL" : null,
+        "dateAdded" : null,
+        "formats" : [
+          {
+            "descriptions" : [
+              "LP",
+              "Album"
+            ],
+            "name" : "Vinyl",
+            "qty" : "1",
+            "text" : "Die-cut Sleeve"
+          }
+        ],
+        "formatSummary" : "Vinyl, LP, Album",
+        "id" : 4930615,
+        "labels" : [
+          {
+            "catno" : "FACT 75",
+            "id" : 857,
+            "name" : "Factory"
+          },
+          {
+            "catno" : "FACT SEVENTY FIVE",
+            "id" : 857,
+            "name" : "Factory"
+          },
+          {
+            "catno" : "RTD 11",
+            "id" : 51167,
+            "name" : "Rough Trade"
+          }
+        ],
+        "masterID" : 4071,
+        "title" : "Power, Corruption & Lies",
+        "year" : 1983
+      }
+    },
+    {
+      "expected" : {
+        "labelCoded" : 9,
+        "redeemHosts" : [
+
+        ],
+        "verdict" : {
+          "type" : "noSign"
+        }
+      },
+      "record" : {
+        "artist" : "Marvin Gaye & Tammi Terrell",
+        "coverURL" : null,
+        "dateAdded" : null,
+        "formats" : [
+          {
+            "descriptions" : [
+              "LP",
+              "Album",
+              "Stereo"
+            ],
+            "name" : "Vinyl",
+            "qty" : "1",
+            "text" : ""
+          }
+        ],
+        "formatSummary" : "Vinyl, LP, Album, Stereo",
+        "id" : 11975890,
+        "labels" : [
+          {
+            "catno" : "STMLO 11084",
+            "id" : 33859,
+            "name" : "Tamla Motown"
+          }
+        ],
+        "masterID" : 187134,
+        "title" : "You're All I Need",
+        "year" : 1968
+      }
+    },
+    {
+      "expected" : {
+        "labelCoded" : 1,
+        "redeemHosts" : [
+
+        ],
+        "verdict" : {
+          "reason" : "Added to Discogs after the December 2026 index",
+          "type" : "unknown"
+        }
+      },
+      "record" : {
+        "artist" : "A Beacon School",
+        "coverURL" : null,
+        "dateAdded" : null,
+        "formats" : [
+          {
+            "descriptions" : [
+              "LP",
+              "Album",
+              "Limited Edition",
+              "Reissue",
+              "Stereo"
+            ],
+            "name" : "Vinyl",
+            "qty" : "1",
+            "text" : ""
+          }
+        ],
+        "formatSummary" : "Vinyl, LP, Album, Limited Edition, Reissue, Stereo",
+        "id" : 39200812,
+        "labels" : [
+          {
+            "catno" : "GSHA015LP",
+            "id" : 914460,
+            "name" : "Grind Select"
+          }
+        ],
+        "masterID" : 1434146,
+        "title" : "Cola",
+        "year" : 2024
+      }
+    },
+    {
+      "expected" : {
+        "labelCoded" : 0,
+        "redeemHosts" : [
+
+        ],
+        "verdict" : {
+          "reason" : "Added to Discogs after the December 2026 index",
+          "type" : "unknown"
+        }
+      },
+      "record" : {
+        "artist" : "Polish Club",
+        "coverURL" : null,
+        "dateAdded" : null,
+        "formats" : [
+          {
+            "descriptions" : [
+              "LP",
+              "Album"
+            ],
+            "name" : "Vinyl",
+            "qty" : "1",
+            "text" : ""
+          }
+        ],
+        "formatSummary" : "Vinyl, LP, Album",
+        "id" : 39200911,
+        "labels" : [
+          {
+            "catno" : "POLISH202",
+            "id" : 1907695,
+            "name" : "Polish Club Music Pty Ltd"
+          }
+        ],
+        "masterID" : 0,
+        "title" : "Christmas Stinks!",
+        "year" : 2025
+      }
+    },
+    {
+      "expected" : {
+        "labelCoded" : 7,
+        "redeemHosts" : [
+
+        ],
+        "verdict" : {
+          "reason" : "Étienne put a code in 7 of its 11 vinyl releases in 2017.",
+          "type" : "likely"
+        }
+      },
+      "record" : {
+        "artist" : "Morrissey",
+        "coverURL" : null,
+        "dateAdded" : null,
+        "formats" : [
+          {
+            "descriptions" : [
+              "7\"",
+              "45 RPM",
+              "Single",
+              "Stereo"
+            ],
+            "name" : "Vinyl",
+            "qty" : "1",
+            "text" : "Clear"
+          }
+        ],
+        "formatSummary" : "Vinyl, 7\", 45 RPM, Single, Stereo",
+        "id" : 11223275,
+        "labels" : [
+          {
+            "catno" : "538351551",
+            "id" : null,
+            "name" : "Étienne"
+          },
+          {
+            "catno" : "538351551",
+            "id" : null,
+            "name" : "BMG"
+          }
+        ],
+        "masterID" : 1284447,
+        "title" : "Jacky's Only Happy When She's Up On The Stage",
+        "year" : 2017
+      }
+    },
+    {
+      "expected" : {
+        "labelCoded" : 3,
+        "redeemHosts" : [
+
+        ],
+        "verdict" : {
+          "reason" : "Glistening Examples put a code in 3 of its 6 vinyl releases in 2016.",
+          "type" : "likely"
+        }
+      },
+      "record" : {
+        "artist" : "Olivia Block",
+        "coverURL" : null,
+        "dateAdded" : null,
+        "formats" : [
+          {
+            "descriptions" : [
+              "LP",
+              "Album",
+              "Special Edition"
+            ],
+            "name" : "Vinyl",
+            "qty" : "1",
+            "text" : "Crystal-Clear, Slides Embedded"
+          }
+        ],
+        "formatSummary" : "Vinyl, LP, Album, Special Edition",
+        "id" : 12115565,
+        "labels" : [
+          {
+            "catno" : "GLEX1603",
+            "id" : null,
+            "name" : "Glistening Examples"
+          }
+        ],
+        "masterID" : 1088833,
+        "title" : "Dissolution",
+        "year" : 2016
+      }
+    },
+    {
+      "expected" : {
+        "labelCoded" : 9,
+        "redeemHosts" : [
+
+        ],
+        "verdict" : {
+          "reason" : "Charisma put a code in 9 of its 17 vinyl releases in 2018.",
+          "type" : "likely"
+        }
+      },
+      "record" : {
+        "artist" : "Genesis",
+        "coverURL" : null,
+        "dateAdded" : null,
+        "formats" : [
+          {
+            "descriptions" : [
+              "LP",
+              "Album",
+              "Reissue",
+              "Remastered",
+              "Repress",
+              "Stereo"
+            ],
+            "name" : "Vinyl",
+            "qty" : "1",
+            "text" : "Half Speed Remaster"
+          }
+        ],
+        "formatSummary" : "Vinyl, LP, Album, Reissue, Remastered, Repress, Stereo",
+        "id" : 12464460,
+        "labels" : [
+          {
+            "catno" : "00602567489726",
+            "id" : null,
+            "name" : "Charisma"
+          },
+          {
+            "catno" : "6748972",
+            "id" : null,
+            "name" : "Charisma"
+          },
+          {
+            "catno" : "00602567489726",
+            "id" : null,
+            "name" : "UMC"
+          }
+        ],
+        "masterID" : 28748,
+        "title" : "A Trick Of The Tail",
+        "year" : 2018
+      }
+    },
+    {
+      "expected" : {
+        "labelCoded" : 6,
+        "redeemHosts" : [
+          {
+            "host" : "bandcamp.com",
+            "releases" : 1,
+            "url" : "https://bandcamp.com/yum"
+          }
+        ],
+        "verdict" : {
+          "reason" : "Polí5 put a code in 3 of its 5 vinyl releases in 2019.",
+          "type" : "likely"
+        }
+      },
+      "record" : {
+        "artist" : "Trash On Mars",
+        "coverURL" : null,
+        "dateAdded" : null,
+        "formats" : [
+          {
+            "descriptions" : [
+              "LP"
+            ],
+            "name" : "Vinyl",
+            "qty" : "1",
+            "text" : "Red"
+          },
+          {
+            "descriptions" : [
+              "LP"
+            ],
+            "name" : "Vinyl",
+            "qty" : "1",
+            "text" : "Black"
+          },
+          {
+            "descriptions" : [
+              "Album",
+              "Limited Edition"
+            ],
+            "name" : "All Media",
+            "qty" : "1",
+            "text" : ""
+          }
+        ],
+        "formatSummary" : "Vinyl, LP + Vinyl, LP + All Media, Album, Limited Edition",
+        "id" : 14614605,
+        "labels" : [
+          {
+            "catno" : "EPP 156-1",
+            "id" : null,
+            "name" : "Polí5"
+          }
+        ],
+        "masterID" : 0,
+        "title" : "Trash On Mars Soundtrack",
+        "year" : 2019
+      }
+    },
+    {
+      "expected" : {
+        "labelCoded" : 13,
+        "redeemHosts" : [
+          {
+            "host" : "bandcamp.com",
+            "releases" : 2,
+            "url" : "https://bandcamp.com/yum"
+          }
+        ],
+        "verdict" : {
+          "reason" : "A Turntable Friend put a code in 6 of its 12 vinyl releases in 2020.",
+          "type" : "likely"
+        }
+      },
+      "record" : {
+        "artist" : "The Room In The Wood",
+        "coverURL" : null,
+        "dateAdded" : null,
+        "formats" : [
+          {
+            "descriptions" : [
+              "LP",
+              "Album",
+              "Limited Edition"
+            ],
+            "name" : "Vinyl",
+            "qty" : "1",
+            "text" : "Red"
+          }
+        ],
+        "formatSummary" : "Vinyl, LP, Album, Limited Edition",
+        "id" : 15445620,
+        "labels" : [
+          {
+            "catno" : "TURN71LP",
+            "id" : null,
+            "name" : "A Turntable Friend"
+          }
+        ],
+        "masterID" : 3468580,
+        "title" : "We're The Martians, Now",
+        "year" : 2020
+      }
+    }
+  ],
+  "meta" : {
+    "dump" : "December 2026",
+    "max_release_id" : 39200811
+  }
+}

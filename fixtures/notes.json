@@ -1,0 +1,104 @@
+{
+  "addressNote" : [
+    {
+      "address" : "https://bandcamp.com/yum",
+      "expected" : "Redeem the download code at https://bandcamp.com/yum."
+    },
+    {
+      "address" : "https://myplaydigital.com",
+      "expected" : "Redeem the download code at https://myplaydigital.com."
+    }
+  ],
+  "discogsNote" : [
+    {
+      "expected" : "Includes a download code.",
+      "redeem" : null,
+      "spot" : null
+    },
+    {
+      "expected" : "Includes a download code. Redeem at https://bandcamp.com/yum.",
+      "redeem" : "https://bandcamp.com/yum",
+      "spot" : null
+    },
+    {
+      "expected" : "Includes a download card.",
+      "redeem" : null,
+      "spot" : "card"
+    },
+    {
+      "expected" : "Includes a download card. Redeem at https://bandcamp.com/yum.",
+      "redeem" : "https://bandcamp.com/yum",
+      "spot" : "card"
+    },
+    {
+      "expected" : "Download code printed on the sticker.",
+      "redeem" : null,
+      "spot" : "sticker"
+    },
+    {
+      "expected" : "Download code printed on the sticker. Redeem at https://bandcamp.com/yum.",
+      "redeem" : "https://bandcamp.com/yum",
+      "spot" : "sticker"
+    },
+    {
+      "expected" : "Download code printed on the inner sleeve.",
+      "redeem" : null,
+      "spot" : "innerSleeve"
+    },
+    {
+      "expected" : "Download code printed on the inner sleeve. Redeem at https://bandcamp.com/yum.",
+      "redeem" : "https://bandcamp.com/yum",
+      "spot" : "innerSleeve"
+    },
+    {
+      "expected" : "Download code printed on the packaging.",
+      "redeem" : null,
+      "spot" : "printed"
+    },
+    {
+      "expected" : "Download code printed on the packaging. Redeem at https://bandcamp.com/yum.",
+      "redeem" : "https://bandcamp.com/yum",
+      "spot" : "printed"
+    },
+    {
+      "expected" : "Download code printed on the obi.",
+      "redeem" : null,
+      "spot" : "obi"
+    },
+    {
+      "expected" : "Download code printed on the obi. Redeem at https://bandcamp.com/yum.",
+      "redeem" : "https://bandcamp.com/yum",
+      "spot" : "obi"
+    },
+    {
+      "expected" : "Download code printed on the back cover.",
+      "redeem" : null,
+      "spot" : "backCover"
+    },
+    {
+      "expected" : "Download code printed on the back cover. Redeem at https://bandcamp.com/yum.",
+      "redeem" : "https://bandcamp.com/yum",
+      "spot" : "backCover"
+    },
+    {
+      "expected" : "Download code printed inside the gatefold.",
+      "redeem" : null,
+      "spot" : "gatefold"
+    },
+    {
+      "expected" : "Download code printed inside the gatefold. Redeem at https://bandcamp.com/yum.",
+      "redeem" : "https://bandcamp.com/yum",
+      "spot" : "gatefold"
+    },
+    {
+      "expected" : "Includes booklet with download code.",
+      "redeem" : null,
+      "spot" : "booklet"
+    },
+    {
+      "expected" : "Includes booklet with download code. Redeem at https://bandcamp.com/yum.",
+      "redeem" : "https://bandcamp.com/yum",
+      "spot" : "booklet"
+    }
+  ]
+}

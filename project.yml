@@ -1,0 +1,83 @@
+name: Unsleeved
+options:
+  bundleIdPrefix: app.unsleeved
+  deploymentTarget:
+    macOS: "14.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: "5.10"
+    MACOSX_DEPLOYMENT_TARGET: "14.0"
+    CODE_SIGN_IDENTITY: "-"
+    CODE_SIGN_STYLE: Manual
+    DEVELOPMENT_TEAM: ""
+    ENABLE_HARDENED_RUNTIME: NO
+    MARKETING_VERSION: 0.1.0
+    CURRENT_PROJECT_VERSION: 1
+targets:
+  Unsleeved:
+    type: application
+    platform: macOS
+    sources:
+      - Sources/Core
+      - Sources/App
+      - path: Resources
+        optional: true
+        buildPhase: resources
+    info:
+      path: Sources/App/Info.plist
+      properties:
+        CFBundleDisplayName: Unsleeved
+        CFBundleShortVersionString: "$(MARKETING_VERSION)"
+        CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
+        LSApplicationCategoryType: public.app-category.music
+        CFBundleIconFile: AppIcon
+        NSHumanReadableCopyright: "Copyright © 2026 The Unsleeved contributors. MIT licensed. Uses Discogs data (CC0) and the Discogs API."
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: app.unsleeved.mac
+  unsleeved-distill:
+    type: tool
+    platform: macOS
+    sources:
+      - Sources/Core/SQLite.swift
+      - Sources/Core/Detection.swift
+      - Sources/Distill
+  unsleeved-fixtures:
+    type: tool
+    platform: macOS
+    sources:
+      - Sources/Core/SQLite.swift
+      - Sources/Core/Detection.swift
+      - Sources/Core/Models.swift
+      - Sources/Core/CodeIndex.swift
+      - Sources/Core/Marks.swift
+      - Sources/Core/FixtureJSON.swift
+      - Sources/Fixtures
+  UnsleevedTests:
+    type: bundle.unit-test
+    platform: macOS
+    sources: [Tests]
+    dependencies:
+      - target: Unsleeved
+    settings:
+      base:
+        TEST_HOST: "$(BUILT_PRODUCTS_DIR)/Unsleeved.app/Contents/MacOS/Unsleeved"
+        BUNDLE_LOADER: "$(TEST_HOST)"
+        GENERATE_INFOPLIST_FILE: YES
+schemes:
+  Unsleeved:
+    build:
+      targets:
+        Unsleeved: all
+        UnsleevedTests: [test]
+    test:
+      targets: [UnsleevedTests]
+  unsleeved-distill:
+    build:
+      targets:
+        unsleeved-distill: all
+  unsleeved-fixtures:
+    build:
+      targets:
+        unsleeved-fixtures: all

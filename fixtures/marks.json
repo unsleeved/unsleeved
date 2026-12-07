@@ -1,0 +1,3028 @@
+[
+  {
+    "expected" : {
+      "contribution" : null,
+      "contributionKind" : null,
+      "correction" : null,
+      "discogsNote" : "Includes a download code. Redeem at https://bandcamp.com/yum.",
+      "isNews" : false,
+      "verdict" : {
+        "detection" : {
+          "bandcamp" : true,
+          "expiry" : null,
+          "kind" : "notes",
+          "redeemURL" : "https://bandcamp.com/yum",
+          "snippet" : "Includes download card.",
+          "spots" : [
+            "card"
+          ]
+        },
+        "type" : "confirmed"
+      }
+    },
+    "indexSaid" : {
+      "detection" : {
+        "bandcamp" : true,
+        "expiry" : null,
+        "kind" : "notes",
+        "redeemURL" : "https://bandcamp.com/yum",
+        "snippet" : "Includes download card.",
+        "spots" : [
+          "card"
+        ]
+      },
+      "type" : "confirmed"
+    },
+    "record" : {
+      "artist" : "Lite",
+      "coverURL" : null,
+      "dateAdded" : null,
+      "formats" : [
+
+      ],
+      "formatSummary" : "Vinyl, LP, Album",
+      "id" : 14149147,
+      "labels" : [
+        {
+          "catno" : "TSR209",
+          "id" : 193702,
+          "name" : "Topshelf Records (2)"
+        }
+      ],
+      "masterID" : 1599412,
+      "title" : "Multiple",
+      "year" : 2019
+    },
+    "state" : null
+  },
+  {
+    "expected" : {
+      "contribution" : null,
+      "contributionKind" : null,
+      "correction" : null,
+      "discogsNote" : "Includes a download card. Redeem at https://bandcamp.com/yum.",
+      "isNews" : false,
+      "verdict" : {
+        "detection" : {
+          "bandcamp" : true,
+          "expiry" : null,
+          "kind" : "notes",
+          "redeemURL" : "https://bandcamp.com/yum",
+          "snippet" : "Includes download card.",
+          "spots" : [
+            "card"
+          ]
+        },
+        "type" : "confirmed"
+      }
+    },
+    "indexSaid" : {
+      "detection" : {
+        "bandcamp" : true,
+        "expiry" : null,
+        "kind" : "notes",
+        "redeemURL" : "https://bandcamp.com/yum",
+        "snippet" : "Includes download card.",
+        "spots" : [
+          "card"
+        ]
+      },
+      "type" : "confirmed"
+    },
+    "record" : {
+      "artist" : "Lite",
+      "coverURL" : null,
+      "dateAdded" : null,
+      "formats" : [
+
+      ],
+      "formatSummary" : "Vinyl, LP, Album",
+      "id" : 14149147,
+      "labels" : [
+        {
+          "catno" : "TSR209",
+          "id" : 193702,
+          "name" : "Topshelf Records (2)"
+        }
+      ],
+      "masterID" : 1599412,
+      "title" : "Multiple",
+      "year" : 2019
+    },
+    "state" : {
+      "filedTo" : null,
+      "foundIt" : true,
+      "ownRip" : null,
+      "redeemAt" : "https://bandcamp.com/yum",
+      "redeemed" : false,
+      "redeemedOn" : null,
+      "sentToDiscogs" : null,
+      "sentWhat" : null,
+      "spot" : "card"
+    }
+  },
+  {
+    "expected" : {
+      "contribution" : null,
+      "contributionKind" : null,
+      "correction" : null,
+      "discogsNote" : "Includes booklet with download code. Redeem at https://bandcamp.com/yum.",
+      "isNews" : false,
+      "verdict" : {
+        "detection" : {
+          "bandcamp" : true,
+          "expiry" : null,
+          "kind" : "notes",
+          "redeemURL" : "https://bandcamp.com/yum",
+          "snippet" : "Includes download card.",
+          "spots" : [
+            "card"
+          ]
+        },
+        "type" : "confirmed"
+      }
+    },
+    "indexSaid" : {
+      "detection" : {
+        "bandcamp" : true,
+        "expiry" : null,
+        "kind" : "notes",
+        "redeemURL" : "https://bandcamp.com/yum",
+        "snippet" : "Includes download card.",
+        "spots" : [
+          "card"
+        ]
+      },
+      "type" : "confirmed"
+    },
+    "record" : {
+      "artist" : "Lite",
+      "coverURL" : null,
+      "dateAdded" : null,
+      "formats" : [
+
+      ],
+      "formatSummary" : "Vinyl, LP, Album",
+      "id" : 14149147,
+      "labels" : [
+        {
+          "catno" : "TSR209",
+          "id" : 193702,
+          "name" : "Topshelf Records (2)"
+        }
+      ],
+      "masterID" : 1599412,
+      "title" : "Multiple",
+      "year" : 2019
+    },
+    "state" : {
+      "filedTo" : null,
+      "foundIt" : true,
+      "ownRip" : null,
+      "redeemAt" : null,
+      "redeemed" : false,
+      "redeemedOn" : null,
+      "sentToDiscogs" : null,
+      "sentWhat" : null,
+      "spot" : "booklet"
+    }
+  },
+  {
+    "expected" : {
+      "contribution" : "live",
+      "contributionKind" : "code",
+      "correction" : null,
+      "discogsNote" : "Includes a download card. Redeem at https://bandcamp.com/yum.",
+      "isNews" : false,
+      "verdict" : {
+        "detection" : {
+          "bandcamp" : true,
+          "expiry" : null,
+          "kind" : "notes",
+          "redeemURL" : "https://bandcamp.com/yum",
+          "snippet" : "Includes download card.",
+          "spots" : [
+            "card"
+          ]
+        },
+        "type" : "confirmed"
+      }
+    },
+    "indexSaid" : {
+      "detection" : {
+        "bandcamp" : true,
+        "expiry" : null,
+        "kind" : "notes",
+        "redeemURL" : "https://bandcamp.com/yum",
+        "snippet" : "Includes download card.",
+        "spots" : [
+          "card"
+        ]
+      },
+      "type" : "confirmed"
+    },
+    "record" : {
+      "artist" : "Lite",
+      "coverURL" : null,
+      "dateAdded" : null,
+      "formats" : [
+
+      ],
+      "formatSummary" : "Vinyl, LP, Album",
+      "id" : 14149147,
+      "labels" : [
+        {
+          "catno" : "TSR209",
+          "id" : 193702,
+          "name" : "Topshelf Records (2)"
+        }
+      ],
+      "masterID" : 1599412,
+      "title" : "Multiple",
+      "year" : 2019
+    },
+    "state" : {
+      "filedTo" : null,
+      "foundIt" : true,
+      "ownRip" : null,
+      "redeemAt" : null,
+      "redeemed" : false,
+      "redeemedOn" : null,
+      "sentToDiscogs" : "2026-12-01",
+      "sentWhat" : "code",
+      "spot" : "card"
+    }
+  },
+  {
+    "expected" : {
+      "contribution" : null,
+      "contributionKind" : null,
+      "correction" : {
+        "artist" : "Lite",
+        "has_code" : false,
+        "index_said" : "Code confirmed",
+        "label" : "Topshelf Records (2)",
+        "label_id" : 193702,
+        "master_id" : 1599412,
+        "redeem" : null,
+        "release_id" : 14149147,
+        "reported_on" : "2026-12-07",
+        "spot" : null,
+        "title" : "Multiple",
+        "year" : 2019
+      },
+      "discogsNote" : "Includes a download code. Redeem at https://bandcamp.com/yum.",
+      "isNews" : true,
+      "verdict" : {
+        "type" : "noSign"
+      }
+    },
+    "indexSaid" : {
+      "detection" : {
+        "bandcamp" : true,
+        "expiry" : null,
+        "kind" : "notes",
+        "redeemURL" : "https://bandcamp.com/yum",
+        "snippet" : "Includes download card.",
+        "spots" : [
+          "card"
+        ]
+      },
+      "type" : "confirmed"
+    },
+    "record" : {
+      "artist" : "Lite",
+      "coverURL" : null,
+      "dateAdded" : null,
+      "formats" : [
+
+      ],
+      "formatSummary" : "Vinyl, LP, Album",
+      "id" : 14149147,
+      "labels" : [
+        {
+          "catno" : "TSR209",
+          "id" : 193702,
+          "name" : "Topshelf Records (2)"
+        }
+      ],
+      "masterID" : 1599412,
+      "title" : "Multiple",
+      "year" : 2019
+    },
+    "state" : {
+      "filedTo" : null,
+      "foundIt" : false,
+      "ownRip" : null,
+      "redeemAt" : null,
+      "redeemed" : false,
+      "redeemedOn" : null,
+      "sentToDiscogs" : null,
+      "sentWhat" : null,
+      "spot" : null
+    }
+  },
+  {
+    "expected" : {
+      "contribution" : null,
+      "contributionKind" : null,
+      "correction" : null,
+      "discogsNote" : "Includes a download code. Redeem at https://myplaydigital.com.",
+      "isNews" : false,
+      "verdict" : {
+        "detection" : {
+          "bandcamp" : true,
+          "expiry" : null,
+          "kind" : "notes",
+          "redeemURL" : "https://bandcamp.com/yum",
+          "snippet" : "Includes download card.",
+          "spots" : [
+            "card"
+          ]
+        },
+        "type" : "confirmed"
+      }
+    },
+    "indexSaid" : {
+      "detection" : {
+        "bandcamp" : true,
+        "expiry" : null,
+        "kind" : "notes",
+        "redeemURL" : "https://bandcamp.com/yum",
+        "snippet" : "Includes download card.",
+        "spots" : [
+          "card"
+        ]
+      },
+      "type" : "confirmed"
+    },
+    "record" : {
+      "artist" : "Lite",
+      "coverURL" : null,
+      "dateAdded" : null,
+      "formats" : [
+
+      ],
+      "formatSummary" : "Vinyl, LP, Album",
+      "id" : 14149147,
+      "labels" : [
+        {
+          "catno" : "TSR209",
+          "id" : 193702,
+          "name" : "Topshelf Records (2)"
+        }
+      ],
+      "masterID" : 1599412,
+      "title" : "Multiple",
+      "year" : 2019
+    },
+    "state" : {
+      "filedTo" : null,
+      "foundIt" : null,
+      "ownRip" : null,
+      "redeemAt" : "https://myplaydigital.com",
+      "redeemed" : false,
+      "redeemedOn" : null,
+      "sentToDiscogs" : null,
+      "sentWhat" : null,
+      "spot" : null
+    }
+  },
+  {
+    "expected" : {
+      "contribution" : "live",
+      "contributionKind" : "address",
+      "correction" : null,
+      "discogsNote" : "Redeem the download code at https://myplaydigital.com.",
+      "isNews" : false,
+      "verdict" : {
+        "detection" : {
+          "bandcamp" : true,
+          "expiry" : null,
+          "kind" : "notes",
+          "redeemURL" : "https://bandcamp.com/yum",
+          "snippet" : "Includes download card.",
+          "spots" : [
+            "card"
+          ]
+        },
+        "type" : "confirmed"
+      }
+    },
+    "indexSaid" : {
+      "detection" : {
+        "bandcamp" : true,
+        "expiry" : null,
+        "kind" : "notes",
+        "redeemURL" : "https://bandcamp.com/yum",
+        "snippet" : "Includes download card.",
+        "spots" : [
+          "card"
+        ]
+      },
+      "type" : "confirmed"
+    },
+    "record" : {
+      "artist" : "Lite",
+      "coverURL" : null,
+      "dateAdded" : null,
+      "formats" : [
+
+      ],
+      "formatSummary" : "Vinyl, LP, Album",
+      "id" : 14149147,
+      "labels" : [
+        {
+          "catno" : "TSR209",
+          "id" : 193702,
+          "name" : "Topshelf Records (2)"
+        }
+      ],
+      "masterID" : 1599412,
+      "title" : "Multiple",
+      "year" : 2019
+    },
+    "state" : {
+      "filedTo" : null,
+      "foundIt" : null,
+      "ownRip" : null,
+      "redeemAt" : "https://myplaydigital.com",
+      "redeemed" : false,
+      "redeemedOn" : null,
+      "sentToDiscogs" : "2026-12-01",
+      "sentWhat" : "address",
+      "spot" : null
+    }
+  },
+  {
+    "expected" : {
+      "contribution" : null,
+      "contributionKind" : null,
+      "correction" : null,
+      "discogsNote" : "Includes a download code. Redeem at https://bandcamp.com/yum.",
+      "isNews" : false,
+      "verdict" : {
+        "detection" : {
+          "bandcamp" : true,
+          "expiry" : null,
+          "kind" : "notes",
+          "redeemURL" : "https://bandcamp.com/yum",
+          "snippet" : "Includes download card.",
+          "spots" : [
+            "card"
+          ]
+        },
+        "type" : "confirmed"
+      }
+    },
+    "indexSaid" : {
+      "detection" : {
+        "bandcamp" : true,
+        "expiry" : null,
+        "kind" : "notes",
+        "redeemURL" : "https://bandcamp.com/yum",
+        "snippet" : "Includes download card.",
+        "spots" : [
+          "card"
+        ]
+      },
+      "type" : "confirmed"
+    },
+    "record" : {
+      "artist" : "Lite",
+      "coverURL" : null,
+      "dateAdded" : null,
+      "formats" : [
+
+      ],
+      "formatSummary" : "Vinyl, LP, Album",
+      "id" : 14149147,
+      "labels" : [
+        {
+          "catno" : "TSR209",
+          "id" : 193702,
+          "name" : "Topshelf Records (2)"
+        }
+      ],
+      "masterID" : 1599412,
+      "title" : "Multiple",
+      "year" : 2019
+    },
+    "state" : {
+      "filedTo" : null,
+      "foundIt" : true,
+      "ownRip" : null,
+      "redeemAt" : null,
+      "redeemed" : true,
+      "redeemedOn" : "2026-12-02",
+      "sentToDiscogs" : null,
+      "sentWhat" : null,
+      "spot" : null
+    }
+  },
+  {
+    "expected" : {
+      "contribution" : null,
+      "contributionKind" : null,
+      "correction" : null,
+      "discogsNote" : "Includes a download code.",
+      "isNews" : false,
+      "verdict" : {
+        "detection" : {
+          "bandcamp" : false,
+          "expiry" : null,
+          "kind" : "notes",
+          "redeemURL" : null,
+          "snippet" : "Includes download card.",
+          "spots" : [
+            "card"
+          ]
+        },
+        "type" : "confirmed"
+      }
+    },
+    "indexSaid" : {
+      "detection" : {
+        "bandcamp" : false,
+        "expiry" : null,
+        "kind" : "notes",
+        "redeemURL" : null,
+        "snippet" : "Includes download card.",
+        "spots" : [
+          "card"
+        ]
+      },
+      "type" : "confirmed"
+    },
+    "record" : {
+      "artist" : "Lite",
+      "coverURL" : null,
+      "dateAdded" : null,
+      "formats" : [
+
+      ],
+      "formatSummary" : "Vinyl, LP, Album",
+      "id" : 14149147,
+      "labels" : [
+        {
+          "catno" : "TSR209",
+          "id" : 193702,
+          "name" : "Topshelf Records (2)"
+        }
+      ],
+      "masterID" : 1599412,
+      "title" : "Multiple",
+      "year" : 2019
+    },
+    "state" : null
+  },
+  {
+    "expected" : {
+      "contribution" : "toAdd",
+      "contributionKind" : "address",
+      "correction" : {
+        "artist" : "Lite",
+        "has_code" : true,
+        "index_said" : "Code confirmed",
+        "label" : "Topshelf Records (2)",
+        "label_id" : 193702,
+        "master_id" : 1599412,
+        "redeem" : "https://bandcamp.com/yum",
+        "release_id" : 14149147,
+        "reported_on" : "2026-12-07",
+        "spot" : "card",
+        "title" : "Multiple",
+        "year" : 2019
+      },
+      "discogsNote" : "Redeem the download code at https://bandcamp.com/yum.",
+      "isNews" : true,
+      "verdict" : {
+        "detection" : {
+          "bandcamp" : true,
+          "expiry" : null,
+          "kind" : "notes",
+          "redeemURL" : "https://bandcamp.com/yum",
+          "snippet" : "Includes download card.",
+          "spots" : [
+            "card"
+          ]
+        },
+        "type" : "confirmed"
+      }
+    },
+    "indexSaid" : {
+      "detection" : {
+        "bandcamp" : false,
+        "expiry" : null,
+        "kind" : "notes",
+        "redeemURL" : null,
+        "snippet" : "Includes download card.",
+        "spots" : [
+          "card"
+        ]
+      },
+      "type" : "confirmed"
+    },
+    "record" : {
+      "artist" : "Lite",
+      "coverURL" : null,
+      "dateAdded" : null,
+      "formats" : [
+
+      ],
+      "formatSummary" : "Vinyl, LP, Album",
+      "id" : 14149147,
+      "labels" : [
+        {
+          "catno" : "TSR209",
+          "id" : 193702,
+          "name" : "Topshelf Records (2)"
+        }
+      ],
+      "masterID" : 1599412,
+      "title" : "Multiple",
+      "year" : 2019
+    },
+    "state" : {
+      "filedTo" : null,
+      "foundIt" : true,
+      "ownRip" : null,
+      "redeemAt" : "https://bandcamp.com/yum",
+      "redeemed" : false,
+      "redeemedOn" : null,
+      "sentToDiscogs" : null,
+      "sentWhat" : null,
+      "spot" : "card"
+    }
+  },
+  {
+    "expected" : {
+      "contribution" : null,
+      "contributionKind" : null,
+      "correction" : null,
+      "discogsNote" : "Includes booklet with download code.",
+      "isNews" : false,
+      "verdict" : {
+        "detection" : {
+          "bandcamp" : false,
+          "expiry" : null,
+          "kind" : "notes",
+          "redeemURL" : null,
+          "snippet" : "Includes download card.",
+          "spots" : [
+            "card"
+          ]
+        },
+        "type" : "confirmed"
+      }
+    },
+    "indexSaid" : {
+      "detection" : {
+        "bandcamp" : false,
+        "expiry" : null,
+        "kind" : "notes",
+        "redeemURL" : null,
+        "snippet" : "Includes download card.",
+        "spots" : [
+          "card"
+        ]
+      },
+      "type" : "confirmed"
+    },
+    "record" : {
+      "artist" : "Lite",
+      "coverURL" : null,
+      "dateAdded" : null,
+      "formats" : [
+
+      ],
+      "formatSummary" : "Vinyl, LP, Album",
+      "id" : 14149147,
+      "labels" : [
+        {
+          "catno" : "TSR209",
+          "id" : 193702,
+          "name" : "Topshelf Records (2)"
+        }
+      ],
+      "masterID" : 1599412,
+      "title" : "Multiple",
+      "year" : 2019
+    },
+    "state" : {
+      "filedTo" : null,
+      "foundIt" : true,
+      "ownRip" : null,
+      "redeemAt" : null,
+      "redeemed" : false,
+      "redeemedOn" : null,
+      "sentToDiscogs" : null,
+      "sentWhat" : null,
+      "spot" : "booklet"
+    }
+  },
+  {
+    "expected" : {
+      "contribution" : "live",
+      "contributionKind" : "code",
+      "correction" : null,
+      "discogsNote" : "Includes a download card.",
+      "isNews" : false,
+      "verdict" : {
+        "detection" : {
+          "bandcamp" : false,
+          "expiry" : null,
+          "kind" : "notes",
+          "redeemURL" : null,
+          "snippet" : "Includes download card.",
+          "spots" : [
+            "card"
+          ]
+        },
+        "type" : "confirmed"
+      }
+    },
+    "indexSaid" : {
+      "detection" : {
+        "bandcamp" : false,
+        "expiry" : null,
+        "kind" : "notes",
+        "redeemURL" : null,
+        "snippet" : "Includes download card.",
+        "spots" : [
+          "card"
+        ]
+      },
+      "type" : "confirmed"
+    },
+    "record" : {
+      "artist" : "Lite",
+      "coverURL" : null,
+      "dateAdded" : null,
+      "formats" : [
+
+      ],
+      "formatSummary" : "Vinyl, LP, Album",
+      "id" : 14149147,
+      "labels" : [
+        {
+          "catno" : "TSR209",
+          "id" : 193702,
+          "name" : "Topshelf Records (2)"
+        }
+      ],
+      "masterID" : 1599412,
+      "title" : "Multiple",
+      "year" : 2019
+    },
+    "state" : {
+      "filedTo" : null,
+      "foundIt" : true,
+      "ownRip" : null,
+      "redeemAt" : null,
+      "redeemed" : false,
+      "redeemedOn" : null,
+      "sentToDiscogs" : "2026-12-01",
+      "sentWhat" : "code",
+      "spot" : "card"
+    }
+  },
+  {
+    "expected" : {
+      "contribution" : null,
+      "contributionKind" : null,
+      "correction" : {
+        "artist" : "Lite",
+        "has_code" : false,
+        "index_said" : "Code confirmed",
+        "label" : "Topshelf Records (2)",
+        "label_id" : 193702,
+        "master_id" : 1599412,
+        "redeem" : null,
+        "release_id" : 14149147,
+        "reported_on" : "2026-12-07",
+        "spot" : null,
+        "title" : "Multiple",
+        "year" : 2019
+      },
+      "discogsNote" : "Includes a download code.",
+      "isNews" : true,
+      "verdict" : {
+        "type" : "noSign"
+      }
+    },
+    "indexSaid" : {
+      "detection" : {
+        "bandcamp" : false,
+        "expiry" : null,
+        "kind" : "notes",
+        "redeemURL" : null,
+        "snippet" : "Includes download card.",
+        "spots" : [
+          "card"
+        ]
+      },
+      "type" : "confirmed"
+    },
+    "record" : {
+      "artist" : "Lite",
+      "coverURL" : null,
+      "dateAdded" : null,
+      "formats" : [
+
+      ],
+      "formatSummary" : "Vinyl, LP, Album",
+      "id" : 14149147,
+      "labels" : [
+        {
+          "catno" : "TSR209",
+          "id" : 193702,
+          "name" : "Topshelf Records (2)"
+        }
+      ],
+      "masterID" : 1599412,
+      "title" : "Multiple",
+      "year" : 2019
+    },
+    "state" : {
+      "filedTo" : null,
+      "foundIt" : false,
+      "ownRip" : null,
+      "redeemAt" : null,
+      "redeemed" : false,
+      "redeemedOn" : null,
+      "sentToDiscogs" : null,
+      "sentWhat" : null,
+      "spot" : null
+    }
+  },
+  {
+    "expected" : {
+      "contribution" : "toAdd",
+      "contributionKind" : "address",
+      "correction" : {
+        "artist" : "Lite",
+        "has_code" : true,
+        "index_said" : "Code confirmed",
+        "label" : "Topshelf Records (2)",
+        "label_id" : 193702,
+        "master_id" : 1599412,
+        "redeem" : "https://myplaydigital.com",
+        "release_id" : 14149147,
+        "reported_on" : "2026-12-07",
+        "spot" : null,
+        "title" : "Multiple",
+        "year" : 2019
+      },
+      "discogsNote" : "Redeem the download code at https://myplaydigital.com.",
+      "isNews" : true,
+      "verdict" : {
+        "detection" : {
+          "bandcamp" : false,
+          "expiry" : null,
+          "kind" : "notes",
+          "redeemURL" : "https://myplaydigital.com",
+          "snippet" : "Includes download card.",
+          "spots" : [
+            "card"
+          ]
+        },
+        "type" : "confirmed"
+      }
+    },
+    "indexSaid" : {
+      "detection" : {
+        "bandcamp" : false,
+        "expiry" : null,
+        "kind" : "notes",
+        "redeemURL" : null,
+        "snippet" : "Includes download card.",
+        "spots" : [
+          "card"
+        ]
+      },
+      "type" : "confirmed"
+    },
+    "record" : {
+      "artist" : "Lite",
+      "coverURL" : null,
+      "dateAdded" : null,
+      "formats" : [
+
+      ],
+      "formatSummary" : "Vinyl, LP, Album",
+      "id" : 14149147,
+      "labels" : [
+        {
+          "catno" : "TSR209",
+          "id" : 193702,
+          "name" : "Topshelf Records (2)"
+        }
+      ],
+      "masterID" : 1599412,
+      "title" : "Multiple",
+      "year" : 2019
+    },
+    "state" : {
+      "filedTo" : null,
+      "foundIt" : null,
+      "ownRip" : null,
+      "redeemAt" : "https://myplaydigital.com",
+      "redeemed" : false,
+      "redeemedOn" : null,
+      "sentToDiscogs" : null,
+      "sentWhat" : null,
+      "spot" : null
+    }
+  },
+  {
+    "expected" : {
+      "contribution" : "sent",
+      "contributionKind" : "address",
+      "correction" : {
+        "artist" : "Lite",
+        "has_code" : true,
+        "index_said" : "Code confirmed",
+        "label" : "Topshelf Records (2)",
+        "label_id" : 193702,
+        "master_id" : 1599412,
+        "redeem" : "https://myplaydigital.com",
+        "release_id" : 14149147,
+        "reported_on" : "2026-12-07",
+        "spot" : null,
+        "title" : "Multiple",
+        "year" : 2019
+      },
+      "discogsNote" : "Redeem the download code at https://myplaydigital.com.",
+      "isNews" : true,
+      "verdict" : {
+        "detection" : {
+          "bandcamp" : false,
+          "expiry" : null,
+          "kind" : "notes",
+          "redeemURL" : "https://myplaydigital.com",
+          "snippet" : "Includes download card.",
+          "spots" : [
+            "card"
+          ]
+        },
+        "type" : "confirmed"
+      }
+    },
+    "indexSaid" : {
+      "detection" : {
+        "bandcamp" : false,
+        "expiry" : null,
+        "kind" : "notes",
+        "redeemURL" : null,
+        "snippet" : "Includes download card.",
+        "spots" : [
+          "card"
+        ]
+      },
+      "type" : "confirmed"
+    },
+    "record" : {
+      "artist" : "Lite",
+      "coverURL" : null,
+      "dateAdded" : null,
+      "formats" : [
+
+      ],
+      "formatSummary" : "Vinyl, LP, Album",
+      "id" : 14149147,
+      "labels" : [
+        {
+          "catno" : "TSR209",
+          "id" : 193702,
+          "name" : "Topshelf Records (2)"
+        }
+      ],
+      "masterID" : 1599412,
+      "title" : "Multiple",
+      "year" : 2019
+    },
+    "state" : {
+      "filedTo" : null,
+      "foundIt" : null,
+      "ownRip" : null,
+      "redeemAt" : "https://myplaydigital.com",
+      "redeemed" : false,
+      "redeemedOn" : null,
+      "sentToDiscogs" : "2026-12-01",
+      "sentWhat" : "address",
+      "spot" : null
+    }
+  },
+  {
+    "expected" : {
+      "contribution" : null,
+      "contributionKind" : null,
+      "correction" : null,
+      "discogsNote" : "Includes a download code.",
+      "isNews" : false,
+      "verdict" : {
+        "detection" : {
+          "bandcamp" : false,
+          "expiry" : null,
+          "kind" : "notes",
+          "redeemURL" : null,
+          "snippet" : "Includes download card.",
+          "spots" : [
+            "card"
+          ]
+        },
+        "type" : "confirmed"
+      }
+    },
+    "indexSaid" : {
+      "detection" : {
+        "bandcamp" : false,
+        "expiry" : null,
+        "kind" : "notes",
+        "redeemURL" : null,
+        "snippet" : "Includes download card.",
+        "spots" : [
+          "card"
+        ]
+      },
+      "type" : "confirmed"
+    },
+    "record" : {
+      "artist" : "Lite",
+      "coverURL" : null,
+      "dateAdded" : null,
+      "formats" : [
+
+      ],
+      "formatSummary" : "Vinyl, LP, Album",
+      "id" : 14149147,
+      "labels" : [
+        {
+          "catno" : "TSR209",
+          "id" : 193702,
+          "name" : "Topshelf Records (2)"
+        }
+      ],
+      "masterID" : 1599412,
+      "title" : "Multiple",
+      "year" : 2019
+    },
+    "state" : {
+      "filedTo" : null,
+      "foundIt" : true,
+      "ownRip" : null,
+      "redeemAt" : null,
+      "redeemed" : true,
+      "redeemedOn" : "2026-12-02",
+      "sentToDiscogs" : null,
+      "sentWhat" : null,
+      "spot" : null
+    }
+  },
+  {
+    "expected" : {
+      "contribution" : null,
+      "contributionKind" : null,
+      "correction" : null,
+      "discogsNote" : "Includes a download code.",
+      "isNews" : false,
+      "verdict" : {
+        "detection" : {
+          "bandcamp" : false,
+          "expiry" : null,
+          "kind" : "collector",
+          "redeemURL" : null,
+          "snippet" : "You found a code in your copy.",
+          "spots" : [
+
+          ]
+        },
+        "type" : "confirmed"
+      }
+    },
+    "indexSaid" : {
+      "detection" : {
+        "bandcamp" : false,
+        "expiry" : null,
+        "kind" : "collector",
+        "redeemURL" : null,
+        "snippet" : "You found a code in your copy.",
+        "spots" : [
+
+        ]
+      },
+      "type" : "confirmed"
+    },
+    "record" : {
+      "artist" : "Lite",
+      "coverURL" : null,
+      "dateAdded" : null,
+      "formats" : [
+
+      ],
+      "formatSummary" : "Vinyl, LP, Album",
+      "id" : 14149147,
+      "labels" : [
+        {
+          "catno" : "TSR209",
+          "id" : 193702,
+          "name" : "Topshelf Records (2)"
+        }
+      ],
+      "masterID" : 1599412,
+      "title" : "Multiple",
+      "year" : 2019
+    },
+    "state" : null
+  },
+  {
+    "expected" : {
+      "contribution" : "toAdd",
+      "contributionKind" : "code",
+      "correction" : {
+        "artist" : "Lite",
+        "has_code" : true,
+        "index_said" : "Code confirmed",
+        "label" : "Topshelf Records (2)",
+        "label_id" : 193702,
+        "master_id" : 1599412,
+        "redeem" : "https://bandcamp.com/yum",
+        "release_id" : 14149147,
+        "reported_on" : "2026-12-07",
+        "spot" : "card",
+        "title" : "Multiple",
+        "year" : 2019
+      },
+      "discogsNote" : "Includes a download card. Redeem at https://bandcamp.com/yum.",
+      "isNews" : true,
+      "verdict" : {
+        "detection" : {
+          "bandcamp" : true,
+          "expiry" : null,
+          "kind" : "collector",
+          "redeemURL" : "https://bandcamp.com/yum",
+          "snippet" : "You found a code in your copy.",
+          "spots" : [
+
+          ]
+        },
+        "type" : "confirmed"
+      }
+    },
+    "indexSaid" : {
+      "detection" : {
+        "bandcamp" : false,
+        "expiry" : null,
+        "kind" : "collector",
+        "redeemURL" : null,
+        "snippet" : "You found a code in your copy.",
+        "spots" : [
+
+        ]
+      },
+      "type" : "confirmed"
+    },
+    "record" : {
+      "artist" : "Lite",
+      "coverURL" : null,
+      "dateAdded" : null,
+      "formats" : [
+
+      ],
+      "formatSummary" : "Vinyl, LP, Album",
+      "id" : 14149147,
+      "labels" : [
+        {
+          "catno" : "TSR209",
+          "id" : 193702,
+          "name" : "Topshelf Records (2)"
+        }
+      ],
+      "masterID" : 1599412,
+      "title" : "Multiple",
+      "year" : 2019
+    },
+    "state" : {
+      "filedTo" : null,
+      "foundIt" : true,
+      "ownRip" : null,
+      "redeemAt" : "https://bandcamp.com/yum",
+      "redeemed" : false,
+      "redeemedOn" : null,
+      "sentToDiscogs" : null,
+      "sentWhat" : null,
+      "spot" : "card"
+    }
+  },
+  {
+    "expected" : {
+      "contribution" : "toAdd",
+      "contributionKind" : "code",
+      "correction" : null,
+      "discogsNote" : "Includes booklet with download code.",
+      "isNews" : false,
+      "verdict" : {
+        "detection" : {
+          "bandcamp" : false,
+          "expiry" : null,
+          "kind" : "collector",
+          "redeemURL" : null,
+          "snippet" : "You found a code in your copy.",
+          "spots" : [
+
+          ]
+        },
+        "type" : "confirmed"
+      }
+    },
+    "indexSaid" : {
+      "detection" : {
+        "bandcamp" : false,
+        "expiry" : null,
+        "kind" : "collector",
+        "redeemURL" : null,
+        "snippet" : "You found a code in your copy.",
+        "spots" : [
+
+        ]
+      },
+      "type" : "confirmed"
+    },
+    "record" : {
+      "artist" : "Lite",
+      "coverURL" : null,
+      "dateAdded" : null,
+      "formats" : [
+
+      ],
+      "formatSummary" : "Vinyl, LP, Album",
+      "id" : 14149147,
+      "labels" : [
+        {
+          "catno" : "TSR209",
+          "id" : 193702,
+          "name" : "Topshelf Records (2)"
+        }
+      ],
+      "masterID" : 1599412,
+      "title" : "Multiple",
+      "year" : 2019
+    },
+    "state" : {
+      "filedTo" : null,
+      "foundIt" : true,
+      "ownRip" : null,
+      "redeemAt" : null,
+      "redeemed" : false,
+      "redeemedOn" : null,
+      "sentToDiscogs" : null,
+      "sentWhat" : null,
+      "spot" : "booklet"
+    }
+  },
+  {
+    "expected" : {
+      "contribution" : "sent",
+      "contributionKind" : "code",
+      "correction" : null,
+      "discogsNote" : "Includes a download card.",
+      "isNews" : false,
+      "verdict" : {
+        "detection" : {
+          "bandcamp" : false,
+          "expiry" : null,
+          "kind" : "collector",
+          "redeemURL" : null,
+          "snippet" : "You found a code in your copy.",
+          "spots" : [
+
+          ]
+        },
+        "type" : "confirmed"
+      }
+    },
+    "indexSaid" : {
+      "detection" : {
+        "bandcamp" : false,
+        "expiry" : null,
+        "kind" : "collector",
+        "redeemURL" : null,
+        "snippet" : "You found a code in your copy.",
+        "spots" : [
+
+        ]
+      },
+      "type" : "confirmed"
+    },
+    "record" : {
+      "artist" : "Lite",
+      "coverURL" : null,
+      "dateAdded" : null,
+      "formats" : [
+
+      ],
+      "formatSummary" : "Vinyl, LP, Album",
+      "id" : 14149147,
+      "labels" : [
+        {
+          "catno" : "TSR209",
+          "id" : 193702,
+          "name" : "Topshelf Records (2)"
+        }
+      ],
+      "masterID" : 1599412,
+      "title" : "Multiple",
+      "year" : 2019
+    },
+    "state" : {
+      "filedTo" : null,
+      "foundIt" : true,
+      "ownRip" : null,
+      "redeemAt" : null,
+      "redeemed" : false,
+      "redeemedOn" : null,
+      "sentToDiscogs" : "2026-12-01",
+      "sentWhat" : "code",
+      "spot" : "card"
+    }
+  },
+  {
+    "expected" : {
+      "contribution" : null,
+      "contributionKind" : null,
+      "correction" : {
+        "artist" : "Lite",
+        "has_code" : false,
+        "index_said" : "Code confirmed",
+        "label" : "Topshelf Records (2)",
+        "label_id" : 193702,
+        "master_id" : 1599412,
+        "redeem" : null,
+        "release_id" : 14149147,
+        "reported_on" : "2026-12-07",
+        "spot" : null,
+        "title" : "Multiple",
+        "year" : 2019
+      },
+      "discogsNote" : "Includes a download code.",
+      "isNews" : true,
+      "verdict" : {
+        "type" : "noSign"
+      }
+    },
+    "indexSaid" : {
+      "detection" : {
+        "bandcamp" : false,
+        "expiry" : null,
+        "kind" : "collector",
+        "redeemURL" : null,
+        "snippet" : "You found a code in your copy.",
+        "spots" : [
+
+        ]
+      },
+      "type" : "confirmed"
+    },
+    "record" : {
+      "artist" : "Lite",
+      "coverURL" : null,
+      "dateAdded" : null,
+      "formats" : [
+
+      ],
+      "formatSummary" : "Vinyl, LP, Album",
+      "id" : 14149147,
+      "labels" : [
+        {
+          "catno" : "TSR209",
+          "id" : 193702,
+          "name" : "Topshelf Records (2)"
+        }
+      ],
+      "masterID" : 1599412,
+      "title" : "Multiple",
+      "year" : 2019
+    },
+    "state" : {
+      "filedTo" : null,
+      "foundIt" : false,
+      "ownRip" : null,
+      "redeemAt" : null,
+      "redeemed" : false,
+      "redeemedOn" : null,
+      "sentToDiscogs" : null,
+      "sentWhat" : null,
+      "spot" : null
+    }
+  },
+  {
+    "expected" : {
+      "contribution" : null,
+      "contributionKind" : null,
+      "correction" : {
+        "artist" : "Lite",
+        "has_code" : true,
+        "index_said" : "Code confirmed",
+        "label" : "Topshelf Records (2)",
+        "label_id" : 193702,
+        "master_id" : 1599412,
+        "redeem" : "https://myplaydigital.com",
+        "release_id" : 14149147,
+        "reported_on" : "2026-12-07",
+        "spot" : null,
+        "title" : "Multiple",
+        "year" : 2019
+      },
+      "discogsNote" : "Includes a download code. Redeem at https://myplaydigital.com.",
+      "isNews" : true,
+      "verdict" : {
+        "detection" : {
+          "bandcamp" : false,
+          "expiry" : null,
+          "kind" : "collector",
+          "redeemURL" : "https://myplaydigital.com",
+          "snippet" : "You found a code in your copy.",
+          "spots" : [
+
+          ]
+        },
+        "type" : "confirmed"
+      }
+    },
+    "indexSaid" : {
+      "detection" : {
+        "bandcamp" : false,
+        "expiry" : null,
+        "kind" : "collector",
+        "redeemURL" : null,
+        "snippet" : "You found a code in your copy.",
+        "spots" : [
+
+        ]
+      },
+      "type" : "confirmed"
+    },
+    "record" : {
+      "artist" : "Lite",
+      "coverURL" : null,
+      "dateAdded" : null,
+      "formats" : [
+
+      ],
+      "formatSummary" : "Vinyl, LP, Album",
+      "id" : 14149147,
+      "labels" : [
+        {
+          "catno" : "TSR209",
+          "id" : 193702,
+          "name" : "Topshelf Records (2)"
+        }
+      ],
+      "masterID" : 1599412,
+      "title" : "Multiple",
+      "year" : 2019
+    },
+    "state" : {
+      "filedTo" : null,
+      "foundIt" : null,
+      "ownRip" : null,
+      "redeemAt" : "https://myplaydigital.com",
+      "redeemed" : false,
+      "redeemedOn" : null,
+      "sentToDiscogs" : null,
+      "sentWhat" : null,
+      "spot" : null
+    }
+  },
+  {
+    "expected" : {
+      "contribution" : "sent",
+      "contributionKind" : "address",
+      "correction" : {
+        "artist" : "Lite",
+        "has_code" : true,
+        "index_said" : "Code confirmed",
+        "label" : "Topshelf Records (2)",
+        "label_id" : 193702,
+        "master_id" : 1599412,
+        "redeem" : "https://myplaydigital.com",
+        "release_id" : 14149147,
+        "reported_on" : "2026-12-07",
+        "spot" : null,
+        "title" : "Multiple",
+        "year" : 2019
+      },
+      "discogsNote" : "Redeem the download code at https://myplaydigital.com.",
+      "isNews" : true,
+      "verdict" : {
+        "detection" : {
+          "bandcamp" : false,
+          "expiry" : null,
+          "kind" : "collector",
+          "redeemURL" : "https://myplaydigital.com",
+          "snippet" : "You found a code in your copy.",
+          "spots" : [
+
+          ]
+        },
+        "type" : "confirmed"
+      }
+    },
+    "indexSaid" : {
+      "detection" : {
+        "bandcamp" : false,
+        "expiry" : null,
+        "kind" : "collector",
+        "redeemURL" : null,
+        "snippet" : "You found a code in your copy.",
+        "spots" : [
+
+        ]
+      },
+      "type" : "confirmed"
+    },
+    "record" : {
+      "artist" : "Lite",
+      "coverURL" : null,
+      "dateAdded" : null,
+      "formats" : [
+
+      ],
+      "formatSummary" : "Vinyl, LP, Album",
+      "id" : 14149147,
+      "labels" : [
+        {
+          "catno" : "TSR209",
+          "id" : 193702,
+          "name" : "Topshelf Records (2)"
+        }
+      ],
+      "masterID" : 1599412,
+      "title" : "Multiple",
+      "year" : 2019
+    },
+    "state" : {
+      "filedTo" : null,
+      "foundIt" : null,
+      "ownRip" : null,
+      "redeemAt" : "https://myplaydigital.com",
+      "redeemed" : false,
+      "redeemedOn" : null,
+      "sentToDiscogs" : "2026-12-01",
+      "sentWhat" : "address",
+      "spot" : null
+    }
+  },
+  {
+    "expected" : {
+      "contribution" : "toAdd",
+      "contributionKind" : "code",
+      "correction" : null,
+      "discogsNote" : "Includes a download code.",
+      "isNews" : false,
+      "verdict" : {
+        "detection" : {
+          "bandcamp" : false,
+          "expiry" : null,
+          "kind" : "collector",
+          "redeemURL" : null,
+          "snippet" : "You found a code in your copy.",
+          "spots" : [
+
+          ]
+        },
+        "type" : "confirmed"
+      }
+    },
+    "indexSaid" : {
+      "detection" : {
+        "bandcamp" : false,
+        "expiry" : null,
+        "kind" : "collector",
+        "redeemURL" : null,
+        "snippet" : "You found a code in your copy.",
+        "spots" : [
+
+        ]
+      },
+      "type" : "confirmed"
+    },
+    "record" : {
+      "artist" : "Lite",
+      "coverURL" : null,
+      "dateAdded" : null,
+      "formats" : [
+
+      ],
+      "formatSummary" : "Vinyl, LP, Album",
+      "id" : 14149147,
+      "labels" : [
+        {
+          "catno" : "TSR209",
+          "id" : 193702,
+          "name" : "Topshelf Records (2)"
+        }
+      ],
+      "masterID" : 1599412,
+      "title" : "Multiple",
+      "year" : 2019
+    },
+    "state" : {
+      "filedTo" : null,
+      "foundIt" : true,
+      "ownRip" : null,
+      "redeemAt" : null,
+      "redeemed" : true,
+      "redeemedOn" : "2026-12-02",
+      "sentToDiscogs" : null,
+      "sentWhat" : null,
+      "spot" : null
+    }
+  },
+  {
+    "expected" : {
+      "contribution" : null,
+      "contributionKind" : null,
+      "correction" : null,
+      "discogsNote" : "Includes a download code.",
+      "isNews" : false,
+      "verdict" : {
+        "reason" : "Another vinyl pressing of this album shipped with a code.",
+        "type" : "likely"
+      }
+    },
+    "indexSaid" : {
+      "reason" : "Another vinyl pressing of this album shipped with a code.",
+      "type" : "likely"
+    },
+    "record" : {
+      "artist" : "Lite",
+      "coverURL" : null,
+      "dateAdded" : null,
+      "formats" : [
+
+      ],
+      "formatSummary" : "Vinyl, LP, Album",
+      "id" : 14149147,
+      "labels" : [
+        {
+          "catno" : "TSR209",
+          "id" : 193702,
+          "name" : "Topshelf Records (2)"
+        }
+      ],
+      "masterID" : 1599412,
+      "title" : "Multiple",
+      "year" : 2019
+    },
+    "state" : null
+  },
+  {
+    "expected" : {
+      "contribution" : "toAdd",
+      "contributionKind" : "code",
+      "correction" : {
+        "artist" : "Lite",
+        "has_code" : true,
+        "index_said" : "Code likely",
+        "label" : "Topshelf Records (2)",
+        "label_id" : 193702,
+        "master_id" : 1599412,
+        "redeem" : "https://bandcamp.com/yum",
+        "release_id" : 14149147,
+        "reported_on" : "2026-12-07",
+        "spot" : "card",
+        "title" : "Multiple",
+        "year" : 2019
+      },
+      "discogsNote" : "Includes a download card. Redeem at https://bandcamp.com/yum.",
+      "isNews" : true,
+      "verdict" : {
+        "detection" : {
+          "bandcamp" : true,
+          "expiry" : null,
+          "kind" : "collector",
+          "redeemURL" : "https://bandcamp.com/yum",
+          "snippet" : "You found a code in your copy.",
+          "spots" : [
+            "card"
+          ]
+        },
+        "type" : "confirmed"
+      }
+    },
+    "indexSaid" : {
+      "reason" : "Another vinyl pressing of this album shipped with a code.",
+      "type" : "likely"
+    },
+    "record" : {
+      "artist" : "Lite",
+      "coverURL" : null,
+      "dateAdded" : null,
+      "formats" : [
+
+      ],
+      "formatSummary" : "Vinyl, LP, Album",
+      "id" : 14149147,
+      "labels" : [
+        {
+          "catno" : "TSR209",
+          "id" : 193702,
+          "name" : "Topshelf Records (2)"
+        }
+      ],
+      "masterID" : 1599412,
+      "title" : "Multiple",
+      "year" : 2019
+    },
+    "state" : {
+      "filedTo" : null,
+      "foundIt" : true,
+      "ownRip" : null,
+      "redeemAt" : "https://bandcamp.com/yum",
+      "redeemed" : false,
+      "redeemedOn" : null,
+      "sentToDiscogs" : null,
+      "sentWhat" : null,
+      "spot" : "card"
+    }
+  },
+  {
+    "expected" : {
+      "contribution" : "toAdd",
+      "contributionKind" : "code",
+      "correction" : {
+        "artist" : "Lite",
+        "has_code" : true,
+        "index_said" : "Code likely",
+        "label" : "Topshelf Records (2)",
+        "label_id" : 193702,
+        "master_id" : 1599412,
+        "redeem" : null,
+        "release_id" : 14149147,
+        "reported_on" : "2026-12-07",
+        "spot" : "booklet",
+        "title" : "Multiple",
+        "year" : 2019
+      },
+      "discogsNote" : "Includes booklet with download code.",
+      "isNews" : true,
+      "verdict" : {
+        "detection" : {
+          "bandcamp" : false,
+          "expiry" : null,
+          "kind" : "collector",
+          "redeemURL" : null,
+          "snippet" : "You found a code in your copy.",
+          "spots" : [
+            "booklet"
+          ]
+        },
+        "type" : "confirmed"
+      }
+    },
+    "indexSaid" : {
+      "reason" : "Another vinyl pressing of this album shipped with a code.",
+      "type" : "likely"
+    },
+    "record" : {
+      "artist" : "Lite",
+      "coverURL" : null,
+      "dateAdded" : null,
+      "formats" : [
+
+      ],
+      "formatSummary" : "Vinyl, LP, Album",
+      "id" : 14149147,
+      "labels" : [
+        {
+          "catno" : "TSR209",
+          "id" : 193702,
+          "name" : "Topshelf Records (2)"
+        }
+      ],
+      "masterID" : 1599412,
+      "title" : "Multiple",
+      "year" : 2019
+    },
+    "state" : {
+      "filedTo" : null,
+      "foundIt" : true,
+      "ownRip" : null,
+      "redeemAt" : null,
+      "redeemed" : false,
+      "redeemedOn" : null,
+      "sentToDiscogs" : null,
+      "sentWhat" : null,
+      "spot" : "booklet"
+    }
+  },
+  {
+    "expected" : {
+      "contribution" : "sent",
+      "contributionKind" : "code",
+      "correction" : {
+        "artist" : "Lite",
+        "has_code" : true,
+        "index_said" : "Code likely",
+        "label" : "Topshelf Records (2)",
+        "label_id" : 193702,
+        "master_id" : 1599412,
+        "redeem" : null,
+        "release_id" : 14149147,
+        "reported_on" : "2026-12-07",
+        "spot" : "card",
+        "title" : "Multiple",
+        "year" : 2019
+      },
+      "discogsNote" : "Includes a download card.",
+      "isNews" : true,
+      "verdict" : {
+        "detection" : {
+          "bandcamp" : false,
+          "expiry" : null,
+          "kind" : "collector",
+          "redeemURL" : null,
+          "snippet" : "You found a code in your copy.",
+          "spots" : [
+            "card"
+          ]
+        },
+        "type" : "confirmed"
+      }
+    },
+    "indexSaid" : {
+      "reason" : "Another vinyl pressing of this album shipped with a code.",
+      "type" : "likely"
+    },
+    "record" : {
+      "artist" : "Lite",
+      "coverURL" : null,
+      "dateAdded" : null,
+      "formats" : [
+
+      ],
+      "formatSummary" : "Vinyl, LP, Album",
+      "id" : 14149147,
+      "labels" : [
+        {
+          "catno" : "TSR209",
+          "id" : 193702,
+          "name" : "Topshelf Records (2)"
+        }
+      ],
+      "masterID" : 1599412,
+      "title" : "Multiple",
+      "year" : 2019
+    },
+    "state" : {
+      "filedTo" : null,
+      "foundIt" : true,
+      "ownRip" : null,
+      "redeemAt" : null,
+      "redeemed" : false,
+      "redeemedOn" : null,
+      "sentToDiscogs" : "2026-12-01",
+      "sentWhat" : "code",
+      "spot" : "card"
+    }
+  },
+  {
+    "expected" : {
+      "contribution" : null,
+      "contributionKind" : null,
+      "correction" : {
+        "artist" : "Lite",
+        "has_code" : false,
+        "index_said" : "Code likely",
+        "label" : "Topshelf Records (2)",
+        "label_id" : 193702,
+        "master_id" : 1599412,
+        "redeem" : null,
+        "release_id" : 14149147,
+        "reported_on" : "2026-12-07",
+        "spot" : null,
+        "title" : "Multiple",
+        "year" : 2019
+      },
+      "discogsNote" : "Includes a download code.",
+      "isNews" : true,
+      "verdict" : {
+        "type" : "noSign"
+      }
+    },
+    "indexSaid" : {
+      "reason" : "Another vinyl pressing of this album shipped with a code.",
+      "type" : "likely"
+    },
+    "record" : {
+      "artist" : "Lite",
+      "coverURL" : null,
+      "dateAdded" : null,
+      "formats" : [
+
+      ],
+      "formatSummary" : "Vinyl, LP, Album",
+      "id" : 14149147,
+      "labels" : [
+        {
+          "catno" : "TSR209",
+          "id" : 193702,
+          "name" : "Topshelf Records (2)"
+        }
+      ],
+      "masterID" : 1599412,
+      "title" : "Multiple",
+      "year" : 2019
+    },
+    "state" : {
+      "filedTo" : null,
+      "foundIt" : false,
+      "ownRip" : null,
+      "redeemAt" : null,
+      "redeemed" : false,
+      "redeemedOn" : null,
+      "sentToDiscogs" : null,
+      "sentWhat" : null,
+      "spot" : null
+    }
+  },
+  {
+    "expected" : {
+      "contribution" : null,
+      "contributionKind" : null,
+      "correction" : null,
+      "discogsNote" : "Includes a download code. Redeem at https://myplaydigital.com.",
+      "isNews" : false,
+      "verdict" : {
+        "reason" : "Another vinyl pressing of this album shipped with a code.",
+        "type" : "likely"
+      }
+    },
+    "indexSaid" : {
+      "reason" : "Another vinyl pressing of this album shipped with a code.",
+      "type" : "likely"
+    },
+    "record" : {
+      "artist" : "Lite",
+      "coverURL" : null,
+      "dateAdded" : null,
+      "formats" : [
+
+      ],
+      "formatSummary" : "Vinyl, LP, Album",
+      "id" : 14149147,
+      "labels" : [
+        {
+          "catno" : "TSR209",
+          "id" : 193702,
+          "name" : "Topshelf Records (2)"
+        }
+      ],
+      "masterID" : 1599412,
+      "title" : "Multiple",
+      "year" : 2019
+    },
+    "state" : {
+      "filedTo" : null,
+      "foundIt" : null,
+      "ownRip" : null,
+      "redeemAt" : "https://myplaydigital.com",
+      "redeemed" : false,
+      "redeemedOn" : null,
+      "sentToDiscogs" : null,
+      "sentWhat" : null,
+      "spot" : null
+    }
+  },
+  {
+    "expected" : {
+      "contribution" : "sent",
+      "contributionKind" : "address",
+      "correction" : null,
+      "discogsNote" : "Redeem the download code at https://myplaydigital.com.",
+      "isNews" : false,
+      "verdict" : {
+        "reason" : "Another vinyl pressing of this album shipped with a code.",
+        "type" : "likely"
+      }
+    },
+    "indexSaid" : {
+      "reason" : "Another vinyl pressing of this album shipped with a code.",
+      "type" : "likely"
+    },
+    "record" : {
+      "artist" : "Lite",
+      "coverURL" : null,
+      "dateAdded" : null,
+      "formats" : [
+
+      ],
+      "formatSummary" : "Vinyl, LP, Album",
+      "id" : 14149147,
+      "labels" : [
+        {
+          "catno" : "TSR209",
+          "id" : 193702,
+          "name" : "Topshelf Records (2)"
+        }
+      ],
+      "masterID" : 1599412,
+      "title" : "Multiple",
+      "year" : 2019
+    },
+    "state" : {
+      "filedTo" : null,
+      "foundIt" : null,
+      "ownRip" : null,
+      "redeemAt" : "https://myplaydigital.com",
+      "redeemed" : false,
+      "redeemedOn" : null,
+      "sentToDiscogs" : "2026-12-01",
+      "sentWhat" : "address",
+      "spot" : null
+    }
+  },
+  {
+    "expected" : {
+      "contribution" : "toAdd",
+      "contributionKind" : "code",
+      "correction" : {
+        "artist" : "Lite",
+        "has_code" : true,
+        "index_said" : "Code likely",
+        "label" : "Topshelf Records (2)",
+        "label_id" : 193702,
+        "master_id" : 1599412,
+        "redeem" : null,
+        "release_id" : 14149147,
+        "reported_on" : "2026-12-07",
+        "spot" : null,
+        "title" : "Multiple",
+        "year" : 2019
+      },
+      "discogsNote" : "Includes a download code.",
+      "isNews" : true,
+      "verdict" : {
+        "detection" : {
+          "bandcamp" : false,
+          "expiry" : null,
+          "kind" : "collector",
+          "redeemURL" : null,
+          "snippet" : "You found a code in your copy.",
+          "spots" : [
+
+          ]
+        },
+        "type" : "confirmed"
+      }
+    },
+    "indexSaid" : {
+      "reason" : "Another vinyl pressing of this album shipped with a code.",
+      "type" : "likely"
+    },
+    "record" : {
+      "artist" : "Lite",
+      "coverURL" : null,
+      "dateAdded" : null,
+      "formats" : [
+
+      ],
+      "formatSummary" : "Vinyl, LP, Album",
+      "id" : 14149147,
+      "labels" : [
+        {
+          "catno" : "TSR209",
+          "id" : 193702,
+          "name" : "Topshelf Records (2)"
+        }
+      ],
+      "masterID" : 1599412,
+      "title" : "Multiple",
+      "year" : 2019
+    },
+    "state" : {
+      "filedTo" : null,
+      "foundIt" : true,
+      "ownRip" : null,
+      "redeemAt" : null,
+      "redeemed" : true,
+      "redeemedOn" : "2026-12-02",
+      "sentToDiscogs" : null,
+      "sentWhat" : null,
+      "spot" : null
+    }
+  },
+  {
+    "expected" : {
+      "contribution" : null,
+      "contributionKind" : null,
+      "correction" : null,
+      "discogsNote" : "Includes a download code.",
+      "isNews" : false,
+      "verdict" : {
+        "type" : "noSign"
+      }
+    },
+    "indexSaid" : {
+      "type" : "noSign"
+    },
+    "record" : {
+      "artist" : "Lite",
+      "coverURL" : null,
+      "dateAdded" : null,
+      "formats" : [
+
+      ],
+      "formatSummary" : "Vinyl, LP, Album",
+      "id" : 14149147,
+      "labels" : [
+        {
+          "catno" : "TSR209",
+          "id" : 193702,
+          "name" : "Topshelf Records (2)"
+        }
+      ],
+      "masterID" : 1599412,
+      "title" : "Multiple",
+      "year" : 2019
+    },
+    "state" : null
+  },
+  {
+    "expected" : {
+      "contribution" : "toAdd",
+      "contributionKind" : "code",
+      "correction" : {
+        "artist" : "Lite",
+        "has_code" : true,
+        "index_said" : "No sign of a code",
+        "label" : "Topshelf Records (2)",
+        "label_id" : 193702,
+        "master_id" : 1599412,
+        "redeem" : "https://bandcamp.com/yum",
+        "release_id" : 14149147,
+        "reported_on" : "2026-12-07",
+        "spot" : "card",
+        "title" : "Multiple",
+        "year" : 2019
+      },
+      "discogsNote" : "Includes a download card. Redeem at https://bandcamp.com/yum.",
+      "isNews" : true,
+      "verdict" : {
+        "detection" : {
+          "bandcamp" : true,
+          "expiry" : null,
+          "kind" : "collector",
+          "redeemURL" : "https://bandcamp.com/yum",
+          "snippet" : "You found a code in your copy.",
+          "spots" : [
+            "card"
+          ]
+        },
+        "type" : "confirmed"
+      }
+    },
+    "indexSaid" : {
+      "type" : "noSign"
+    },
+    "record" : {
+      "artist" : "Lite",
+      "coverURL" : null,
+      "dateAdded" : null,
+      "formats" : [
+
+      ],
+      "formatSummary" : "Vinyl, LP, Album",
+      "id" : 14149147,
+      "labels" : [
+        {
+          "catno" : "TSR209",
+          "id" : 193702,
+          "name" : "Topshelf Records (2)"
+        }
+      ],
+      "masterID" : 1599412,
+      "title" : "Multiple",
+      "year" : 2019
+    },
+    "state" : {
+      "filedTo" : null,
+      "foundIt" : true,
+      "ownRip" : null,
+      "redeemAt" : "https://bandcamp.com/yum",
+      "redeemed" : false,
+      "redeemedOn" : null,
+      "sentToDiscogs" : null,
+      "sentWhat" : null,
+      "spot" : "card"
+    }
+  },
+  {
+    "expected" : {
+      "contribution" : "toAdd",
+      "contributionKind" : "code",
+      "correction" : {
+        "artist" : "Lite",
+        "has_code" : true,
+        "index_said" : "No sign of a code",
+        "label" : "Topshelf Records (2)",
+        "label_id" : 193702,
+        "master_id" : 1599412,
+        "redeem" : null,
+        "release_id" : 14149147,
+        "reported_on" : "2026-12-07",
+        "spot" : "booklet",
+        "title" : "Multiple",
+        "year" : 2019
+      },
+      "discogsNote" : "Includes booklet with download code.",
+      "isNews" : true,
+      "verdict" : {
+        "detection" : {
+          "bandcamp" : false,
+          "expiry" : null,
+          "kind" : "collector",
+          "redeemURL" : null,
+          "snippet" : "You found a code in your copy.",
+          "spots" : [
+            "booklet"
+          ]
+        },
+        "type" : "confirmed"
+      }
+    },
+    "indexSaid" : {
+      "type" : "noSign"
+    },
+    "record" : {
+      "artist" : "Lite",
+      "coverURL" : null,
+      "dateAdded" : null,
+      "formats" : [
+
+      ],
+      "formatSummary" : "Vinyl, LP, Album",
+      "id" : 14149147,
+      "labels" : [
+        {
+          "catno" : "TSR209",
+          "id" : 193702,
+          "name" : "Topshelf Records (2)"
+        }
+      ],
+      "masterID" : 1599412,
+      "title" : "Multiple",
+      "year" : 2019
+    },
+    "state" : {
+      "filedTo" : null,
+      "foundIt" : true,
+      "ownRip" : null,
+      "redeemAt" : null,
+      "redeemed" : false,
+      "redeemedOn" : null,
+      "sentToDiscogs" : null,
+      "sentWhat" : null,
+      "spot" : "booklet"
+    }
+  },
+  {
+    "expected" : {
+      "contribution" : "sent",
+      "contributionKind" : "code",
+      "correction" : {
+        "artist" : "Lite",
+        "has_code" : true,
+        "index_said" : "No sign of a code",
+        "label" : "Topshelf Records (2)",
+        "label_id" : 193702,
+        "master_id" : 1599412,
+        "redeem" : null,
+        "release_id" : 14149147,
+        "reported_on" : "2026-12-07",
+        "spot" : "card",
+        "title" : "Multiple",
+        "year" : 2019
+      },
+      "discogsNote" : "Includes a download card.",
+      "isNews" : true,
+      "verdict" : {
+        "detection" : {
+          "bandcamp" : false,
+          "expiry" : null,
+          "kind" : "collector",
+          "redeemURL" : null,
+          "snippet" : "You found a code in your copy.",
+          "spots" : [
+            "card"
+          ]
+        },
+        "type" : "confirmed"
+      }
+    },
+    "indexSaid" : {
+      "type" : "noSign"
+    },
+    "record" : {
+      "artist" : "Lite",
+      "coverURL" : null,
+      "dateAdded" : null,
+      "formats" : [
+
+      ],
+      "formatSummary" : "Vinyl, LP, Album",
+      "id" : 14149147,
+      "labels" : [
+        {
+          "catno" : "TSR209",
+          "id" : 193702,
+          "name" : "Topshelf Records (2)"
+        }
+      ],
+      "masterID" : 1599412,
+      "title" : "Multiple",
+      "year" : 2019
+    },
+    "state" : {
+      "filedTo" : null,
+      "foundIt" : true,
+      "ownRip" : null,
+      "redeemAt" : null,
+      "redeemed" : false,
+      "redeemedOn" : null,
+      "sentToDiscogs" : "2026-12-01",
+      "sentWhat" : "code",
+      "spot" : "card"
+    }
+  },
+  {
+    "expected" : {
+      "contribution" : null,
+      "contributionKind" : null,
+      "correction" : null,
+      "discogsNote" : "Includes a download code.",
+      "isNews" : false,
+      "verdict" : {
+        "type" : "noSign"
+      }
+    },
+    "indexSaid" : {
+      "type" : "noSign"
+    },
+    "record" : {
+      "artist" : "Lite",
+      "coverURL" : null,
+      "dateAdded" : null,
+      "formats" : [
+
+      ],
+      "formatSummary" : "Vinyl, LP, Album",
+      "id" : 14149147,
+      "labels" : [
+        {
+          "catno" : "TSR209",
+          "id" : 193702,
+          "name" : "Topshelf Records (2)"
+        }
+      ],
+      "masterID" : 1599412,
+      "title" : "Multiple",
+      "year" : 2019
+    },
+    "state" : {
+      "filedTo" : null,
+      "foundIt" : false,
+      "ownRip" : null,
+      "redeemAt" : null,
+      "redeemed" : false,
+      "redeemedOn" : null,
+      "sentToDiscogs" : null,
+      "sentWhat" : null,
+      "spot" : null
+    }
+  },
+  {
+    "expected" : {
+      "contribution" : null,
+      "contributionKind" : null,
+      "correction" : null,
+      "discogsNote" : "Includes a download code. Redeem at https://myplaydigital.com.",
+      "isNews" : false,
+      "verdict" : {
+        "type" : "noSign"
+      }
+    },
+    "indexSaid" : {
+      "type" : "noSign"
+    },
+    "record" : {
+      "artist" : "Lite",
+      "coverURL" : null,
+      "dateAdded" : null,
+      "formats" : [
+
+      ],
+      "formatSummary" : "Vinyl, LP, Album",
+      "id" : 14149147,
+      "labels" : [
+        {
+          "catno" : "TSR209",
+          "id" : 193702,
+          "name" : "Topshelf Records (2)"
+        }
+      ],
+      "masterID" : 1599412,
+      "title" : "Multiple",
+      "year" : 2019
+    },
+    "state" : {
+      "filedTo" : null,
+      "foundIt" : null,
+      "ownRip" : null,
+      "redeemAt" : "https://myplaydigital.com",
+      "redeemed" : false,
+      "redeemedOn" : null,
+      "sentToDiscogs" : null,
+      "sentWhat" : null,
+      "spot" : null
+    }
+  },
+  {
+    "expected" : {
+      "contribution" : "sent",
+      "contributionKind" : "address",
+      "correction" : null,
+      "discogsNote" : "Redeem the download code at https://myplaydigital.com.",
+      "isNews" : false,
+      "verdict" : {
+        "type" : "noSign"
+      }
+    },
+    "indexSaid" : {
+      "type" : "noSign"
+    },
+    "record" : {
+      "artist" : "Lite",
+      "coverURL" : null,
+      "dateAdded" : null,
+      "formats" : [
+
+      ],
+      "formatSummary" : "Vinyl, LP, Album",
+      "id" : 14149147,
+      "labels" : [
+        {
+          "catno" : "TSR209",
+          "id" : 193702,
+          "name" : "Topshelf Records (2)"
+        }
+      ],
+      "masterID" : 1599412,
+      "title" : "Multiple",
+      "year" : 2019
+    },
+    "state" : {
+      "filedTo" : null,
+      "foundIt" : null,
+      "ownRip" : null,
+      "redeemAt" : "https://myplaydigital.com",
+      "redeemed" : false,
+      "redeemedOn" : null,
+      "sentToDiscogs" : "2026-12-01",
+      "sentWhat" : "address",
+      "spot" : null
+    }
+  },
+  {
+    "expected" : {
+      "contribution" : "toAdd",
+      "contributionKind" : "code",
+      "correction" : {
+        "artist" : "Lite",
+        "has_code" : true,
+        "index_said" : "No sign of a code",
+        "label" : "Topshelf Records (2)",
+        "label_id" : 193702,
+        "master_id" : 1599412,
+        "redeem" : null,
+        "release_id" : 14149147,
+        "reported_on" : "2026-12-07",
+        "spot" : null,
+        "title" : "Multiple",
+        "year" : 2019
+      },
+      "discogsNote" : "Includes a download code.",
+      "isNews" : true,
+      "verdict" : {
+        "detection" : {
+          "bandcamp" : false,
+          "expiry" : null,
+          "kind" : "collector",
+          "redeemURL" : null,
+          "snippet" : "You found a code in your copy.",
+          "spots" : [
+
+          ]
+        },
+        "type" : "confirmed"
+      }
+    },
+    "indexSaid" : {
+      "type" : "noSign"
+    },
+    "record" : {
+      "artist" : "Lite",
+      "coverURL" : null,
+      "dateAdded" : null,
+      "formats" : [
+
+      ],
+      "formatSummary" : "Vinyl, LP, Album",
+      "id" : 14149147,
+      "labels" : [
+        {
+          "catno" : "TSR209",
+          "id" : 193702,
+          "name" : "Topshelf Records (2)"
+        }
+      ],
+      "masterID" : 1599412,
+      "title" : "Multiple",
+      "year" : 2019
+    },
+    "state" : {
+      "filedTo" : null,
+      "foundIt" : true,
+      "ownRip" : null,
+      "redeemAt" : null,
+      "redeemed" : true,
+      "redeemedOn" : "2026-12-02",
+      "sentToDiscogs" : null,
+      "sentWhat" : null,
+      "spot" : null
+    }
+  },
+  {
+    "expected" : {
+      "contribution" : null,
+      "contributionKind" : null,
+      "correction" : null,
+      "discogsNote" : "Includes a download code.",
+      "isNews" : false,
+      "verdict" : {
+        "reason" : "Added to Discogs after the December 2026 index",
+        "type" : "unknown"
+      }
+    },
+    "indexSaid" : {
+      "reason" : "Added to Discogs after the December 2026 index",
+      "type" : "unknown"
+    },
+    "record" : {
+      "artist" : "Lite",
+      "coverURL" : null,
+      "dateAdded" : null,
+      "formats" : [
+
+      ],
+      "formatSummary" : "Vinyl, LP, Album",
+      "id" : 14149147,
+      "labels" : [
+        {
+          "catno" : "TSR209",
+          "id" : 193702,
+          "name" : "Topshelf Records (2)"
+        }
+      ],
+      "masterID" : 1599412,
+      "title" : "Multiple",
+      "year" : 2019
+    },
+    "state" : null
+  },
+  {
+    "expected" : {
+      "contribution" : "toAdd",
+      "contributionKind" : "code",
+      "correction" : {
+        "artist" : "Lite",
+        "has_code" : true,
+        "index_said" : "Not checked yet",
+        "label" : "Topshelf Records (2)",
+        "label_id" : 193702,
+        "master_id" : 1599412,
+        "redeem" : "https://bandcamp.com/yum",
+        "release_id" : 14149147,
+        "reported_on" : "2026-12-07",
+        "spot" : "card",
+        "title" : "Multiple",
+        "year" : 2019
+      },
+      "discogsNote" : "Includes a download card. Redeem at https://bandcamp.com/yum.",
+      "isNews" : true,
+      "verdict" : {
+        "detection" : {
+          "bandcamp" : true,
+          "expiry" : null,
+          "kind" : "collector",
+          "redeemURL" : "https://bandcamp.com/yum",
+          "snippet" : "You found a code in your copy.",
+          "spots" : [
+            "card"
+          ]
+        },
+        "type" : "confirmed"
+      }
+    },
+    "indexSaid" : {
+      "reason" : "Added to Discogs after the December 2026 index",
+      "type" : "unknown"
+    },
+    "record" : {
+      "artist" : "Lite",
+      "coverURL" : null,
+      "dateAdded" : null,
+      "formats" : [
+
+      ],
+      "formatSummary" : "Vinyl, LP, Album",
+      "id" : 14149147,
+      "labels" : [
+        {
+          "catno" : "TSR209",
+          "id" : 193702,
+          "name" : "Topshelf Records (2)"
+        }
+      ],
+      "masterID" : 1599412,
+      "title" : "Multiple",
+      "year" : 2019
+    },
+    "state" : {
+      "filedTo" : null,
+      "foundIt" : true,
+      "ownRip" : null,
+      "redeemAt" : "https://bandcamp.com/yum",
+      "redeemed" : false,
+      "redeemedOn" : null,
+      "sentToDiscogs" : null,
+      "sentWhat" : null,
+      "spot" : "card"
+    }
+  },
+  {
+    "expected" : {
+      "contribution" : "toAdd",
+      "contributionKind" : "code",
+      "correction" : {
+        "artist" : "Lite",
+        "has_code" : true,
+        "index_said" : "Not checked yet",
+        "label" : "Topshelf Records (2)",
+        "label_id" : 193702,
+        "master_id" : 1599412,
+        "redeem" : null,
+        "release_id" : 14149147,
+        "reported_on" : "2026-12-07",
+        "spot" : "booklet",
+        "title" : "Multiple",
+        "year" : 2019
+      },
+      "discogsNote" : "Includes booklet with download code.",
+      "isNews" : true,
+      "verdict" : {
+        "detection" : {
+          "bandcamp" : false,
+          "expiry" : null,
+          "kind" : "collector",
+          "redeemURL" : null,
+          "snippet" : "You found a code in your copy.",
+          "spots" : [
+            "booklet"
+          ]
+        },
+        "type" : "confirmed"
+      }
+    },
+    "indexSaid" : {
+      "reason" : "Added to Discogs after the December 2026 index",
+      "type" : "unknown"
+    },
+    "record" : {
+      "artist" : "Lite",
+      "coverURL" : null,
+      "dateAdded" : null,
+      "formats" : [
+
+      ],
+      "formatSummary" : "Vinyl, LP, Album",
+      "id" : 14149147,
+      "labels" : [
+        {
+          "catno" : "TSR209",
+          "id" : 193702,
+          "name" : "Topshelf Records (2)"
+        }
+      ],
+      "masterID" : 1599412,
+      "title" : "Multiple",
+      "year" : 2019
+    },
+    "state" : {
+      "filedTo" : null,
+      "foundIt" : true,
+      "ownRip" : null,
+      "redeemAt" : null,
+      "redeemed" : false,
+      "redeemedOn" : null,
+      "sentToDiscogs" : null,
+      "sentWhat" : null,
+      "spot" : "booklet"
+    }
+  },
+  {
+    "expected" : {
+      "contribution" : "sent",
+      "contributionKind" : "code",
+      "correction" : {
+        "artist" : "Lite",
+        "has_code" : true,
+        "index_said" : "Not checked yet",
+        "label" : "Topshelf Records (2)",
+        "label_id" : 193702,
+        "master_id" : 1599412,
+        "redeem" : null,
+        "release_id" : 14149147,
+        "reported_on" : "2026-12-07",
+        "spot" : "card",
+        "title" : "Multiple",
+        "year" : 2019
+      },
+      "discogsNote" : "Includes a download card.",
+      "isNews" : true,
+      "verdict" : {
+        "detection" : {
+          "bandcamp" : false,
+          "expiry" : null,
+          "kind" : "collector",
+          "redeemURL" : null,
+          "snippet" : "You found a code in your copy.",
+          "spots" : [
+            "card"
+          ]
+        },
+        "type" : "confirmed"
+      }
+    },
+    "indexSaid" : {
+      "reason" : "Added to Discogs after the December 2026 index",
+      "type" : "unknown"
+    },
+    "record" : {
+      "artist" : "Lite",
+      "coverURL" : null,
+      "dateAdded" : null,
+      "formats" : [
+
+      ],
+      "formatSummary" : "Vinyl, LP, Album",
+      "id" : 14149147,
+      "labels" : [
+        {
+          "catno" : "TSR209",
+          "id" : 193702,
+          "name" : "Topshelf Records (2)"
+        }
+      ],
+      "masterID" : 1599412,
+      "title" : "Multiple",
+      "year" : 2019
+    },
+    "state" : {
+      "filedTo" : null,
+      "foundIt" : true,
+      "ownRip" : null,
+      "redeemAt" : null,
+      "redeemed" : false,
+      "redeemedOn" : null,
+      "sentToDiscogs" : "2026-12-01",
+      "sentWhat" : "code",
+      "spot" : "card"
+    }
+  },
+  {
+    "expected" : {
+      "contribution" : null,
+      "contributionKind" : null,
+      "correction" : null,
+      "discogsNote" : "Includes a download code.",
+      "isNews" : false,
+      "verdict" : {
+        "type" : "noSign"
+      }
+    },
+    "indexSaid" : {
+      "reason" : "Added to Discogs after the December 2026 index",
+      "type" : "unknown"
+    },
+    "record" : {
+      "artist" : "Lite",
+      "coverURL" : null,
+      "dateAdded" : null,
+      "formats" : [
+
+      ],
+      "formatSummary" : "Vinyl, LP, Album",
+      "id" : 14149147,
+      "labels" : [
+        {
+          "catno" : "TSR209",
+          "id" : 193702,
+          "name" : "Topshelf Records (2)"
+        }
+      ],
+      "masterID" : 1599412,
+      "title" : "Multiple",
+      "year" : 2019
+    },
+    "state" : {
+      "filedTo" : null,
+      "foundIt" : false,
+      "ownRip" : null,
+      "redeemAt" : null,
+      "redeemed" : false,
+      "redeemedOn" : null,
+      "sentToDiscogs" : null,
+      "sentWhat" : null,
+      "spot" : null
+    }
+  },
+  {
+    "expected" : {
+      "contribution" : null,
+      "contributionKind" : null,
+      "correction" : null,
+      "discogsNote" : "Includes a download code. Redeem at https://myplaydigital.com.",
+      "isNews" : false,
+      "verdict" : {
+        "reason" : "Added to Discogs after the December 2026 index",
+        "type" : "unknown"
+      }
+    },
+    "indexSaid" : {
+      "reason" : "Added to Discogs after the December 2026 index",
+      "type" : "unknown"
+    },
+    "record" : {
+      "artist" : "Lite",
+      "coverURL" : null,
+      "dateAdded" : null,
+      "formats" : [
+
+      ],
+      "formatSummary" : "Vinyl, LP, Album",
+      "id" : 14149147,
+      "labels" : [
+        {
+          "catno" : "TSR209",
+          "id" : 193702,
+          "name" : "Topshelf Records (2)"
+        }
+      ],
+      "masterID" : 1599412,
+      "title" : "Multiple",
+      "year" : 2019
+    },
+    "state" : {
+      "filedTo" : null,
+      "foundIt" : null,
+      "ownRip" : null,
+      "redeemAt" : "https://myplaydigital.com",
+      "redeemed" : false,
+      "redeemedOn" : null,
+      "sentToDiscogs" : null,
+      "sentWhat" : null,
+      "spot" : null
+    }
+  },
+  {
+    "expected" : {
+      "contribution" : "sent",
+      "contributionKind" : "address",
+      "correction" : null,
+      "discogsNote" : "Redeem the download code at https://myplaydigital.com.",
+      "isNews" : false,
+      "verdict" : {
+        "reason" : "Added to Discogs after the December 2026 index",
+        "type" : "unknown"
+      }
+    },
+    "indexSaid" : {
+      "reason" : "Added to Discogs after the December 2026 index",
+      "type" : "unknown"
+    },
+    "record" : {
+      "artist" : "Lite",
+      "coverURL" : null,
+      "dateAdded" : null,
+      "formats" : [
+
+      ],
+      "formatSummary" : "Vinyl, LP, Album",
+      "id" : 14149147,
+      "labels" : [
+        {
+          "catno" : "TSR209",
+          "id" : 193702,
+          "name" : "Topshelf Records (2)"
+        }
+      ],
+      "masterID" : 1599412,
+      "title" : "Multiple",
+      "year" : 2019
+    },
+    "state" : {
+      "filedTo" : null,
+      "foundIt" : null,
+      "ownRip" : null,
+      "redeemAt" : "https://myplaydigital.com",
+      "redeemed" : false,
+      "redeemedOn" : null,
+      "sentToDiscogs" : "2026-12-01",
+      "sentWhat" : "address",
+      "spot" : null
+    }
+  },
+  {
+    "expected" : {
+      "contribution" : "toAdd",
+      "contributionKind" : "code",
+      "correction" : {
+        "artist" : "Lite",
+        "has_code" : true,
+        "index_said" : "Not checked yet",
+        "label" : "Topshelf Records (2)",
+        "label_id" : 193702,
+        "master_id" : 1599412,
+        "redeem" : null,
+        "release_id" : 14149147,
+        "reported_on" : "2026-12-07",
+        "spot" : null,
+        "title" : "Multiple",
+        "year" : 2019
+      },
+      "discogsNote" : "Includes a download code.",
+      "isNews" : true,
+      "verdict" : {
+        "detection" : {
+          "bandcamp" : false,
+          "expiry" : null,
+          "kind" : "collector",
+          "redeemURL" : null,
+          "snippet" : "You found a code in your copy.",
+          "spots" : [
+
+          ]
+        },
+        "type" : "confirmed"
+      }
+    },
+    "indexSaid" : {
+      "reason" : "Added to Discogs after the December 2026 index",
+      "type" : "unknown"
+    },
+    "record" : {
+      "artist" : "Lite",
+      "coverURL" : null,
+      "dateAdded" : null,
+      "formats" : [
+
+      ],
+      "formatSummary" : "Vinyl, LP, Album",
+      "id" : 14149147,
+      "labels" : [
+        {
+          "catno" : "TSR209",
+          "id" : 193702,
+          "name" : "Topshelf Records (2)"
+        }
+      ],
+      "masterID" : 1599412,
+      "title" : "Multiple",
+      "year" : 2019
+    },
+    "state" : {
+      "filedTo" : null,
+      "foundIt" : true,
+      "ownRip" : null,
+      "redeemAt" : null,
+      "redeemed" : true,
+      "redeemedOn" : "2026-12-02",
+      "sentToDiscogs" : null,
+      "sentWhat" : null,
+      "spot" : null
+    }
+  }
+]

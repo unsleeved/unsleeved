@@ -1,0 +1,149 @@
+name: Monthly code index
+
+on:
+  schedule:
+    - cron: "0 6 3 * *"   # the 3rd of each month; Discogs publishes on the 1st
+  workflow_dispatch:
+    inputs:
+      month:
+        description: "Dump month to use, as YYYYMM (leave empty for this month, falling back to last month)"
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: monthly-index
+  cancel-in-progress: false
+
+# Naming bash makes every run step "bash -eo pipefail": a failed command in a pipe stops the step.
+defaults:
+  run:
+    shell: bash
+
+# Actions are pinned to major tags. Pinning to full commit SHAs is a possible later hardening step.
+jobs:
+  build-index:
+    runs-on: macos-14
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false # no step pushes; gh gets the token in its own env
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Find the newest dump
+        id: dump
+        env:
+          MONTH: ${{ inputs.month }}
+        run: |
+          # Discogs publishes on the 1st, sometimes late. Try this month, then last month.
+          if [[ -n "${MONTH:-}" ]]; then
+            [[ "$MONTH" =~ ^20[0-9]{2}(0[1-9]|1[0-2])$ ]] || { echo "::error::month must be YYYYMM, for example 202612."; exit 1; }
+            CANDIDATES=("$MONTH")
+          else CANDIDATES=("$(date -u +%Y%m)" "$(date -u -v-1m +%Y%m)"); fi
+          for YM in "${CANDIDATES[@]}"; do
+            Y=${YM:0:4}
+            URL="https://data.discogs.com/?download=data%2F${Y}%2Fdiscogs_${YM}01_releases.xml.gz"
+            CODE=$(curl -s -o /dev/null -L -r 0-0 -w '%{http_code}' "$URL" || true)
+            echo "Dump $YM: HTTP $CODE"
+            if [[ "$CODE" == 200 || "$CODE" == 206 ]]; then
+              echo "url=$URL" >> "$GITHUB_OUTPUT"
+              echo "tag=index-$YM" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+          done
+          echo "::error::No Discogs releases dump found for: ${CANDIDATES[*]}. Check https://data.discogs.com/ and run this workflow again with the month set."
+          exit 1
+      - name: Stop if this index was already published
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+          TAG: ${{ steps.dump.outputs.tag }}
+        run: |
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            echo "::error::Release $TAG already exists. Delete it first if you want to rebuild it."
+            exit 1
+          fi
+      - name: Stream the dump (never stored)
+        env:
+          DUMP_URL: ${{ steps.dump.outputs.url }}
+        run: mkdir -p out && python3 -I distill/stage1_stream.py "$DUMP_URL" out/stage1.sqlite
+      - name: Distill with the app's own detector
+        run: |
+          brew install xcodegen
+          xcodegen generate
+          xcodebuild -scheme unsleeved-distill -configuration Release -derivedDataPath build/dd build
+          build/dd/Build/Products/Release/unsleeved-distill out/stage1.sqlite out/codes.sqlite corrections
+      - name: Check the index before publishing
+        run: |
+          # The last index had about 84,000 codes. Far fewer means something went wrong upstream.
+          FLOOR=40000
+          for T in codes label_year master_codes meta reports; do
+            N=$(sqlite3 out/codes.sqlite "select count(*) from sqlite_master where name='$T'")
+            [[ "$N" == 1 ]] || { echo "::error::codes.sqlite has no table '$T'."; exit 1; }
+          done
+          ROWS=$(sqlite3 out/codes.sqlite "select count(*) from codes")
+          echo "codes.sqlite has $ROWS coded releases."
+          [[ "$ROWS" -ge "$FLOOR" ]] || { echo "::error::Only $ROWS coded releases, expected at least $FLOOR. Not publishing."; exit 1; }
+          META=$(sqlite3 out/codes.sqlite "select count(*) from meta where k in ('dump','max_release_id','codes','built_on')")
+          [[ "$META" == 4 ]] || { echo "::error::The meta table is missing keys."; exit 1; }
+      - name: Find the newest app release
+        id: app
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          # Ruling L: an index release usually becomes "latest", so it carries the newest app build too,
+          # keeping releases/latest/download/Unsleeved.dmg working. An older month run by hand is not
+          # latest; it carries the app all the same, so every index release looks alike.
+          # Newest v* release by version, published (not draft), not a pre-release.
+          APP_TAG=$(gh release list --repo "$GH_REPO" --limit 200 --json tagName,isDraft,isPrerelease \
+            --jq '[.[] | select(.isDraft == false and .isPrerelease == false) | .tagName
+                   | select(test("^v[0-9]+\\.[0-9]+\\.[0-9]+$"))]
+                  | sort_by(ltrimstr("v") | split(".") | map(tonumber)) | last // empty')
+          mkdir -p out/app
+          if [[ -z "$APP_TAG" ]]; then
+            echo "No app release yet. Publishing the index alone."
+            echo "tag=" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          [[ "$APP_TAG" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]] || { echo "::error::Unexpected app tag: $APP_TAG"; exit 1; }
+          gh release download "$APP_TAG" --repo "$GH_REPO" --pattern Unsleeved.dmg --pattern Unsleeved.dmg.sha256 --dir out/app
+          [[ -s out/app/Unsleeved.dmg && -s out/app/Unsleeved.dmg.sha256 ]] || { echo "::error::$APP_TAG is missing Unsleeved.dmg or its checksum."; exit 1; }
+          (cd out/app && shasum -a 256 -c Unsleeved.dmg.sha256)
+          echo "tag=$APP_TAG" >> "$GITHUB_OUTPUT"
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+          TAG: ${{ steps.dump.outputs.tag }}
+          APP_TAG: ${{ steps.app.outputs.tag }}
+        run: |
+          # Latest only when no index-* release is newer: the apps' Update Code Index reads "latest".
+          # Fail closed: without the list we can't tell, so stop rather than answer "latest".
+          TAGS=$(gh release list --repo "$GH_REPO" --limit 200 --json tagName --jq '.[].tagName') || { echo "::error::Could not list the releases, so it isn't clear whether $TAG is the newest index. Not publishing."; exit 1; }
+          LATEST=$(scripts/index-is-newest.sh "$TAG" <<< "$TAGS")
+          echo "Latest release: $LATEST"
+          FILES=(out/codes.sqlite)
+          NOTES="Built from the Discogs CC0 monthly dump."
+          if [[ "$LATEST" != true ]]; then
+            NOTES+="
+
+          This is an older month's index, published by hand. It is not the latest release; the newest code index is on the latest release."
+          fi
+          if [[ -n "$APP_TAG" ]]; then
+            FILES+=(out/app/Unsleeved.dmg out/app/Unsleeved.dmg.sha256)
+            NOTES+="
+
+          The attached Unsleeved.dmg is the app, version ${APP_TAG#v}."
+            if [[ "$LATEST" == true ]]; then
+              NOTES+=" The code index here is newer than the one inside that app. Use Update Code Index in the app to get it."
+            fi
+          else
+            NOTES+="
+
+          There is no app release yet, so only the code index is attached."
+          fi
+          gh release create "$TAG" "${FILES[@]}" --title "Code index $TAG" --notes "$NOTES" --latest="$LATEST"

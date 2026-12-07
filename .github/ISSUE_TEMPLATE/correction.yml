@@ -1,0 +1,43 @@
+name: Code correction
+description: The index got a release wrong. Tell us what the record really came with.
+labels: ["correction"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Corrections make the monthly index better for everyone. Please only report what you have seen in your own copy or on a trustworthy page.
+  - type: input
+    id: release
+    attributes:
+      label: Discogs release id
+      description: The number in the release page address, for example discogs.com/release/12345 has the id 12345.
+      placeholder: "12345"
+    validations:
+      required: true
+  - type: dropdown
+    id: has_code
+    attributes:
+      label: Does this pressing come with a download code?
+      options:
+        - "Yes"
+        - "No"
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Where is the code?
+      description: For example a card in the sleeve, a sticker on the shrinkwrap, printed on the inner sleeve, or on the label.
+  - type: input
+    id: redeem
+    attributes:
+      label: Redeem address
+      description: The web address where the code is entered, if you know it.
+      placeholder: "https://"
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: A link to a photo or a page that shows it. Or tell us how you know. Please do not post the code itself.
+    validations:
+      required: true

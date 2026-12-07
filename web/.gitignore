@@ -1,0 +1,8 @@
+node_modules
+.dev.vars
+.wrangler
+public/app.js
+public/index.html
+public/style.css
+# A self-hoster's own settings (web/README), with their account and database ids
+wrangler.production.jsonc

@@ -1,0 +1,97 @@
+name: Release
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: false
+
+# Naming bash makes every run step "bash -eo pipefail": a failed command in a pipe stops the step.
+defaults:
+  run:
+    shell: bash
+
+# Rule: every app release also carries codes.sqlite as an asset. The app downloads
+# releases/latest/download/codes.sqlite, and a new app release becomes "latest", so without
+# the index attached that link would 404 until the next monthly index run.
+# Actions are pinned to major tags. Pinning to full commit SHAs is a possible later hardening step.
+jobs:
+  build:
+    runs-on: macos-14
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false # no step pushes; gh gets the token in its own env
+      - name: Install xcodegen
+        run: brew install xcodegen
+      - name: Check the tag matches the version in project.yml
+        env:
+          TAG: ${{ github.ref_name }}
+        run: |
+          VERSION=$(awk '/MARKETING_VERSION:/ {print $2; exit}' project.yml)
+          if [[ "v$VERSION" != "$TAG" ]]; then
+            echo "::error::Tag $TAG does not match MARKETING_VERSION $VERSION in project.yml."
+            exit 1
+          fi
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+      - name: Check every place agrees on the version
+        working-directory: web
+        run: |
+          npm ci
+          npx vitest run --project unit test/app.test.ts
+      - name: Run the Mac app tests
+        run: |
+          xcodegen generate
+          xcodebuild -project Unsleeved.xcodeproj -scheme Unsleeved -destination 'platform=macOS' test
+      - name: Download the newest code index
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          # Find the newest index release by its tag (index-YYYYMM), not by "latest".
+          INDEX_TAG=$(gh release list --repo "$GH_REPO" --limit 200 --json tagName \
+            --jq '[.[].tagName | select(test("^index-[0-9]{6}$"))] | sort | last // empty')
+          if [[ -z "$INDEX_TAG" ]]; then
+            echo "::error::No index release (tag index-YYYYMM) exists yet. Run the Monthly code index workflow first, then tag again."
+            exit 1
+          fi
+          echo "Using the index from $INDEX_TAG"
+          mkdir -p out
+          gh release download "$INDEX_TAG" --repo "$GH_REPO" --pattern codes.sqlite --dir out
+          [[ -s out/codes.sqlite ]] || { echo "::error::$INDEX_TAG has no codes.sqlite asset."; exit 1; }
+      - name: Build the app and the disk image
+        run: scripts/release.sh out/codes.sqlite
+      - name: Create a draft release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          cat > notes.md <<'NOTES'
+          Unsleeved for macOS 14 or later.
+
+          This build is not signed yet, so macOS will warn you the first time.
+
+          1. Open the disk image and drag Unsleeved to Applications.
+          2. Try to open it once. macOS will say it cannot check it.
+          3. Open System Settings, then Privacy & Security, scroll down and choose Open Anyway.
+
+          Or, in Terminal: `xattr -dr com.apple.quarantine /Applications/Unsleeved.app`
+
+          Check your download against the SHA-256 checksum file attached below.
+
+          codes.sqlite is the current code index. It is attached so the app's Update Code Index
+          keeps working while this is the latest release.
+          NOTES
+          gh release create "$TAG" build/Unsleeved.dmg build/Unsleeved.dmg.sha256 out/codes.sqlite \
+            --draft --title "Unsleeved ${TAG#v}" --notes-file notes.md

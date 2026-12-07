@@ -1,0 +1,10 @@
+# Copy to .dev.vars for local `wrangler dev`. Never commit the real file.
+# Discogs app key and secret: https://www.discogs.com/settings/developers
+# (callback URL for local use: http://127.0.0.1:8787/auth/callback)
+DISCOGS_KEY=
+DISCOGS_SECRET=
+# At least 32 random bytes, base64 or hex. Generate with: openssl rand -base64 32
+SESSION_KEY=
+# Optional locally: on 127.0.0.1 or localhost the request's own address is used.
+# Required anywhere else, e.g. PUBLIC_ORIGIN=https://unsleeved.example.com
+# PUBLIC_ORIGIN=

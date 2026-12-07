@@ -1,0 +1,1331 @@
+{
+  "cases" : [
+    {
+      "endsOn" : "2026-12-08",
+      "expired" : false,
+      "expiry" : "8.12.26",
+      "from" : "hand"
+    },
+    {
+      "endsOn" : "2026-12-08",
+      "expired" : false,
+      "expiry" : "8-12-26",
+      "from" : "hand"
+    },
+    {
+      "endsOn" : "2099-12-08",
+      "expired" : false,
+      "expiry" : "8/12/99",
+      "from" : "hand"
+    },
+    {
+      "endsOn" : "2026-12-08",
+      "expired" : false,
+      "expiry" : "08/12/2026",
+      "from" : "hand"
+    },
+    {
+      "endsOn" : "2026-12-08",
+      "expired" : false,
+      "expiry" : "8.12.2026",
+      "from" : "hand"
+    },
+    {
+      "endsOn" : "2020-12-31",
+      "expired" : true,
+      "expiry" : "31/12/2020",
+      "from" : "hand"
+    },
+    {
+      "endsOn" : "2020-12-31",
+      "expired" : true,
+      "expiry" : "31/12/20",
+      "from" : "hand"
+    },
+    {
+      "endsOn" : "2026-12-07",
+      "expired" : true,
+      "expiry" : "7.12.26",
+      "from" : "hand"
+    },
+    {
+      "endsOn" : "2026-12-06",
+      "expired" : true,
+      "expiry" : "6.12.26",
+      "from" : "hand"
+    },
+    {
+      "endsOn" : "2026-12-08",
+      "expired" : false,
+      "expiry" : "2026-12-08",
+      "from" : "hand"
+    },
+    {
+      "endsOn" : "2026-12-07",
+      "expired" : true,
+      "expiry" : "2026-12-07",
+      "from" : "hand"
+    },
+    {
+      "endsOn" : "2026-12-31",
+      "expired" : false,
+      "expiry" : "31st December, 2026",
+      "from" : "hand"
+    },
+    {
+      "endsOn" : "2026-12-31",
+      "expired" : false,
+      "expiry" : "December 31st, 2026",
+      "from" : "hand"
+    },
+    {
+      "endsOn" : "2026-12-31",
+      "expired" : false,
+      "expiry" : "31 Dec 2026",
+      "from" : "hand"
+    },
+    {
+      "endsOn" : "2026-09-03",
+      "expired" : true,
+      "expiry" : "Sept 3 2026",
+      "from" : "hand"
+    },
+    {
+      "endsOn" : "2027-01-01",
+      "expired" : false,
+      "expiry" : "December 2026",
+      "from" : "hand"
+    },
+    {
+      "endsOn" : "2026-12-01",
+      "expired" : true,
+      "expiry" : "November 2026",
+      "from" : "hand"
+    },
+    {
+      "endsOn" : "2027-01-01",
+      "expired" : false,
+      "expiry" : "Dec. 2026",
+      "from" : "hand"
+    },
+    {
+      "endsOn" : "2027-01-01",
+      "expired" : false,
+      "expiry" : "2026",
+      "from" : "hand"
+    },
+    {
+      "endsOn" : "2026-01-01",
+      "expired" : true,
+      "expiry" : "2025",
+      "from" : "hand"
+    },
+    {
+      "endsOn" : "2028-02-29",
+      "expired" : false,
+      "expiry" : "29.2.28",
+      "from" : "hand"
+    },
+    {
+      "endsOn" : null,
+      "expired" : false,
+      "expiry" : "29.2.27",
+      "from" : "hand"
+    },
+    {
+      "endsOn" : null,
+      "expired" : false,
+      "expiry" : "31.2.2026",
+      "from" : "hand"
+    },
+    {
+      "endsOn" : null,
+      "expired" : false,
+      "expiry" : "13.13.26",
+      "from" : "hand"
+    },
+    {
+      "endsOn" : null,
+      "expired" : false,
+      "expiry" : "0.5.26",
+      "from" : "hand"
+    },
+    {
+      "endsOn" : null,
+      "expired" : false,
+      "expiry" : "8.12.0026",
+      "from" : "hand"
+    },
+    {
+      "endsOn" : null,
+      "expired" : false,
+      "expiry" : "1.1.1985",
+      "from" : "hand"
+    },
+    {
+      "endsOn" : null,
+      "expired" : false,
+      "expiry" : "1985",
+      "from" : "hand"
+    },
+    {
+      "endsOn" : null,
+      "expired" : false,
+      "expiry" : "Smarch 2026",
+      "from" : "hand"
+    },
+    {
+      "endsOn" : null,
+      "expired" : false,
+      "expiry" : "Decade 2026",
+      "from" : "hand"
+    },
+    {
+      "endsOn" : null,
+      "expired" : false,
+      "expiry" : "soon",
+      "from" : "hand"
+    },
+    {
+      "endsOn" : null,
+      "expired" : false,
+      "expiry" : "",
+      "from" : "hand"
+    },
+    {
+      "endsOn" : null,
+      "expired" : false,
+      "expiry" : "8.12",
+      "from" : "hand"
+    },
+    {
+      "endsOn" : null,
+      "expired" : false,
+      "expiry" : "2026-13-01",
+      "from" : "hand"
+    },
+    {
+      "endsOn" : null,
+      "expired" : false,
+      "expiry" : "8.12/26",
+      "from" : "hand"
+    },
+    {
+      "endsOn" : "2020-12-31",
+      "expired" : true,
+      "expiry" : "12/31/20",
+      "from" : "hand"
+    },
+    {
+      "endsOn" : "2020-06-05",
+      "expired" : true,
+      "expiry" : "5/6/20",
+      "from" : "hand"
+    },
+    {
+      "endsOn" : null,
+      "expired" : false,
+      "expiry" : "2/30/20",
+      "from" : "hand"
+    },
+    {
+      "endsOn" : null,
+      "expired" : false,
+      "expiry" : "12/32/20",
+      "from" : "hand"
+    },
+    {
+      "endsOn" : null,
+      "expired" : false,
+      "expiry" : "2026/12/08",
+      "from" : "hand"
+    },
+    {
+      "endsOn" : null,
+      "expired" : false,
+      "expiry" : "2026.12.08",
+      "from" : "hand"
+    },
+    {
+      "endsOn" : null,
+      "expired" : false,
+      "expiry" : "31 Dec 26",
+      "from" : "hand"
+    },
+    {
+      "endsOn" : null,
+      "expired" : false,
+      "expiry" : "31 Dezember 2026",
+      "from" : "hand"
+    },
+    {
+      "endsOn" : "2022-06-02",
+      "expired" : true,
+      "expiry" : "02/06/2022",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2023-05-05",
+      "expired" : true,
+      "expiry" : "05 May 2023",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2019-05-25",
+      "expired" : true,
+      "expiry" : "05/25/2019",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2018-06-06",
+      "expired" : true,
+      "expiry" : "06 Jun 2018",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2009-06-08",
+      "expired" : true,
+      "expiry" : "08/06/09",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2014-08-25",
+      "expired" : true,
+      "expiry" : "08/25/14",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2018-01-31",
+      "expired" : true,
+      "expiry" : "1/31/2018",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2011-10-20",
+      "expired" : true,
+      "expiry" : "10/20/2011",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2016-10-24",
+      "expired" : true,
+      "expiry" : "10/24/16",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2017-07-10",
+      "expired" : true,
+      "expiry" : "10/7/2017",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2015-07-10",
+      "expired" : true,
+      "expiry" : "10th July 2015",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2019-11-30",
+      "expired" : true,
+      "expiry" : "11.30.2019",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2014-11-19",
+      "expired" : true,
+      "expiry" : "11/19/14",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2017-11-27",
+      "expired" : true,
+      "expiry" : "11/27/17",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2024-09-12",
+      "expired" : true,
+      "expiry" : "12 Sep 2024",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2018-12-31",
+      "expired" : true,
+      "expiry" : "12-31-18",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2010-12-31",
+      "expired" : true,
+      "expiry" : "12/31/10",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2016-12-31",
+      "expired" : true,
+      "expiry" : "12/31/16",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2013-12-31",
+      "expired" : true,
+      "expiry" : "12/31/2013",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2016-12-31",
+      "expired" : true,
+      "expiry" : "12/31/2016",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2017-12-31",
+      "expired" : true,
+      "expiry" : "12/31/2017",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2018-10-15",
+      "expired" : true,
+      "expiry" : "15 October 2018",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2018-09-15",
+      "expired" : true,
+      "expiry" : "15.09.2018",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2014-04-15",
+      "expired" : true,
+      "expiry" : "15th April 2014",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2010-05-15",
+      "expired" : true,
+      "expiry" : "15th May 2010",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2013-09-19",
+      "expired" : true,
+      "expiry" : "19 Sep 2013",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "1998-01-01",
+      "expired" : true,
+      "expiry" : "1997",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2023-06-19",
+      "expired" : true,
+      "expiry" : "19th June 2023",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2015-07-01",
+      "expired" : true,
+      "expiry" : "1st July 2015",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2014-06-01",
+      "expired" : true,
+      "expiry" : "1st June 2014",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2025-11-20",
+      "expired" : true,
+      "expiry" : "20/11/2025",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2001-01-01",
+      "expired" : true,
+      "expiry" : "2000",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2009-01-01",
+      "expired" : true,
+      "expiry" : "2008",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2010-01-01",
+      "expired" : true,
+      "expiry" : "2009",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2011-01-01",
+      "expired" : true,
+      "expiry" : "2010",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2012-01-01",
+      "expired" : true,
+      "expiry" : "2011",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2013-01-01",
+      "expired" : true,
+      "expiry" : "2012",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2015-01-01",
+      "expired" : true,
+      "expiry" : "2014",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2016-01-01",
+      "expired" : true,
+      "expiry" : "2015",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2017-01-01",
+      "expired" : true,
+      "expiry" : "2016",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2016-12-31",
+      "expired" : true,
+      "expiry" : "2016-12-31",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2018-01-01",
+      "expired" : true,
+      "expiry" : "2017",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2017-12-31",
+      "expired" : true,
+      "expiry" : "2017-12-31",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2019-01-01",
+      "expired" : true,
+      "expiry" : "2018",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2020-01-01",
+      "expired" : true,
+      "expiry" : "2019",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2021-01-01",
+      "expired" : true,
+      "expiry" : "2020",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2022-01-01",
+      "expired" : true,
+      "expiry" : "2021",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2023-01-01",
+      "expired" : true,
+      "expiry" : "2022",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2024-01-01",
+      "expired" : true,
+      "expiry" : "2023",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2025-01-01",
+      "expired" : true,
+      "expiry" : "2024",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2020-10-21",
+      "expired" : true,
+      "expiry" : "21st October 2020",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2020-11-22",
+      "expired" : true,
+      "expiry" : "22 November 2020",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2018-04-28",
+      "expired" : true,
+      "expiry" : "28.04.18",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2013-11-28",
+      "expired" : true,
+      "expiry" : "28/11/2013",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2020-03-29",
+      "expired" : true,
+      "expiry" : "29 March 2020",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2013-03-15",
+      "expired" : true,
+      "expiry" : "3.15.2013",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2011-10-03",
+      "expired" : true,
+      "expiry" : "3/10/2011",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2017-03-18",
+      "expired" : true,
+      "expiry" : "3/18/2017",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2016-11-30",
+      "expired" : true,
+      "expiry" : "30 Nov 2016",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2017-09-30",
+      "expired" : true,
+      "expiry" : "30 sept 2017",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2019-03-30",
+      "expired" : true,
+      "expiry" : "30.03.2019",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2016-04-30",
+      "expired" : true,
+      "expiry" : "30.04.2016",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2018-03-31",
+      "expired" : true,
+      "expiry" : "31 Mar 2018",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2015-03-31",
+      "expired" : true,
+      "expiry" : "31 March 2015",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2017-10-31",
+      "expired" : true,
+      "expiry" : "31 October 2017",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2013-10-31",
+      "expired" : true,
+      "expiry" : "31.10.2013",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2015-12-31",
+      "expired" : true,
+      "expiry" : "31.12.2015",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2017-12-31",
+      "expired" : true,
+      "expiry" : "31.12.2017",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2018-12-31",
+      "expired" : true,
+      "expiry" : "31.12.2018",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2020-12-31",
+      "expired" : true,
+      "expiry" : "31.12.2020",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2018-08-31",
+      "expired" : true,
+      "expiry" : "31st August 2018",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2020-09-04",
+      "expired" : true,
+      "expiry" : "4th September 2020",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2014-05-20",
+      "expired" : true,
+      "expiry" : "5/20/2014",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2011-05-31",
+      "expired" : true,
+      "expiry" : "5/31/2011",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2017-06-23",
+      "expired" : true,
+      "expiry" : "6/23/17",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2017-06-30",
+      "expired" : true,
+      "expiry" : "6/30/2017",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2022-05-06",
+      "expired" : true,
+      "expiry" : "6th May 2022",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2017-02-07",
+      "expired" : true,
+      "expiry" : "7/2/2017",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2008-07-29",
+      "expired" : true,
+      "expiry" : "7/29/08",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2017-07-29",
+      "expired" : true,
+      "expiry" : "7/29/17",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2012-09-07",
+      "expired" : true,
+      "expiry" : "7th September 2012",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2016-08-25",
+      "expired" : true,
+      "expiry" : "8/25/16",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2013-09-18",
+      "expired" : true,
+      "expiry" : "9/18/13",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2016-04-01",
+      "expired" : true,
+      "expiry" : "April 1, 2016",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2016-04-16",
+      "expired" : true,
+      "expiry" : "April 16, 2016",
+      "from" : "index"
+    },
+    {
+      "endsOn" : null,
+      "expired" : false,
+      "expiry" : "April 1971",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2018-05-01",
+      "expired" : true,
+      "expiry" : "April 2018",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2018-04-28",
+      "expired" : true,
+      "expiry" : "April 28th, 2018",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2022-04-30",
+      "expired" : true,
+      "expiry" : "April 30, 2022",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2018-04-07",
+      "expired" : true,
+      "expiry" : "April 7, 2018",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2017-08-13",
+      "expired" : true,
+      "expiry" : "August 13, 2017",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2010-12-01",
+      "expired" : true,
+      "expiry" : "Dec 1, 2010",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2017-12-25",
+      "expired" : true,
+      "expiry" : "Dec 25, 2017",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2026-12-31",
+      "expired" : false,
+      "expiry" : "Dec 31, 2026",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "1995-12-20",
+      "expired" : true,
+      "expiry" : "December 20, 1995",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2015-01-01",
+      "expired" : true,
+      "expiry" : "December 2014",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2017-01-01",
+      "expired" : true,
+      "expiry" : "December 2016",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2020-01-01",
+      "expired" : true,
+      "expiry" : "December 2019",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2023-01-01",
+      "expired" : true,
+      "expiry" : "December 2022",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2013-12-31",
+      "expired" : true,
+      "expiry" : "December 31, 2013",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2016-12-31",
+      "expired" : true,
+      "expiry" : "December 31, 2016",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2017-12-31",
+      "expired" : true,
+      "expiry" : "December 31, 2017",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2020-12-31",
+      "expired" : true,
+      "expiry" : "December 31, 2020",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2021-12-31",
+      "expired" : true,
+      "expiry" : "December 31, 2021",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2022-12-31",
+      "expired" : true,
+      "expiry" : "December 31, 2022",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2015-12-31",
+      "expired" : true,
+      "expiry" : "December 31st, 2015",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2017-12-31",
+      "expired" : true,
+      "expiry" : "December 31st, 2017",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2020-12-31",
+      "expired" : true,
+      "expiry" : "December 31st, 2020",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "1993-12-05",
+      "expired" : true,
+      "expiry" : "December 5, 1993",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2012-03-01",
+      "expired" : true,
+      "expiry" : "February 2012",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2016-03-01",
+      "expired" : true,
+      "expiry" : "February 2016",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2025-03-01",
+      "expired" : true,
+      "expiry" : "February 2025",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2022-02-01",
+      "expired" : true,
+      "expiry" : "Jan 2022",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2023-01-14",
+      "expired" : true,
+      "expiry" : "January 14th 2023",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2015-02-01",
+      "expired" : true,
+      "expiry" : "January 2015",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2022-02-01",
+      "expired" : true,
+      "expiry" : "January 2022",
+      "from" : "index"
+    },
+    {
+      "endsOn" : null,
+      "expired" : false,
+      "expiry" : "January 22, 1965",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2022-01-26",
+      "expired" : true,
+      "expiry" : "January 26, 2022",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2018-01-29",
+      "expired" : true,
+      "expiry" : "January 29, 2018",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2023-01-29",
+      "expired" : true,
+      "expiry" : "January 29th, 2023",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2009-08-01",
+      "expired" : true,
+      "expiry" : "July 2009",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2014-08-01",
+      "expired" : true,
+      "expiry" : "July 2014",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2017-07-29",
+      "expired" : true,
+      "expiry" : "July 29th 2017",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2010-07-31",
+      "expired" : true,
+      "expiry" : "July 31, 2010",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2019-07-05",
+      "expired" : true,
+      "expiry" : "July 5th 2019",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2002-06-10",
+      "expired" : true,
+      "expiry" : "June 10th 2002",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2016-06-17",
+      "expired" : true,
+      "expiry" : "June 17th, 2016",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2013-06-19",
+      "expired" : true,
+      "expiry" : "June 19, 2013",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2009-07-01",
+      "expired" : true,
+      "expiry" : "June 2009",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2015-07-01",
+      "expired" : true,
+      "expiry" : "June 2015",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2019-07-01",
+      "expired" : true,
+      "expiry" : "June 2019",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2017-06-25",
+      "expired" : true,
+      "expiry" : "June 25th, 2017",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2014-06-30",
+      "expired" : true,
+      "expiry" : "June 30, 2014",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2017-04-01",
+      "expired" : true,
+      "expiry" : "MARCH 2017",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2006-03-10",
+      "expired" : true,
+      "expiry" : "March 10th 2006",
+      "from" : "index"
+    },
+    {
+      "endsOn" : null,
+      "expired" : false,
+      "expiry" : "March 1983",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2004-04-01",
+      "expired" : true,
+      "expiry" : "March 2004",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2013-04-01",
+      "expired" : true,
+      "expiry" : "March 2013",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2014-04-01",
+      "expired" : true,
+      "expiry" : "March 2014",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2016-04-01",
+      "expired" : true,
+      "expiry" : "March 2016",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2017-04-01",
+      "expired" : true,
+      "expiry" : "March 2017",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2017-03-21",
+      "expired" : true,
+      "expiry" : "March 21, 2017",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2022-03-31",
+      "expired" : true,
+      "expiry" : "March 31, 2022",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2025-03-31",
+      "expired" : true,
+      "expiry" : "March 31, 2025",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2011-06-01",
+      "expired" : true,
+      "expiry" : "May 2011",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2012-06-01",
+      "expired" : true,
+      "expiry" : "May 2012",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2014-06-01",
+      "expired" : true,
+      "expiry" : "May 2014",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2020-11-22",
+      "expired" : true,
+      "expiry" : "Nov 22, 2020",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2015-11-10",
+      "expired" : true,
+      "expiry" : "November 10, 2015",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2016-11-10",
+      "expired" : true,
+      "expiry" : "November 10th 2016",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2017-11-11",
+      "expired" : true,
+      "expiry" : "November 11th, 2017",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2013-11-16",
+      "expired" : true,
+      "expiry" : "November 16, 2013",
+      "from" : "index"
+    },
+    {
+      "endsOn" : null,
+      "expired" : false,
+      "expiry" : "November 1978",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2012-12-01",
+      "expired" : true,
+      "expiry" : "November 2012",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2012-11-21",
+      "expired" : true,
+      "expiry" : "November 21, 2012",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2014-11-29",
+      "expired" : true,
+      "expiry" : "November 29, 2014",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2020-11-30",
+      "expired" : true,
+      "expiry" : "November 30, 2020",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2015-11-08",
+      "expired" : true,
+      "expiry" : "November 8th 2015",
+      "from" : "index"
+    },
+    {
+      "endsOn" : null,
+      "expired" : false,
+      "expiry" : "Novemver 2014",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2017-10-14",
+      "expired" : true,
+      "expiry" : "October 14, 2017",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2021-11-01",
+      "expired" : true,
+      "expiry" : "October 2021",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2024-10-20",
+      "expired" : true,
+      "expiry" : "October 20th 2024",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2025-10-21",
+      "expired" : true,
+      "expiry" : "October 21, 2025",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2009-10-28",
+      "expired" : true,
+      "expiry" : "October 28, 2009",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2011-10-31",
+      "expired" : true,
+      "expiry" : "October 31st 2011",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2011-10-31",
+      "expired" : true,
+      "expiry" : "October 31st, 2011",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2018-10-07",
+      "expired" : true,
+      "expiry" : "October 7, 2018",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2018-10-09",
+      "expired" : true,
+      "expiry" : "October 9, 2018",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2013-09-05",
+      "expired" : true,
+      "expiry" : "Sep 5, 2013",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2021-10-01",
+      "expired" : true,
+      "expiry" : "September 2021",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2020-09-21",
+      "expired" : true,
+      "expiry" : "September 21, 2020",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2018-09-21",
+      "expired" : true,
+      "expiry" : "September 21st, 2018",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2009-09-22",
+      "expired" : true,
+      "expiry" : "September 22 2009",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2020-09-28",
+      "expired" : true,
+      "expiry" : "September 28th, 2020",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2014-05-01",
+      "expired" : true,
+      "expiry" : "april 2014",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2016-09-01",
+      "expired" : true,
+      "expiry" : "august 2016",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2017-11-01",
+      "expired" : true,
+      "expiry" : "october 2017",
+      "from" : "index"
+    },
+    {
+      "endsOn" : "2010-10-01",
+      "expired" : true,
+      "expiry" : "september 2010",
+      "from" : "index"
+    }
+  ],
+  "now" : "2026-12-07T12:00:00"
+}

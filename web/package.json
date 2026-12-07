@@ -1,0 +1,22 @@
+{
+  "name": "unsleeved-web",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc -p tsconfig.json && tsc -p page/tsconfig.json && tsc -p scripts/tsconfig.json",
+    "build:page": "node scripts/build-page.mjs",
+    "dev": "npm run build:page && wrangler dev --ip 127.0.0.1 --port 8787"
+  },
+  "devDependencies": {
+    "@cloudflare/vitest-plugin": "1.10.4",
+    "@cloudflare/workers-types": "5.20261203.1",
+    "esbuild": "0.28.2",
+    "happy-dom": "21.0.4",
+    "tsx": "4.23.15",
+    "typescript": "5.9.3",
+    "vitest": "4.1.12",
+    "wrangler": "4.171.1"
+  }
+}

@@ -1,0 +1,10 @@
+// Local development (wrangler dev, tests). For a deployment of your own, see wrangler.example.jsonc.
+{
+  "name": "unsleeved",
+  "main": "src/worker/index.ts",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./public", "binding": "ASSETS" },
+  "d1_databases": [
+    { "binding": "DB", "database_name": "unsleeved", "database_id": "local" }
+  ]
+}

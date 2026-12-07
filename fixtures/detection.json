@@ -1,0 +1,1509 @@
+[
+  {
+    "expected" : {
+      "bandcamp" : false,
+      "expiry" : null,
+      "kind" : "notes",
+      "redeemURL" : null,
+      "snippet" : "Includes download card with code for the full album.",
+      "spots" : [
+        "card"
+      ]
+    },
+    "formats" : [
+
+    ],
+    "notes" : "Comes in a printed inner sleeve.\r\nIncludes download card with code for the full album."
+  },
+  {
+    "expected" : {
+      "bandcamp" : true,
+      "expiry" : null,
+      "kind" : "notes",
+      "redeemURL" : "https://bandcamp.com/yum",
+      "snippet" : "Bandcamp download code included on the sticker.",
+      "spots" : [
+        "sticker"
+      ]
+    },
+    "formats" : [
+
+    ],
+    "notes" : "Hype sticker on shrinkwrap. Bandcamp download code included on the sticker."
+  },
+  {
+    "expected" : {
+      "bandcamp" : false,
+      "expiry" : "31/12/2020",
+      "kind" : "notes",
+      "redeemURL" : "http://www.label.com/download",
+      "snippet" : "Includes a digital download.",
+      "spots" : [
+
+      ]
+    },
+    "formats" : [
+
+    ],
+    "notes" : "Includes a digital download. Codes can be redeemed at [url=http://www.label.com/download]label.com/download[/url] until 31/12/2020."
+  },
+  {
+    "expected" : {
+      "bandcamp" : false,
+      "expiry" : null,
+      "kind" : "notes",
+      "redeemURL" : null,
+      "snippet" : "Includes MP3 download coupon from Partisan Records.",
+      "spots" : [
+        "card"
+      ]
+    },
+    "formats" : [
+
+    ],
+    "notes" : "Includes MP3 download coupon from [l=Partisan Records]."
+  },
+  {
+    "expected" : {
+      "bandcamp" : false,
+      "expiry" : null,
+      "kind" : "notes",
+      "redeemURL" : null,
+      "snippet" : "Mit Downloadcode für das komplette Album.",
+      "spots" : [
+
+      ]
+    },
+    "formats" : [
+
+    ],
+    "notes" : "Mit Downloadcode für das komplette Album."
+  },
+  {
+    "expected" : {
+      "bandcamp" : false,
+      "expiry" : null,
+      "kind" : "notes",
+      "redeemURL" : null,
+      "snippet" : "Livré avec un code de téléchargement.",
+      "spots" : [
+
+      ]
+    },
+    "formats" : [
+
+    ],
+    "notes" : "Livré avec un code de téléchargement."
+  },
+  {
+    "expected" : {
+      "bandcamp" : false,
+      "expiry" : null,
+      "kind" : "notes",
+      "redeemURL" : null,
+      "snippet" : "ダウンロードコード付き",
+      "spots" : [
+
+      ]
+    },
+    "formats" : [
+
+    ],
+    "notes" : "ダウンロードコード付き"
+  },
+  {
+    "expected" : {
+      "bandcamp" : false,
+      "expiry" : null,
+      "kind" : "notes",
+      "redeemURL" : null,
+      "snippet" : "Incluye código de descarga.",
+      "spots" : [
+
+      ]
+    },
+    "formats" : [
+
+    ],
+    "notes" : "Incluye código de descarga."
+  },
+  {
+    "expected" : {
+      "bandcamp" : false,
+      "expiry" : null,
+      "kind" : "notes",
+      "redeemURL" : null,
+      "snippet" : "Includes 8 page booklet with download code.",
+      "spots" : [
+        "booklet"
+      ]
+    },
+    "formats" : [
+
+    ],
+    "notes" : "Includes 8 page booklet with download code."
+  },
+  {
+    "expected" : {
+      "bandcamp" : false,
+      "expiry" : null,
+      "kind" : "notes",
+      "redeemURL" : null,
+      "snippet" : "Comes with a lyric and credit inner sleeve, and MP3 download code.",
+      "spots" : [
+
+      ]
+    },
+    "formats" : [
+
+    ],
+    "notes" : "Comes with a lyric and credit inner sleeve, and MP3 download code."
+  },
+  {
+    "expected" : {
+      "bandcamp" : false,
+      "expiry" : null,
+      "kind" : "notes",
+      "redeemURL" : null,
+      "snippet" : "Gatefold sleeve, printed inner sleeve and download code coupon",
+      "spots" : [
+        "card"
+      ]
+    },
+    "formats" : [
+
+    ],
+    "notes" : "Gatefold sleeve, printed inner sleeve and download code coupon"
+  },
+  {
+    "expected" : {
+      "bandcamp" : false,
+      "expiry" : null,
+      "kind" : "notes",
+      "redeemURL" : null,
+      "snippet" : "Includes hype sticker and download code.",
+      "spots" : [
+
+      ]
+    },
+    "formats" : [
+
+    ],
+    "notes" : "Includes hype sticker and download code."
+  },
+  {
+    "expected" : {
+      "bandcamp" : false,
+      "expiry" : null,
+      "kind" : "notes",
+      "redeemURL" : null,
+      "snippet" : "Sticker: Includes Free Download Code.",
+      "spots" : [
+        "sticker"
+      ]
+    },
+    "formats" : [
+
+    ],
+    "notes" : "Sticker: Includes Free Download Code."
+  },
+  {
+    "expected" : {
+      "bandcamp" : false,
+      "expiry" : null,
+      "kind" : "notes",
+      "redeemURL" : null,
+      "snippet" : "Includes download card.",
+      "spots" : [
+        "card"
+      ]
+    },
+    "formats" : [
+
+    ],
+    "notes" : "Includes download card."
+  },
+  {
+    "expected" : {
+      "bandcamp" : false,
+      "expiry" : null,
+      "kind" : "notes",
+      "redeemURL" : null,
+      "snippet" : "Full colour, double-sided lyric insert & digital download code included.",
+      "spots" : [
+
+      ]
+    },
+    "formats" : [
+
+    ],
+    "notes" : "Full colour, double-sided lyric insert & digital download code included."
+  },
+  {
+    "expected" : {
+      "bandcamp" : false,
+      "expiry" : null,
+      "kind" : "notes",
+      "redeemURL" : null,
+      "snippet" : "Includes lyric insert and a download coupon for digital version of EP.",
+      "spots" : [
+        "card"
+      ]
+    },
+    "formats" : [
+
+    ],
+    "notes" : "Includes lyric insert and a download coupon for digital version of EP."
+  },
+  {
+    "expected" : {
+      "bandcamp" : false,
+      "expiry" : null,
+      "kind" : "notes",
+      "redeemURL" : null,
+      "snippet" : "Gatefold Vinyl with Download Card",
+      "spots" : [
+        "card"
+      ]
+    },
+    "formats" : [
+
+    ],
+    "notes" : "Gatefold Vinyl with Download Card"
+  },
+  {
+    "expected" : {
+      "bandcamp" : false,
+      "expiry" : null,
+      "kind" : "notes",
+      "redeemURL" : null,
+      "snippet" : "Download code printed on the inner sleeve.",
+      "spots" : [
+        "innerSleeve"
+      ]
+    },
+    "formats" : [
+
+    ],
+    "notes" : "Download code printed on the inner sleeve."
+  },
+  {
+    "expected" : {
+      "bandcamp" : false,
+      "expiry" : null,
+      "kind" : "notes",
+      "redeemURL" : null,
+      "snippet" : "The download code is on the back of the obi.",
+      "spots" : [
+        "obi"
+      ]
+    },
+    "formats" : [
+
+    ],
+    "notes" : "The download code is on the back of the obi."
+  },
+  {
+    "expected" : {
+      "bandcamp" : false,
+      "expiry" : null,
+      "kind" : "notes",
+      "redeemURL" : null,
+      "snippet" : "Usually there is a sticker on the front of the shrink-wrap that may differ between copies, and if the sticker is for 'We Are Vinyl\" a download card is included.",
+      "spots" : [
+        "card"
+      ]
+    },
+    "formats" : [
+
+    ],
+    "notes" : "Usually there is a sticker on the front of the shrink-wrap that may differ between copies, and if the sticker is for 'We Are Vinyl\" a download card is included."
+  },
+  {
+    "expected" : null,
+    "formats" : [
+
+    ],
+    "notes" : "On the promo of this the tracks are named 'Download' & 'Darkilla' respectively"
+  },
+  {
+    "expected" : null,
+    "formats" : [
+
+    ],
+    "notes" : "Track titles taken from Noise X-change download store"
+  },
+  {
+    "expected" : null,
+    "formats" : [
+
+    ],
+    "notes" : "Download card not included with this copy."
+  },
+  {
+    "expected" : null,
+    "formats" : [
+
+    ],
+    "notes" : "This version does not include a download code."
+  },
+  {
+    "expected" : null,
+    "formats" : [
+
+    ],
+    "notes" : "In 2003 this audio was available for free mp3 download from the V/Vm website."
+  },
+  {
+    "expected" : null,
+    "formats" : [
+
+    ],
+    "notes" : "Currently available as clean 320 kbps MP3 free download from the artist's dropbox."
+  },
+  {
+    "expected" : null,
+    "formats" : [
+
+    ],
+    "notes" : "Also available in MP3, free download from the Multivac website."
+  },
+  {
+    "expected" : {
+      "bandcamp" : true,
+      "expiry" : null,
+      "kind" : "notes",
+      "redeemURL" : "https://bandcamp.com/yum",
+      "snippet" : "Includes a download code, also available on Bandcamp.",
+      "spots" : [
+
+      ]
+    },
+    "formats" : [
+
+    ],
+    "notes" : "Includes a download code, also available on Bandcamp."
+  },
+  {
+    "expected" : null,
+    "formats" : [
+
+    ],
+    "notes" : "Barcode printed on back. Comes with a postcard."
+  },
+  {
+    "expected" : {
+      "bandcamp" : false,
+      "expiry" : null,
+      "kind" : "notes",
+      "redeemURL" : "https://www.myplaydigital.com",
+      "snippet" : "Includes a download code for a digital copy of the album.",
+      "spots" : [
+
+      ]
+    },
+    "formats" : [
+
+    ],
+    "notes" : "Includes a download code for a digital copy of the album.\r\nRedeem the download code at https://www.myplaydigital.com."
+  },
+  {
+    "expected" : {
+      "bandcamp" : false,
+      "expiry" : null,
+      "kind" : "notes",
+      "redeemURL" : "https://www.myplaydigital.com",
+      "snippet" : "Redeem the download code at https://www.myplaydigital.com.",
+      "spots" : [
+
+      ]
+    },
+    "formats" : [
+
+    ],
+    "notes" : "Redeem the download code at https://www.myplaydigital.com."
+  },
+  {
+    "expected" : null,
+    "formats" : [
+
+    ],
+    "notes" : null
+  },
+  {
+    "expected" : {
+      "bandcamp" : false,
+      "expiry" : null,
+      "kind" : "format",
+      "redeemURL" : null,
+      "snippet" : "Discogs lists digital files with this release (MP3, Album).",
+      "spots" : [
+
+      ]
+    },
+    "formats" : [
+      {
+        "descriptions" : [
+          "LP"
+        ],
+        "name" : "Vinyl",
+        "qty" : "1",
+        "text" : null
+      },
+      {
+        "descriptions" : [
+          "MP3",
+          "Album"
+        ],
+        "name" : "File",
+        "qty" : "10",
+        "text" : null
+      }
+    ],
+    "notes" : ""
+  },
+  {
+    "expected" : {
+      "bandcamp" : false,
+      "expiry" : null,
+      "kind" : "format",
+      "redeemURL" : null,
+      "snippet" : "Format note on Discogs: “incl. download”",
+      "spots" : [
+
+      ]
+    },
+    "formats" : [
+      {
+        "descriptions" : [
+          "LP"
+        ],
+        "name" : "Vinyl",
+        "qty" : "1",
+        "text" : "incl. download"
+      }
+    ],
+    "notes" : ""
+  },
+  {
+    "expected" : null,
+    "formats" : [
+      {
+        "descriptions" : [
+          "12\"",
+          "33 ⅓ RPM"
+        ],
+        "name" : "Vinyl",
+        "qty" : "1",
+        "text" : ""
+      }
+    ],
+    "notes" : "over a 10 day period in june 2001, 20 .wav files were emailed from swayzak hq (london) to twerk (sf), safety scissors (berlin) and sutekh (sf)  these sound files being the basis for each artist to make a track using only the provided source material with any amount of processing allowed.  a two week period was then set aside for the recording of the tracks - exploring ideas of simultaneous work using the same components at different locations."
+  },
+  {
+    "expected" : null,
+    "formats" : [
+      {
+        "descriptions" : [
+          "7\"",
+          "45 RPM",
+          "Single",
+          "Stereo"
+        ],
+        "name" : "Vinyl",
+        "qty" : "1",
+        "text" : ""
+      }
+    ],
+    "notes" : "Released in matt colour-printed thin card sleeve, top-opening, with long thumbcut.\n\n℗ 1981 Numan Music Ltd.\nDistributed by WEA Records Ltd. A Warner Communications Co.\n© 1981 A Beggars Banquet recording.\n\nA similar issue with different runouts and pressing rings on labels also exists as [r=15292174]."
+  },
+  {
+    "expected" : null,
+    "formats" : [
+      {
+        "descriptions" : [
+          "LP",
+          "Compilation"
+        ],
+        "name" : "Vinyl",
+        "qty" : "2",
+        "text" : ""
+      }
+    ],
+    "notes" : "Subtitle: The Cerrone's Productions\nTracks D1 and D4 taken from the Vice Squad's original sound track.\nMade in France\n\nIssued in gatefold sleeve.\nFor the one printed by [l270508], see [r9587022]\n\nSomes copies wear a stickered price code : \"WE 151\" or \"WE 351\" (stylised as \"WE 3⑤1\")"
+  },
+  {
+    "expected" : null,
+    "formats" : [
+      {
+        "descriptions" : [
+          "10\"",
+          "33 ⅓ RPM",
+          "Single Sided",
+          "Limited Edition",
+          "White Label"
+        ],
+        "name" : "Vinyl",
+        "qty" : "1",
+        "text" : "Stickered label"
+      }
+    ],
+    "notes" : "Printed sticker on Side A (playing side) reads: THE PHANTOM LTD EDITION PRESSING\n\n(Track duration from digital stopwatch)"
+  },
+  {
+    "expected" : null,
+    "formats" : [
+      {
+        "descriptions" : [
+          "LP",
+          "Album",
+          "Reissue",
+          "Stereo"
+        ],
+        "name" : "Vinyl",
+        "qty" : "1",
+        "text" : ""
+      },
+      {
+        "descriptions" : [
+          "12\"",
+          "Single",
+          "Stereo"
+        ],
+        "name" : "Vinyl",
+        "qty" : "1",
+        "text" : ""
+      },
+      {
+        "descriptions" : [
+          "Limited Edition"
+        ],
+        "name" : "All Media",
+        "qty" : "1",
+        "text" : ""
+      }
+    ],
+    "notes" : "Released in a gatefold sleeve with a bonus 3 track 12\" single. Includes a custom printed inner sleeve containing images and credits. 12\" is housed in a plain black inner sleeve.\n\nCat# RAMAG4 on LP labels\nCat# RAMAG 4 on sleeve, \nCat# RAMA 4 on inner sleeve\nCat# RAMA G4 on 12\" labels, white binder, spine and back cover"
+  },
+  {
+    "expected" : null,
+    "formats" : [
+      {
+        "descriptions" : [
+          "LP",
+          "Album",
+          "Reissue",
+          "Stereo"
+        ],
+        "name" : "Vinyl",
+        "qty" : "1",
+        "text" : ""
+      }
+    ],
+    "notes" : "℗ 1968 CBS, Inc.\n\nSimilar to [r=13489733] but with Label Code printed on rear cover (bottom right).\n\nShorepak by Shorewood Packaging\nPrinted in Holland"
+  },
+  {
+    "expected" : null,
+    "formats" : [
+      {
+        "descriptions" : [
+          "12\""
+        ],
+        "name" : "Vinyl",
+        "qty" : "1",
+        "text" : ""
+      }
+    ],
+    "notes" : "Dedicated to Digital Underground, sons of the P. 'pimpin aint easy... but it's necessary.'"
+  },
+  {
+    "expected" : null,
+    "formats" : [
+      {
+        "descriptions" : [
+          "LP",
+          "Album"
+        ],
+        "name" : "Vinyl",
+        "qty" : "1",
+        "text" : "Gatefold"
+      }
+    ],
+    "notes" : "[a11879] appears courtesy of [l27031] / [l38030].\n\nAll digitally recorded and mixed analogue i.e. \"DAD\" \n\n\"Street Fighting Years\" song written in memory of Victor Jara.\n\nMade In Scotland March '88 - March '89.\nStudio Drums provided by Tama.\nSource of graphic: The Beauty of Fractals.\n\nPublished by Virgin Music (Publishers) Ltd. except B2 published by Copyright Control/Virgin Music (Publishers) Ltd. and B5 published by Peter Gabriel Ltd.\n\n℗&© 1989 Virgin Records Ltd.\n\nManufactured in the UK.\n*Matrix / Runout (Runout Side A): MINDS1-A1̶2̶U̶ MINDS 1 A-2U-1-2 D MASTERDISK\nMINDS1-A1̶2̶U̶ & MASTERDISK are etched and the cross out with stamped \"X\" \n\nDurations do not appear on this release. Timings via stopwatch."
+  },
+  {
+    "expected" : null,
+    "formats" : [
+      {
+        "descriptions" : [
+          "LP",
+          "Album"
+        ],
+        "name" : "Vinyl",
+        "qty" : "1",
+        "text" : "Embossed, 'EG' Plated, IRM Pressing"
+      }
+    ],
+    "notes" : "This is the 2nd cut with 'A-2'/'B EG' runouts, compared to the original release [r=9500449] with 'A-1'/'B-2'.\nReleased in an embossed matt gold cover.\n\"BOB MARLEY & THE WAILERS\" in white letters, \"EXODUS\" in red on front, and the 'Lions of Judah' on rear are embossed.\nIRM pressing with a custom printed top opening golden card inner sleeve with square corners.\nIssued on Island blue rim/orange sunset labels without rimtext.\nOn the cover back is an extension of the album title: \"MOVEMENT OF JAH PEOPLE\"\n\nRear cover with Robor printers credit and company address: Island Records Limited, 22 St. Peter's Square, London, W6.\n\n℗ & © 1977 Island Records Ltd\n\nCat.# ILPS 9498 printed on cover rear, spine, inner sleeve and labels.\n\nTrack timings and channels (stereo) not indicated on release.\n\nPublished by Bob Marley Music BVI/Rondor Music Ltd except B5: Bob Marley Music BVI/Rondor Music Ltd/Essex Music Ltd\n\nRunouts are etched, with the exception of the stamped stamper codes and 'STERLING'."
+  },
+  {
+    "expected" : null,
+    "formats" : [
+      {
+        "descriptions" : [
+          "10\"",
+          "45 RPM"
+        ],
+        "name" : "Vinyl",
+        "qty" : "1",
+        "text" : "Green"
+      }
+    ],
+    "notes" : "First 1.000 copies in green vinyl, housed in a plain black paper-sleeve, \nbarcode, cat# and distribution code on label side B\n\nFlirt 99 Music Publishing/GEMA\nOriginal version recorded in Berlin 2004\nProduced at Air Base 1000\nCut by Calyx, Berlin\n℗+© 2005 Disko B\nMade in EU\n\nRunout engravings are etched in, GZ Digital Media numbers are stamped."
+  },
+  {
+    "expected" : null,
+    "formats" : [
+      {
+        "descriptions" : [
+          "LP",
+          "Album"
+        ],
+        "name" : "Vinyl",
+        "qty" : "1",
+        "text" : ""
+      }
+    ],
+    "notes" : "Issued with a printed inner sleeve\n\nCat# VPL1 4162 appears on the spine, front and back of the sleeve and on the inner sleeve.\nCat# VPL1-4162 appears on the labels only.\n\nAriola label logo appears on the back of the sleeve, on the inner sleeve and on the labels. \nRCA Victor label logo appears on the front sleeve only.\n\nOn labels: ℗  1979 Ariola Eurodisc GmbH.\n\nOn labels: Manufactured by RCA Limited, Sydney, Australia.\nOn back of sleeve: Manufactured for/by and distributed by RCA Limited, Sydney, Australia and Auckland, New Zealand. \n\nOn Inner sleeve: \nRecorded at: EMI Abbey Road - Studio 3\nMixed at: EMI Abbey Road by Nick Blair\n\nThe RCA Australian date code is bottom right on the back of the sleeve."
+  },
+  {
+    "expected" : null,
+    "formats" : [
+      {
+        "descriptions" : [
+          "LP",
+          "Album"
+        ],
+        "name" : "Vinyl",
+        "qty" : "1",
+        "text" : ""
+      }
+    ],
+    "notes" : "Recorded and mixed at Gemma Digital Studio, Spain.\r\nRecorded by Many Records, Licensed by Many Records\r\nItaly."
+  },
+  {
+    "expected" : null,
+    "formats" : [
+      {
+        "descriptions" : [
+          "LP",
+          "Album",
+          "Stereo"
+        ],
+        "name" : "Vinyl",
+        "qty" : "1",
+        "text" : "Blue \"i\" Logo, Embossed Sleeve"
+      }
+    ],
+    "notes" : "Original release, with blue Island \"i\" logo on the cover rear;\n• there is an otherwise identical release [r=24907646], with black \"i\" logo instead.\nOriginal pink-rim Island labels and laminated sleeve with the masks on the front embossed.\nPrinted card inner sleeve with lyrics on one side and credits on the other side (see images).\n\nNo durations are given on this release.\n\nRhythm tracks recorded at Ramport Studios, London\nRecorded and mixed at Air Studios, London\n\n℗ 1974 Island Records Ltd\nPrinted In England By Robor Limited.\n\nRunouts are stamped, except for etched 'PORKY' and 'RUPO · PECKO · MELO'."
+  },
+  {
+    "expected" : null,
+    "formats" : [
+      {
+        "descriptions" : [
+          "7\"",
+          "45 RPM",
+          "Single",
+          "Stereo"
+        ],
+        "name" : "Vinyl",
+        "qty" : "1",
+        "text" : ""
+      }
+    ],
+    "notes" : "On labels:\n℗ & © 1982 Warner Bros. Records Inc. for the U.S. & WEA International Inc. for the world outside of the U.S.\nMade in Germany by WEA Musik GmbH\nA Warner Communications Company\nSide A: Fleetwood Mac Music/Welsh Witch Music BMI\nSide B: Right Song Music/Elvis Presley Music BMI\n\n'Strawberry G' means  Lacquer Cut At - Strawberry Mastering for R/S Alsdorf, Germany\n\nVersion with Label Code on labels bigger on the left and rim text only at the bottom half of the labels.\n\n[r=14316907]: similar version but with Label Code small at the bottom above the triangle with 45 and rim text all around the labels.\n\nRunout info:\nSide A: 'STRAWBERRY (G) R/S Alsdorf 17997 A' stamped, the rest is etched\nSide B, 'STRAWBERRY (G) R/S Alsdorf 17997 B' stamped, the rest is etched"
+  },
+  {
+    "expected" : null,
+    "formats" : [
+      {
+        "descriptions" : [
+          "LP",
+          "Album"
+        ],
+        "name" : "Vinyl",
+        "qty" : "1",
+        "text" : ""
+      }
+    ],
+    "notes" : "Full Digital Recording \n℗ 1989 Atlantic Recording Corp \nHecho y distribuido en Venezuela por Distribuidora Sonografica C.A. bajo licencia de WEA International Inc./ Atlantic Records."
+  },
+  {
+    "expected" : null,
+    "formats" : [
+      {
+        "descriptions" : [
+          "LP",
+          "Album"
+        ],
+        "name" : "Vinyl",
+        "qty" : "1",
+        "text" : ""
+      }
+    ],
+    "notes" : "No credits are given on this vinyl edition. Comes with a leaflet for downloading an MP3 version.\r\nTrack timings are taken from CD edition.\r\n\r\n℗ & © 2009 Anti, Inc."
+  },
+  {
+    "expected" : null,
+    "formats" : [
+      {
+        "descriptions" : [
+          "7\"",
+          "33 ⅓ RPM"
+        ],
+        "name" : "Vinyl",
+        "qty" : "1",
+        "text" : "White"
+      }
+    ],
+    "notes" : "Oversized pic sleeve and record presented in 7\" x 9\" Ziploc-stye bag.  \"Giant Sandworms\" text on cover printed in red on card stock. This is not a sleeve, this is a printed insert for the poly bag."
+  },
+  {
+    "expected" : null,
+    "formats" : [
+      {
+        "descriptions" : [
+          "LP",
+          "Album"
+        ],
+        "name" : "Vinyl",
+        "qty" : "1",
+        "text" : ""
+      }
+    ],
+    "notes" : "Contains a coupon to download the release as mp3 audio files.\r\n\r\nRecorded at PYGMY Lawn.\r\n\r\nInlay with credits and lyrics."
+  },
+  {
+    "expected" : null,
+    "formats" : [
+      {
+        "descriptions" : [
+          "LP",
+          "Album"
+        ],
+        "name" : "Vinyl",
+        "qty" : "1",
+        "text" : ""
+      }
+    ],
+    "notes" : "Digitally recorded and mixed at GlenStudios, Stocksund, Sweden"
+  },
+  {
+    "expected" : null,
+    "formats" : [
+      {
+        "descriptions" : [
+          "7\""
+        ],
+        "name" : "Vinyl",
+        "qty" : "1",
+        "text" : ""
+      },
+      {
+        "descriptions" : [
+          "Single"
+        ],
+        "name" : "CD",
+        "qty" : "1",
+        "text" : ""
+      },
+      {
+        "descriptions" : [
+          "Promo"
+        ],
+        "name" : "All Media",
+        "qty" : "1",
+        "text" : ""
+      }
+    ],
+    "notes" : "Promotion Only - Includes 7\" single & 4 track CD single.\n\nMade in West Germany (CD single)."
+  },
+  {
+    "expected" : null,
+    "formats" : [
+      {
+        "descriptions" : [
+          "LP",
+          "Album"
+        ],
+        "name" : "Vinyl",
+        "qty" : "1",
+        "text" : ""
+      }
+    ],
+    "notes" : "Much like [r6880696], but labels say \"Série Azul\", not \"Série De Luxo\".\nPrice code \"Série de Luxo\" on back cover.\n\nPaulo Leminski is misspelled as \"Paulo Leninski\" on the label.\n\nComes with a blue credits inner sleeve and a white lyrics insert.\n\nMetallic paint cover is lighter than [r6880696]."
+  },
+  {
+    "expected" : null,
+    "formats" : [
+      {
+        "descriptions" : [
+          "LP",
+          "Album",
+          "Reissue"
+        ],
+        "name" : "Vinyl",
+        "qty" : "1",
+        "text" : ""
+      },
+      {
+        "descriptions" : [
+          "LP",
+          "Album",
+          "Reissue"
+        ],
+        "name" : "Vinyl",
+        "qty" : "1",
+        "text" : ""
+      },
+      {
+        "descriptions" : [
+          "Compilation"
+        ],
+        "name" : "All Media",
+        "qty" : "1",
+        "text" : ""
+      }
+    ],
+    "notes" : ""
+  },
+  {
+    "expected" : {
+      "bandcamp" : false,
+      "expiry" : null,
+      "kind" : "notes",
+      "redeemURL" : null,
+      "snippet" : "Includes digital download card.",
+      "spots" : [
+        "card"
+      ]
+    },
+    "formats" : [
+      {
+        "descriptions" : [
+          "EP",
+          "7\"",
+          "45 RPM"
+        ],
+        "name" : "Vinyl",
+        "qty" : "1",
+        "text" : ""
+      }
+    ],
+    "notes" : "Includes digital download card."
+  },
+  {
+    "expected" : null,
+    "formats" : [
+      {
+        "descriptions" : [
+          "LP",
+          "Album"
+        ],
+        "name" : "Vinyl",
+        "qty" : "1",
+        "text" : ""
+      }
+    ],
+    "notes" : "Made in France\nPrinted in France\n\nAlso issued [url=https://www.discogs.com/release/10364004]with DM 140 as price code.[/url]"
+  },
+  {
+    "expected" : null,
+    "formats" : [
+      {
+        "descriptions" : [
+          "LP",
+          "Stereo"
+        ],
+        "name" : "Vinyl",
+        "qty" : "2",
+        "text" : ""
+      },
+      {
+        "descriptions" : [
+
+        ],
+        "name" : "Box Set",
+        "qty" : "1",
+        "text" : ""
+      }
+    ],
+    "notes" : "——Box info——\nmit Originalinstrumenten / with original instruments / avec instruments originaux\nMit Textbeilage + Partituren - Program notes + scores included - Texte annexé + partitions\n\nTitelseite: Bach-Portrait - Gemälde von Johann Ernst Rensch d. Ä. - (Archiv f. Kunst u. Geschichte, Berlin)\n\n℗ 1976\nMade in Germany · TELDEC »Telefunken-Decca« Schallplatten-GmbH., Heussweg 25, 2 Hamburg 19 (Western Germany)\n-—\nspine: Bach · Kammermusik · Chamber Music | BWV 1079 U.A.  | 3\nartwork is stickered on front\nno label code\n\n——Booklet info——\nEin Musicalisches Opfer, BWV 1079 (Titel nach dem Autograph der Widmungsvorrede für König Friedrich II. von Preußen\n\nDie Instrumente · The Instruments · Les instruments:\nQuerflöte: A. Gresner, Dresden, um 1750.\nViolinen: Jacobus Stainer, Absam 1665, Matthias Albanus, Bozen 1712\nViola: Marcellus Hollmayr, Wien um 1650 · Tenorviola: Tirol um 1650\nViola da gamba: Jacobus Stainer, Absam 1667 · Violoncello: Andrea Castagneri, Paris 1744\nCembali: R. Schütze, Heidelberg, in niederländischer Bauweise\nMartin Skowroneck, Bremen, nach einem italienischen Instrument um 1720\n\n© 1977 by Teldec »Telefunken-Decca« Schallplatten GmbH · 2000 Hamburg 19\n-—\nliner notes in German, translated in English and French\nlength side A/B: 23'06\" / 23'20\"\n\n——Centerlabels info——\n℗ 1970 ;(Side A/B)\n℗ 1969 ;(Side C)\n℗ 1977 ;(Side D)\nHergestellt bei Der Teldec »Telefunken-Decca« Schallplatten GMBH., Hamburg 19, Germany\n-—\ncopyright message in German\nlabel code"
+  },
+  {
+    "expected" : {
+      "bandcamp" : false,
+      "expiry" : null,
+      "kind" : "notes",
+      "redeemURL" : null,
+      "snippet" : "Originally released in a limited edition on cassette and as a free digital download in 2008.",
+      "spots" : [
+
+      ]
+    },
+    "formats" : [
+      {
+        "descriptions" : [
+          "12\"",
+          "33 ⅓ RPM",
+          "Limited Edition",
+          "Reissue"
+        ],
+        "name" : "Vinyl",
+        "qty" : "1",
+        "text" : "Red Translucent"
+      }
+    ],
+    "notes" : "Originally released in a limited edition on cassette and as a free digital download in 2008.\r\n\r\nThe vinyl version is a limited edition of 1000:\r\n500 red vinyl/green cover (this)\r\n[url=http://www.discogs.com/release/edit/2591644]500 green vinyl/red cover[/url]"
+  },
+  {
+    "expected" : null,
+    "formats" : [
+      {
+        "descriptions" : [
+          "LP",
+          "Album",
+          "Reissue",
+          "Remastered"
+        ],
+        "name" : "Vinyl",
+        "qty" : "1",
+        "text" : ""
+      }
+    ],
+    "notes" : "Digitally remastered from the original audio tapes\r\nColumbia Jazz Masterpieces"
+  },
+  {
+    "expected" : null,
+    "formats" : [
+      {
+        "descriptions" : [
+          "12\""
+        ],
+        "name" : "Vinyl",
+        "qty" : "1",
+        "text" : ""
+      }
+    ],
+    "notes" : "Also released on the French label, Silver Network, in digital format.\r\nCat# SILVER027"
+  },
+  {
+    "expected" : {
+      "bandcamp" : false,
+      "expiry" : null,
+      "kind" : "notes",
+      "redeemURL" : null,
+      "snippet" : "Includes mp3 download.",
+      "spots" : [
+
+      ]
+    },
+    "formats" : [
+      {
+        "descriptions" : [
+          "7\"",
+          "45 RPM"
+        ],
+        "name" : "Vinyl",
+        "qty" : "1",
+        "text" : "Blue Marble Translucent"
+      }
+    ],
+    "notes" : "Recorded Fall 2009.\nIncludes mp3 download.\n\nFirst press: \n429 copies on black vinyl with black ink on orange labels\n224 copies on blue vinyl for mailorder (this)"
+  },
+  {
+    "expected" : null,
+    "formats" : [
+      {
+        "descriptions" : [
+          "LP",
+          "Album",
+          "Stereo"
+        ],
+        "name" : "Vinyl",
+        "qty" : "1",
+        "text" : "Hollywood Pressing"
+      }
+    ],
+    "notes" : "Sleeve \nRecorded in England\nPrinted in U.S.A. \n\nLegacy Labelography Code: UR2\nRelease Dates: March 1962-January 1963\nNotes\n“RCA Victor” at label top\nLarge pressing ring with groove\nNipper (dog) image on shaded background\n“His Master’s Voice”\n“Red Seal” under side numbering\nLarge “Living Stereo” text\nTMK(s) ® Registered • Marca(s) Registrada(s) • Radio Corporation of America — Made in U.S.A.\n\nDiffers from Hollywood pressing [r10753415], this version does not have the “Stereo-Orthophonic” High Fidelity on the labels"
+  },
+  {
+    "expected" : null,
+    "formats" : [
+      {
+        "descriptions" : [
+          "12\"",
+          "45 RPM",
+          "Album",
+          "Limited Edition"
+        ],
+        "name" : "Vinyl",
+        "qty" : "2",
+        "text" : ""
+      }
+    ],
+    "notes" : "Gatefold cover, download dropcard. 500 copies."
+  },
+  {
+    "expected" : {
+      "bandcamp" : false,
+      "expiry" : null,
+      "kind" : "notes",
+      "redeemURL" : null,
+      "snippet" : "Includes coupon for digital download of album.",
+      "spots" : [
+        "card"
+      ]
+    },
+    "formats" : [
+      {
+        "descriptions" : [
+          "LP",
+          "Album"
+        ],
+        "name" : "Vinyl",
+        "qty" : "2",
+        "text" : "Gatefold"
+      }
+    ],
+    "notes" : "Gatefold cover. Includes coupon for digital download of album.\n\nLater represses do not include digital download."
+  },
+  {
+    "expected" : null,
+    "formats" : [
+      {
+        "descriptions" : [
+          "LP",
+          "Album",
+          "Stereo"
+        ],
+        "name" : "Vinyl",
+        "qty" : "1",
+        "text" : "Hauppauge Pressing"
+      }
+    ],
+    "notes" : "Early Hauppauge pressing (code 53 on label perimeter)\nPrinted In USA\n\nPrinted inner sleeve with lyrics.\n\nCatalog #:\nSleeve - 815 305-1 M-1\nLabel - 422-815 305-1 M-1"
+  },
+  {
+    "expected" : null,
+    "formats" : [
+      {
+        "descriptions" : [
+          "LP",
+          "Album",
+          "Reissue",
+          "Remastered"
+        ],
+        "name" : "Vinyl",
+        "qty" : "1",
+        "text" : ""
+      }
+    ],
+    "notes" : "Digitally re-mastered\n[sleeve front]\n\nDMM Direct Metal Mastering TELDEC Technology TELDEC Quality [logo]\nThis record, manufactured with Teldec's DMM Technology (Direct Metal Mastering)\n℗ 1964 The Decca Record Co. Ltd.\n© 1964 The Decca Record Co. Ltd.\nMade in Germany\n[sleeve rear]\n\n℗ 1964\nHergestellt bei der TELDEC, Germany\n[labels]"
+  },
+  {
+    "expected" : null,
+    "formats" : [
+      {
+        "descriptions" : [
+          "LP",
+          "Album",
+          "Reissue"
+        ],
+        "name" : "Vinyl",
+        "qty" : "1",
+        "text" : ""
+      }
+    ],
+    "notes" : "180 gram vinyl issued in heavy card stock tip-on sleeve. \n℗ 1969\n© 2004\nOriginally released in 1969 on Now Records (RSS 6700)."
+  },
+  {
+    "expected" : {
+      "bandcamp" : false,
+      "expiry" : null,
+      "kind" : "notes",
+      "redeemURL" : null,
+      "snippet" : "Comes with digital download code.",
+      "spots" : [
+
+      ]
+    },
+    "formats" : [
+      {
+        "descriptions" : [
+          "LP",
+          "Album"
+        ],
+        "name" : "Vinyl",
+        "qty" : "1",
+        "text" : "Green"
+      },
+      {
+        "descriptions" : [
+          "Album"
+        ],
+        "name" : "CD",
+        "qty" : "1",
+        "text" : ""
+      },
+      {
+        "descriptions" : [
+          "Limited Edition"
+        ],
+        "name" : "All Media",
+        "qty" : "1",
+        "text" : ""
+      }
+    ],
+    "notes" : "Limited to 500 copies.\r\n\r\nComes with digital download code."
+  },
+  {
+    "expected" : null,
+    "formats" : [
+      {
+        "descriptions" : [
+          "LP",
+          "Album",
+          "Stereo"
+        ],
+        "name" : "Vinyl",
+        "qty" : "1",
+        "text" : "SP - Specialty Pressing"
+      }
+    ],
+    "notes" : "[l=Specialty Records Corporation] pressing denoted by \"SP\" plant code on labels and SRC stamp in runouts.\nIssued with custom lyric/credit inner sleeve.\n\nRecorded at:\nRhinoceros Recordings (Sydney)\nAllan Eaton Sound (Melbourne)\nPlatinum Productions (Melbourne)\nAAV Australia (Melbourne)\n(March to June 1982)\n\nMixed at:\nAAV Australia\nAllen Eaton Sound\n\nInner sleeve with lyrics."
+  },
+  {
+    "expected" : {
+      "bandcamp" : false,
+      "expiry" : null,
+      "kind" : "notes",
+      "redeemURL" : null,
+      "snippet" : "Included free digital download inside.",
+      "spots" : [
+
+      ]
+    },
+    "formats" : [
+      {
+        "descriptions" : [
+          "LP",
+          "Album",
+          "Limited Edition",
+          "Numbered"
+        ],
+        "name" : "Vinyl",
+        "qty" : "1",
+        "text" : "Crystal Clear vinyl"
+      }
+    ],
+    "notes" : "Released on 500 numbered copies.\n \nTransparant vinyl + glow in the dark gatefold.\n\nIncluded free digital download inside.\n\nNon-numbered copies were sold at life concerts but it is not clear how many."
+  },
+  {
+    "expected" : {
+      "bandcamp" : false,
+      "expiry" : null,
+      "kind" : "notes",
+      "redeemURL" : null,
+      "snippet" : "Contains mp3 download coupon.",
+      "spots" : [
+        "card"
+      ]
+    },
+    "formats" : [
+      {
+        "descriptions" : [
+          "LP",
+          "Album"
+        ],
+        "name" : "Vinyl",
+        "qty" : "1",
+        "text" : ""
+      }
+    ],
+    "notes" : "Contains mp3 download coupon."
+  },
+  {
+    "expected" : {
+      "bandcamp" : false,
+      "expiry" : null,
+      "kind" : "notes",
+      "redeemURL" : null,
+      "snippet" : "Mr Bongo Re-issue with obi strip and free download codes included.",
+      "spots" : [
+
+      ]
+    },
+    "formats" : [
+      {
+        "descriptions" : [
+          "LP",
+          "Album",
+          "Reissue",
+          "Remastered"
+        ],
+        "name" : "Vinyl",
+        "qty" : "1",
+        "text" : ""
+      }
+    ],
+    "notes" : "Mr Bongo Re-issue with obi strip and free download codes included. First album in Mr Bongos 'Classic African Recordings' series."
+  },
+  {
+    "expected" : null,
+    "formats" : [
+      {
+        "descriptions" : [
+          "7\"",
+          "33 ⅓ RPM",
+          "Limited Edition"
+        ],
+        "name" : "Vinyl",
+        "qty" : "1",
+        "text" : ""
+      }
+    ],
+    "notes" : "The sleeves were handmade, designed and assembled by R. Shah & T. Laroche. \r\n\r\nThe sleeves are embossed with \"Pavlov's Children\" on heavy textured card. \r\n\r\nLimited to 300 copies."
+  },
+  {
+    "expected" : null,
+    "formats" : [
+      {
+        "descriptions" : [
+          "LP",
+          "Album",
+          "Reissue"
+        ],
+        "name" : "Vinyl",
+        "qty" : "1",
+        "text" : ""
+      },
+      {
+        "descriptions" : [
+          "LP",
+          "Album",
+          "Reissue"
+        ],
+        "name" : "Vinyl",
+        "qty" : "1",
+        "text" : ""
+      },
+      {
+        "descriptions" : [
+          "Compilation"
+        ],
+        "name" : "All Media",
+        "qty" : "1",
+        "text" : "LA - Los Angeles Pressing"
+      }
+    ],
+    "notes" : "\"✲\" in runouts indicates a [l313266] pressing.  \n\n\"Wayne D\" scribe appears on Side A Record 1.  \"JAY\" runout scribe appears on both sides of Record 2.\n\nRunouts are etched except for MASTERED BY CAPITOL and ✲.  \"SKBB\" is crossed out on Sides C & D.\n\nPrinted on back cover:\n\"All selections contained herein were previous released \nseparately on Capitol albums ST-589 ([m=346177])\nand ST-744 ([m=517868]).\""
+  },
+  {
+    "expected" : {
+      "bandcamp" : false,
+      "expiry" : null,
+      "kind" : "notes",
+      "redeemURL" : null,
+      "snippet" : "Includes a download card for an mp3 version of the album including one bonus track not on the CD or LP.",
+      "spots" : [
+        "card"
+      ]
+    },
+    "formats" : [
+      {
+        "descriptions" : [
+          "LP",
+          "Album"
+        ],
+        "name" : "Vinyl",
+        "qty" : "1",
+        "text" : "White"
+      }
+    ],
+    "notes" : "This is the white vinyl version.\r\n\r\nVinyl comes in deluxe gatefold sleeve with printed inner bag. Heavyweight 180gm vinyl. Includes a download card for an mp3 version of the album including one bonus track not on the CD or LP."
+  },
+  {
+    "expected" : null,
+    "formats" : [
+      {
+        "descriptions" : [
+          "LP",
+          "Album",
+          "Reissue"
+        ],
+        "name" : "Vinyl",
+        "qty" : "1",
+        "text" : ""
+      },
+      {
+        "descriptions" : [
+          "LP",
+          "Album",
+          "Reissue"
+        ],
+        "name" : "Vinyl",
+        "qty" : "1",
+        "text" : ""
+      },
+      {
+        "descriptions" : [
+          "Compilation"
+        ],
+        "name" : "All Media",
+        "qty" : "1",
+        "text" : ""
+      }
+    ],
+    "notes" : "Gatefold contains [url=http://www.discogs.com/release/4141368]Donald Duck's Geburtstagsparty[/url] and [url=http://www.discogs.com/release/4130547]Walt Disney's Fröhliche Weihnachten[/url]\n\nOn this version, the labels shows the title “Das Super Disney Doppelalbum”. There is also [url=https://www.discogs.com/release/32880462]a version with the titles of the individual releases on the labels[/url]."
+  },
+  {
+    "expected" : null,
+    "formats" : [
+      {
+        "descriptions" : [
+          "LP",
+          "Album"
+        ],
+        "name" : "Vinyl",
+        "qty" : "1",
+        "text" : "Purple Marble"
+      }
+    ],
+    "notes" : "Recorded in June 1997 at Attica by Chuck Uchida.\nDigitally Mastered by Douglas Ward, MaximimMac Studios.\n\n300 copies pressed on purple marble vinyl.\n\nRunouts are etched."
+  },
+  {
+    "expected" : {
+      "bandcamp" : false,
+      "expiry" : null,
+      "kind" : "notes",
+      "redeemURL" : null,
+      "snippet" : "Includes download code.",
+      "spots" : [
+
+      ]
+    },
+    "formats" : [
+      {
+        "descriptions" : [
+          "7\"",
+          "45 RPM",
+          "Limited Edition"
+        ],
+        "name" : "Vinyl",
+        "qty" : "1",
+        "text" : "White"
+      }
+    ],
+    "notes" : "Includes download code.\n\n250 pressed in this color out of 750 total."
+  },
+  {
+    "expected" : {
+      "bandcamp" : false,
+      "expiry" : null,
+      "kind" : "format",
+      "redeemURL" : null,
+      "snippet" : "Format note on Discogs: “Digital”",
+      "spots" : [
+
+      ]
+    },
+    "formats" : [
+      {
+        "descriptions" : [
+          "LP",
+          "Album",
+          "Stereo"
+        ],
+        "name" : "Vinyl",
+        "qty" : "1",
+        "text" : "Digital"
+      }
+    ],
+    "notes" : "Organ / Orgel / Orgue Silbermann, Domstiftskirche, Arlesheim; Recorded / Aufnahme / Enregistrement: 8/1983; single durations for A1-A5 not printed on cover"
+  },
+  {
+    "expected" : {
+      "bandcamp" : false,
+      "expiry" : null,
+      "kind" : "notes",
+      "redeemURL" : null,
+      "snippet" : "Black 180gr. vinyl + Download-Code.",
+      "spots" : [
+
+      ]
+    },
+    "formats" : [
+      {
+        "descriptions" : [
+          "LP",
+          "Album"
+        ],
+        "name" : "Vinyl",
+        "qty" : "1",
+        "text" : "180gr."
+      }
+    ],
+    "notes" : "Black 180gr. vinyl + Download-Code."
+  },
+  {
+    "expected" : null,
+    "formats" : [
+      {
+        "descriptions" : [
+          "LP"
+        ],
+        "name" : "Vinyl",
+        "qty" : "1",
+        "text" : ""
+      }
+    ],
+    "notes" : "Label variation with: Printed In West Germany on rear cover, Made in West Germany on each respective label. Label code on rear of cover only. 1976 is the only date referenced on the cover or labels. A very small star appears on each respective label at the 6 o'clock position."
+  },
+  {
+    "expected" : {
+      "bandcamp" : false,
+      "expiry" : null,
+      "kind" : "notes",
+      "redeemURL" : null,
+      "snippet" : "Vinyl-Cover with Peel-off sticker, 12-track album, digital download card, and bonus 45 \"Hittin Hooks\" b/w \"Microphone Mathematics Remix\".",
+      "spots" : [
+        "card"
+      ]
+    },
+    "formats" : [
+      {
+        "descriptions" : [
+          "LP",
+          "Compilation"
+        ],
+        "name" : "Vinyl",
+        "qty" : "1",
+        "text" : "Blue Sticker Cover"
+      },
+      {
+        "descriptions" : [
+          "7\"",
+          "45 RPM",
+          "Single",
+          "Repress"
+        ],
+        "name" : "Vinyl",
+        "qty" : "1",
+        "text" : ""
+      }
+    ],
+    "notes" : "Recorded in Lost Gates CA, some time between the late 1990s and the present and the future.\nVinyl-Cover with Peel-off sticker, 12-track album, digital download card, and bonus 45 \"Hittin Hooks\" b/w \"Microphone Mathematics Remix\". \n\nThis version, which can be distinguished by the blue [a=Quasimoto] figure on the jacket's front cover, was printed at the request of the retailer Urban Outfitters, where it was sold exclusively (however, a small number of copies were briefly available for direct sale on the [l=Stones Throw] website).\n\nA1 taken from: https://www.discogs.com/Quasimoto-Broad-Factor/release/367952\nA2 taken from: https://www.discogs.com/Quasimoto-Bullys-Ht/release/496695\nA3 and A4 taken from: https://www.discogs.com/Quasimoto-The-Front/release/451466\nA5 and B3 taken from: https://www.discogs.com/Quasimoto-Astronaut-EP/release/156233\nB5 and B6 taken from: https://www.discogs.com/Various-Untitled-AKA-Stones-Throw-White-Label-1/release/509521"
+  }
+]

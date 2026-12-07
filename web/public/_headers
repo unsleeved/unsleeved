@@ -1,0 +1,6 @@
+/*
+  content-security-policy: default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' https://i.discogs.com https://img.discogs.com https://st.discogs.com; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'
+  x-content-type-options: nosniff
+  referrer-policy: strict-origin-when-cross-origin
+  x-frame-options: DENY
+  permissions-policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()

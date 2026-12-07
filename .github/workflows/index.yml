@@ -46,7 +46,9 @@ jobs:
           for YM in "${CANDIDATES[@]}"; do
             Y=${YM:0:4}
             URL="https://data.discogs.com/?download=data%2F${Y}%2Fdiscogs_${YM}01_releases.xml.gz"
-            CODE=$(curl -s -o /dev/null -L -r 0-0 -w '%{http_code}' "$URL" || true)
+            # The same User-Agent the streamer sends: Discogs refuses anonymous requests from some hosts.
+            UA="Unsleeved-distiller/$(python3 -I -c 'import sys; sys.path.insert(0, "distill"); import stage1_stream as s; print(s.VERSION)') +https://github.com/unsleeved/unsleeved"
+            CODE=$(curl -s -o /dev/null -L -r 0-0 -A "$UA" -w '%{http_code}' "$URL" || true)
             echo "Dump $YM: HTTP $CODE"
             if [[ "$CODE" == 200 || "$CODE" == 206 ]]; then
               echo "url=$URL" >> "$GITHUB_OUTPUT"

@@ -357,6 +357,8 @@ struct DetailView: View {
                     TextField("the address printed on the card", text: $redeemDraft)
                         .textFieldStyle(.roundedBorder).font(.system(size: 12)).frame(maxWidth: 280)
                         .onSubmit { model.setRedeemAt(record, normalised(redeemDraft)) }
+                        // Saved as it's typed, so the line below and "Add it to Discogs" never miss it.
+                        .onChange(of: redeemDraft) { _, t in model.setRedeemAt(record, normalised(t)) }
                         .onAppear { redeemDraft = s.redeemAt ?? "" }
                 }
                 .padding(12).frame(maxWidth: .infinity, alignment: .leading)
@@ -401,6 +403,7 @@ struct DetailView: View {
 /// The "edit on Discogs" moment: one line to paste, one button, then where it stands.
 struct ContributeCard: View {
     @EnvironmentObject var model: AppModel
+    @State private var copied = false
     let record: Record
     let status: Contribution
 
@@ -418,8 +421,16 @@ struct ContributeCard: View {
                     .font(.system(size: 12)).foregroundStyle(Theme.ink.opacity(0.8)).fixedSize(horizontal: false, vertical: true)
                 Text(model.discogsNote(record))
                     .font(.system(size: 12, design: .monospaced)).textSelection(.enabled)
-                    .padding(10).frame(maxWidth: .infinity, alignment: .leading)
+                    .padding(10).padding(.trailing, 64).frame(maxWidth: .infinity, alignment: .leading)
                     .background(Theme.card, in: RoundedRectangle(cornerRadius: 8))
+                    .overlay(alignment: .topTrailing) {
+                        Button { model.copyDiscogsNote(record); copied = true
+                                 DispatchQueue.main.asyncAfter(deadline: .now() + 1.6) { copied = false } } label: {
+                            Label(copied ? "Copied" : "Copy", systemImage: copied ? "checkmark" : "doc.on.doc")
+                                .font(.system(size: 11, weight: .medium))
+                        }
+                        .buttonStyle(.bordered).controlSize(.small).padding(6)
+                    }
                 Button { model.sendToDiscogs(record) } label: {
                     Label("Add it to Discogs", systemImage: "square.and.pencil").font(.system(size: 12, weight: .semibold))
                 }

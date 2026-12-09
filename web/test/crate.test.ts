@@ -295,6 +295,16 @@ describe("focus and clicks survive a redraw", () => {
     expect(panel().textContent).toContain("Added to Discogs");
   });
 
+  it("Copy puts the line on the clipboard without marking it sent", async () => {
+    root.querySelector<HTMLElement>('.tile[data-id="575780"]')!.click();
+    byAct("copy-note").click();
+    await settle();
+    expect(copied).toEqual(["Includes a download card."]);
+    expect(open).not.toHaveBeenCalled();
+    expect(crate.states[575780].sentToDiscogs ?? null).toBeNull();
+    expect(byAct("copy-note").textContent).toContain("Copied");
+  });
+
   for (const how of ["refused", "missing"] as const) {
     it(`a copy that is ${how} keeps the card and shows the line to copy`, async () => {
       clipboard(how === "refused" ? async () => { throw new Error("no"); } : undefined);

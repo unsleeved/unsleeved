@@ -60,6 +60,16 @@ export function sendToDiscogs(ctx: Ctx, r: VinylRecord): void {
   }, failed);
 }
 
+/** Copy only: the line goes on the clipboard, nothing is marked sent. The button says so for a moment. */
+export function copyNote(ctx: Ctx, r: VinylRecord, b: HTMLButtonElement): void {
+  const note = noteFor(indexSaidOf(ctx.crate, r.id), stateOf(ctx.crate, r.id));
+  const say = (t: string) => { const l = b.querySelector("span:last-child") ?? b; l.textContent = t; setTimeout(() => { l.textContent = "Copy"; }, 1600); };
+  let copying: Promise<void> | undefined;
+  try { copying = navigator.clipboard?.writeText(note); } catch { copying = undefined; }
+  if (!copying) return say("Select and copy");
+  copying.then(() => say("Copied"), () => say("Select and copy"));
+}
+
 /** Undo "added to Discogs": forgets the date, and any copy trouble from the last try. */
 export function undoSent(ctx: Ctx, id: number): void {
   unsend(ctx.crate, id);
@@ -94,7 +104,9 @@ export function contributeCard(ctx: Ctx, r: VinylRecord, status: Contribution, k
       el("p", null, kind === "address"
         ? "Discogs knows about this code but not where it redeems. Add one line to the release notes and every collector gets the address with the next monthly index."
         : "Discogs doesn't mention this code. Add one line to the release notes and every collector gets it with the next monthly index."),
-      el("code", "note-line", noteFor(indexSaidOf(ctx.crate, r.id), stateOf(ctx.crate, r.id))),
+      el("div", "note-row",
+        el("code", "note-line", noteFor(indexSaidOf(ctx.crate, r.id), stateOf(ctx.crate, r.id))),
+        act(button("quiet small", [el("span", null, "Copy")], (e) => copyNote(ctx, r, (e.currentTarget as HTMLButtonElement))), "copy-note")),
       ...(failedCopy ? [el("p", "copy-hint", COPY_FAILED)] : []),
       act(button("quiet", [icon("pencil"), "Add it to Discogs"], () => sendToDiscogs(ctx, r)), "send"),
       el("p", "fine", rich("Copies the line and opens the release's edit page. Paste it at the end of **Notes**, add a short submission note, save. Discogs keeps the history and its voters check it.")),

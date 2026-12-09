@@ -771,4 +771,14 @@ final class AppModelTests: XCTestCase {
         await m.refreshIfStale()
         XCTAssertEqual(releaseCalls().count, 6)
     }
+
+    func testCopyNotePutsTheLineOnThePasteboardWithoutMarkingItSent() {
+        let m = model()
+        m.records = CollectionCSV.parse(ImportAndFilingTests.csv)
+        let r = m.records[0]
+        m.states[r.id] = RecordState(foundIt: true, spot: .card, redeemAt: "https://bandcamp.com/yum")
+        m.copyDiscogsNote(r)
+        XCTAssertEqual(NSPasteboard.general.string(forType: .string), m.discogsNote(r))
+        XCTAssertNil(m.state(r).sentToDiscogs)
+    }
 }

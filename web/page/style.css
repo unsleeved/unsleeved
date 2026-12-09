@@ -406,6 +406,9 @@ a { color: var(--link); }
   display: block; width: 100%; padding: 10px; border-radius: 8px; background: var(--card);
   font: 12px/1.45 var(--mono); white-space: pre-wrap; overflow-wrap: anywhere; user-select: all;
 }
+.note-row { position: relative; }
+.note-row .note-line { padding-right: 64px; }
+.note-row button { position: absolute; top: 6px; right: 6px; }
 .contribute-card .links { display: flex; flex-wrap: wrap; gap: 6px 14px; }
 .roon { margin: 6px 0 0; font-size: 11px; color: var(--ink-soft); }
 .roon .link { font-size: 11px; display: inline; }

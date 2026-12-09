@@ -388,10 +388,15 @@ final class AppModel: ObservableObject {
 
     func discogsNote(_ r: Record) -> String { Marks.discogsNote(indexVerdict(r), state(r)) }
 
-    /// Copies the note line and opens the release's edit page. Discogs keeps the history and its voters check it.
-    func sendToDiscogs(_ r: Record) {
+    /// Copies the note line only. Nothing is marked sent.
+    func copyDiscogsNote(_ r: Record) {
         NSPasteboard.general.clearContents()
         NSPasteboard.general.setString(discogsNote(r), forType: .string)
+    }
+
+    /// Copies the note line and opens the release's edit page. Discogs keeps the history and its voters check it.
+    func sendToDiscogs(_ r: Record) {
+        copyDiscogsNote(r)
         if let edit = URL(string: "https://www.discogs.com/release/edit/\(r.id)") { NSWorkspace.shared.open(edit) }
         var s = state(r)
         s.sentWhat = contributionKind(r)?.rawValue
